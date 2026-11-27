@@ -83,32 +83,46 @@ final class GameAudio {
     /// Procedural sound design: filtered noise bursts with envelopes.
     private func synthesize(_ s: Sound, format: AVAudioFormat) -> AVAudioPCMBuffer? {
         let sr = 44_100.0
-        let (dur, gen): (Double, (Double, inout UInt64, inout Double) -> Double) = {
-            switch s {
-            case .rifle: return (0.9, { t, r, lp in
-                let n = noise(&r); lp += (n - lp) * (t < 0.01 ? 0.9 : 0.18)
-                return (lp * exp(-t * 9) + sin(t * 2 * .pi * 58) * exp(-t * 25) * 0.8) * 0.95 })
-            case .pistol: return (0.5, { t, r, lp in
-                let n = noise(&r); lp += (n - lp) * 0.3
-                return (lp * exp(-t * 16) + sin(t * 2 * .pi * 90) * exp(-t * 35) * 0.5) * 0.85 })
-            case .impact: return (0.12, { t, r, lp in let n = noise(&r); lp += (n - lp) * 0.5; return lp * exp(-t * 45) * 0.7 })
-            case .hitmarker: return (0.06, { t, _, _ in sin(t * 2 * .pi * 2400) * exp(-t * 70) * 0.4 })
-            case .footstep: return (0.14, { t, r, lp in let n = noise(&r); lp += (n - lp) * 0.08; return lp * exp(-t * 35) * 1.4 })
-            case .reload: return (0.35, { t, r, _ in
-                let click = (t < 0.02 || (t > 0.22 && t < 0.24)) ? noise(&r) : 0; return click * 0.7 })
-            case .empty: return (0.05, { t, r, _ in noise(&r) * exp(-t * 120) * 0.5 })
-            case .click: return (0.03, { t, _, _ in sin(t * 2 * .pi * 1500) * exp(-t * 150) * 0.3 })
-            case .door: return (0.6, { t, r, lp in let n = noise(&r); lp += (n - lp) * 0.05; return (lp * 2 + sin(t * 2 * .pi * 120) * 0.2) * exp(-t * 5) })
-            case .extract: return (1.2, { t, _, _ in sin(t * 2 * .pi * (440 + 220 * floor(t * 4))) * 0.25 * exp(-t * 1.5) })
-            }
-        }()
+        let dur = Self.duration(s)
         let frames = AVAudioFrameCount(dur * sr)
         guard let buf = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: frames), let ch = buf.floatChannelData?[0] else { return nil }
         buf.frameLength = frames
-        var r: UInt64 = 0x1234_5678 ^ UInt64(s.rawValue.hashValue & 0xffff)
+        var r: UInt64 = 0x1234_5678 &+ UInt64(Sound.allCases.firstIndex(of: s) ?? 0) &* 7919
         var lp = 0.0
-        for i in 0..<Int(frames) { ch[i] = Float(max(-1, min(1, gen(Double(i) / sr, &r, &lp)))) }
+        for i in 0..<Int(frames) {
+            let v = Self.sample(s, t: Double(i) / sr, r: &r, lp: &lp)
+            ch[i] = Float(max(-1, min(1, v)))
+        }
         return buf
+    }
+
+    private static func duration(_ s: Sound) -> Double {
+        switch s {
+        case .rifle: 0.9; case .pistol: 0.5; case .impact: 0.12; case .hitmarker: 0.06; case .footstep: 0.14
+        case .reload: 0.35; case .empty: 0.05; case .click: 0.03; case .door: 0.6; case .extract: 1.2
+        }
+    }
+
+    private static func sample(_ s: Sound, t: Double, r: inout UInt64, lp: inout Double) -> Double {
+        switch s {
+        case .rifle:
+            let n = noise(&r); lp += (n - lp) * (t < 0.01 ? 0.9 : 0.18)
+            return (lp * exp(-t * 9) + sin(t * 2 * .pi * 58) * exp(-t * 25) * 0.8) * 0.95
+        case .pistol:
+            let n = noise(&r); lp += (n - lp) * 0.3
+            return (lp * exp(-t * 16) + sin(t * 2 * .pi * 90) * exp(-t * 35) * 0.5) * 0.85
+        case .impact:
+            let n = noise(&r); lp += (n - lp) * 0.5; return lp * exp(-t * 45) * 0.7
+        case .hitmarker: return sin(t * 2 * .pi * 2400) * exp(-t * 70) * 0.4
+        case .footstep:
+            let n = noise(&r); lp += (n - lp) * 0.08; return lp * exp(-t * 35) * 1.4
+        case .reload: return (t < 0.02 || (t > 0.22 && t < 0.24)) ? noise(&r) * 0.7 : 0
+        case .empty: return noise(&r) * exp(-t * 120) * 0.5
+        case .click: return sin(t * 2 * .pi * 1500) * exp(-t * 150) * 0.3
+        case .door:
+            let n = noise(&r); lp += (n - lp) * 0.05; return (lp * 2 + sin(t * 2 * .pi * 120) * 0.2) * exp(-t * 5)
+        case .extract: return sin(t * 2 * .pi * (440 + 220 * floor(t * 4))) * 0.25 * exp(-t * 1.5)
+        }
     }
 }
 

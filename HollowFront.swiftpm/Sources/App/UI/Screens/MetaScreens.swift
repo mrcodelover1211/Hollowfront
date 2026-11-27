@@ -189,7 +189,7 @@ struct SettingsView: View {
             ScreenHeader(title: "Settings")
             Form {
                 Section("Graphics") {
-                    Picker("Quality", selection: $app.settings.quality) { ForEach(Settings.Quality.allCases, id: \.self) { Text($0.rawValue.capitalized).tag($0) } }
+                    Picker("Quality", selection: $app.settings.quality) { ForEach(GameSettings.Quality.allCases, id: \.self) { Text($0.rawValue.capitalized).tag($0) } }
                     Toggle("Show FPS overlay", isOn: $app.settings.showFPS)
                     Text("Quality changes draw distance (\(Int(app.settings.drawDistance)) m) and shadows. Use Low on A12X devices if FPS drops below 50.").font(.caption)
                 }

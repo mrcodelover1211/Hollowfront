@@ -1,0 +1,27 @@
+import SwiftUI
+import RealityKit
+
+/// First-person RealityKit view of the current raid (virtual camera, no AR).
+struct GameView: View {
+    let raid: RaidController
+    @Environment(AppModel.self) private var app
+    @State private var updateSubscription: EventSubscription?
+
+    var body: some View {
+        RealityView { content in
+            content.camera = .virtual
+            let r = WorldRenderer(manifest: raid.content.assets, drawDistance: app.settings.drawDistance, shadows: app.settings.shadows)
+            content.add(r.buildMap(raid.session))
+            content.add(r.root)
+            updateSubscription = content.subscribe(to: SceneEvents.Update.self) { event in
+                let dt = event.deltaTime
+                MainActor.assumeIsolated {
+                    raid.tick(dt: dt)
+                    r.update(raid: raid)
+                }
+            }
+        }
+        .ignoresSafeArea()
+        .onDisappear { updateSubscription?.cancel(); updateSubscription = nil }
+    }
+}

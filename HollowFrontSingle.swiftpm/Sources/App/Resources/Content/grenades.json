@@ -1,0 +1,37 @@
+{
+ "entries": [
+  {
+   "damage": 60,
+   "fuse": 3.5,
+   "id": "gren.frag",
+   "itemId": "item.frag",
+   "kind": "frag",
+   "radius": 9
+  },
+  {
+   "damage": 0,
+   "fuse": 2.0,
+   "id": "gren.flash",
+   "itemId": "item.flash",
+   "kind": "flash",
+   "radius": 14
+  },
+  {
+   "damage": 0,
+   "fuse": 1.5,
+   "id": "gren.smoke",
+   "itemId": "item.smoke",
+   "kind": "smoke",
+   "radius": 5
+  },
+  {
+   "damage": 50,
+   "fuse": 5,
+   "id": "gren.impact",
+   "itemId": "item.impact",
+   "kind": "impact",
+   "radius": 6
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,2177 @@
+{
+ "aiSpawns": [
+  {
+   "boss": "director",
+   "count": 1,
+   "kind": "boss",
+   "pos": {
+    "x": 0,
+    "y": 0.0,
+    "z": -80
+   }
+  },
+  {
+   "count": 4,
+   "kind": "directorate",
+   "pos": {
+    "x": -100,
+    "y": 0.0,
+    "z": -100
+   },
+   "route": "plant"
+  },
+  {
+   "count": 4,
+   "kind": "directorate",
+   "pos": {
+    "x": 80,
+    "y": 0.0,
+    "z": -120
+   }
+  },
+  {
+   "count": 3,
+   "kind": "directorate",
+   "pos": {
+    "x": 150,
+    "y": 0.0,
+    "z": 100
+   },
+   "route": "chem"
+  },
+  {
+   "count": 3,
+   "kind": "directorate",
+   "pos": {
+    "x": -160,
+    "y": 0.0,
+    "z": 160
+   }
+  },
+  {
+   "count": 3,
+   "kind": "rivalOperator",
+   "pos": {
+    "x": -200,
+    "y": 0.0,
+    "z": 0
+   }
+  },
+  {
+   "count": 3,
+   "kind": "rivalOperator",
+   "pos": {
+    "x": 200,
+    "y": 0.0,
+    "z": 180
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": -180,
+    "y": 0,
+    "z": -160
+   },
+   "size": {
+    "x": 10,
+    "y": 28,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": -145,
+    "y": 8,
+    "z": -160
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": -110,
+    "y": 0,
+    "z": -160
+   },
+   "size": {
+    "x": 10,
+    "y": 36,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": -75,
+    "y": 8,
+    "z": -160
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": -40,
+    "y": 0,
+    "z": -160
+   },
+   "size": {
+    "x": 10,
+    "y": 44,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": -5,
+    "y": 8,
+    "z": -160
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": 30,
+    "y": 0,
+    "z": -160
+   },
+   "size": {
+    "x": 10,
+    "y": 28,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": 65,
+    "y": 8,
+    "z": -160
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": 100,
+    "y": 0,
+    "z": -160
+   },
+   "size": {
+    "x": 10,
+    "y": 36,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": 135,
+    "y": 8,
+    "z": -160
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": -180,
+    "y": 0,
+    "z": -70
+   },
+   "size": {
+    "x": 10,
+    "y": 44,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": -145,
+    "y": 8,
+    "z": -70
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": -110,
+    "y": 0,
+    "z": -70
+   },
+   "size": {
+    "x": 10,
+    "y": 28,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": -75,
+    "y": 8,
+    "z": -70
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": -40,
+    "y": 0,
+    "z": -70
+   },
+   "size": {
+    "x": 10,
+    "y": 36,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": -5,
+    "y": 8,
+    "z": -70
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": 30,
+    "y": 0,
+    "z": -70
+   },
+   "size": {
+    "x": 10,
+    "y": 44,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": 65,
+    "y": 8,
+    "z": -70
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#7A7468",
+   "kind": "refinery",
+   "material": "metal",
+   "pos": {
+    "x": 100,
+    "y": 0,
+    "z": -70
+   },
+   "size": {
+    "x": 10,
+    "y": 28,
+    "z": 10
+   },
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe",
+   "material": "metal",
+   "pos": {
+    "x": 135,
+    "y": 8,
+    "z": -70
+   },
+   "size": {
+    "x": 60,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe_bridge",
+   "material": "metal",
+   "pos": {
+    "x": -150,
+    "y": 6,
+    "z": 40
+   },
+   "size": {
+    "x": 3,
+    "y": 1,
+    "z": 120
+   }
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe_bridge",
+   "material": "metal",
+   "pos": {
+    "x": -90,
+    "y": 6,
+    "z": 40
+   },
+   "size": {
+    "x": 3,
+    "y": 1,
+    "z": 120
+   }
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe_bridge",
+   "material": "metal",
+   "pos": {
+    "x": -30,
+    "y": 6,
+    "z": 40
+   },
+   "size": {
+    "x": 3,
+    "y": 1,
+    "z": 120
+   }
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe_bridge",
+   "material": "metal",
+   "pos": {
+    "x": 30,
+    "y": 6,
+    "z": 40
+   },
+   "size": {
+    "x": 3,
+    "y": 1,
+    "z": 120
+   }
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe_bridge",
+   "material": "metal",
+   "pos": {
+    "x": 90,
+    "y": 6,
+    "z": 40
+   },
+   "size": {
+    "x": 3,
+    "y": 1,
+    "z": 120
+   }
+  },
+  {
+   "color": "#8A6A3A",
+   "kind": "pipe_bridge",
+   "material": "metal",
+   "pos": {
+    "x": 150,
+    "y": 6,
+    "z": 40
+   },
+   "size": {
+    "x": 3,
+    "y": 1,
+    "z": 120
+   }
+  },
+  {
+   "color": "#2A2A2E",
+   "kind": "loot_pc",
+   "pos": {
+    "x": -15.88,
+    "y": 0.0,
+    "z": -81.77
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.5,
+    "z": 0.5
+   },
+   "solid": false
+  },
+  {
+   "color": "#6A6E72",
+   "kind": "loot_filing",
+   "pos": {
+    "x": -9.39,
+    "y": 3.6,
+    "z": -81.47
+   },
+   "size": {
+    "x": 0.6,
+    "y": 1.3,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": -9.02,
+    "y": 0.0,
+    "z": -70.24
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#B8B8B0",
+   "kind": "loot_medbox",
+   "pos": {
+    "x": 2.24,
+    "y": 3.6,
+    "z": -73.4
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#B8B8B0",
+   "kind": "loot_medbox",
+   "pos": {
+    "x": 93.22,
+    "y": 0.0,
+    "z": -120.12
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#2A2A2E",
+   "kind": "loot_pc",
+   "pos": {
+    "x": 79.02,
+    "y": 3.4,
+    "z": -128.56
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.5,
+    "z": 0.5
+   },
+   "solid": false
+  },
+  {
+   "color": "#6A6E72",
+   "kind": "loot_filing",
+   "pos": {
+    "x": 88.81,
+    "y": 0.0,
+    "z": -129.9
+   },
+   "size": {
+    "x": 0.6,
+    "y": 1.3,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": 75.76,
+    "y": 3.4,
+    "z": -127.65
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": 84,
+    "y": 3.4,
+    "z": -124
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 120,
+    "y": 0,
+    "z": 80
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 132,
+    "y": 0,
+    "z": 80
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 144,
+    "y": 0,
+    "z": 80
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 156,
+    "y": 0,
+    "z": 80
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 120,
+    "y": 0,
+    "z": 94
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 132,
+    "y": 0,
+    "z": 94
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 144,
+    "y": 0,
+    "z": 94
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 156,
+    "y": 0,
+    "z": 94
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 120,
+    "y": 0,
+    "z": 108
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 132,
+    "y": 0,
+    "z": 108
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 144,
+    "y": 0,
+    "z": 108
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#A8A020",
+   "kind": "drum",
+   "material": "thinMetal",
+   "pos": {
+    "x": 156,
+    "y": 0,
+    "z": 108
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.9,
+    "z": 0.6
+   }
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": 156.16,
+    "y": 0,
+    "z": 99.29
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#B8B8B0",
+   "kind": "loot_medbox",
+   "pos": {
+    "x": 150.13,
+    "y": 0,
+    "z": 100.48
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6B5433",
+   "kind": "loot_toolbox",
+   "pos": {
+    "x": -147.31,
+    "y": 0,
+    "z": 170.08
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.3,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#2F3A2A",
+   "kind": "loot_duffle",
+   "pos": {
+    "x": -164.8,
+    "y": 0,
+    "z": 167.99
+   },
+   "size": {
+    "x": 0.8,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6A6E72",
+   "kind": "loot_filing",
+   "pos": {
+    "x": -56.43,
+    "y": 0.0,
+    "z": 152.17
+   },
+   "size": {
+    "x": 0.6,
+    "y": 1.3,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#2A2A2E",
+   "kind": "loot_pc",
+   "pos": {
+    "x": -51.89,
+    "y": 3.2,
+    "z": 146.76
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.5,
+    "z": 0.5
+   },
+   "solid": false
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 100.0,
+    "y": 0.0,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 100.0,
+    "y": 2.6,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 104.2,
+    "y": 0.0,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 108.4,
+    "y": 0.0,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 108.4,
+    "y": 2.6,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 112.6,
+    "y": 0.0,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 112.6,
+    "y": 2.6,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 116.8,
+    "y": 0.0,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 116.8,
+    "y": 2.6,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 121.0,
+    "y": 0.0,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 121.0,
+    "y": 2.6,
+    "z": 180.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 104.2,
+    "y": 0.0,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 104.2,
+    "y": 2.6,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 108.4,
+    "y": 0.0,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 108.4,
+    "y": 2.6,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 112.6,
+    "y": 0.0,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 112.6,
+    "y": 2.6,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 116.8,
+    "y": 0.0,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 116.8,
+    "y": 2.6,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 121.0,
+    "y": 0.0,
+    "z": 187.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 100.0,
+    "y": 0.0,
+    "z": 195.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 104.2,
+    "y": 0.0,
+    "z": 195.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 112.6,
+    "y": 0.0,
+    "z": 195.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 116.8,
+    "y": 0.0,
+    "z": 195.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 121.0,
+    "y": 0.0,
+    "z": 195.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#1E1A16",
+   "kind": "crater",
+   "pos": {
+    "x": -40,
+    "y": 0,
+    "z": -200
+   },
+   "size": {
+    "x": 50,
+    "y": 0.05,
+    "z": 50
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -179.46,
+    "y": 0,
+    "z": -35.07
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 27.01,
+    "y": 0,
+    "z": -89.04
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -50.98,
+    "y": 0,
+    "z": 30.49
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 171.25,
+    "y": 0,
+    "z": -120.18
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 204.96,
+    "y": 0,
+    "z": 123.92
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -3.26,
+    "y": 0,
+    "z": 76.81
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -146.77,
+    "y": 0,
+    "z": 24.67
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -57.03,
+    "y": 0,
+    "z": 47.31
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 150.12,
+    "y": 0,
+    "z": -29.7
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -129.44,
+    "y": 0,
+    "z": -38.3
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -69.78,
+    "y": 0,
+    "z": 188.1
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -44.5,
+    "y": 0,
+    "z": 78.81
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 98.59,
+    "y": 0,
+    "z": 31.56
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 203.72,
+    "y": 0,
+    "z": 125.59
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 153.88,
+    "y": 0,
+    "z": 39.34
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 113.95,
+    "y": 0,
+    "z": 165.42
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -171.06,
+    "y": 0,
+    "z": 54.13
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 41.12,
+    "y": 0,
+    "z": 158.99
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 110.67,
+    "y": 0,
+    "z": 133.63
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -55.24,
+    "y": 0,
+    "z": 112.94
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  }
+ ],
+ "buildings": [
+  {
+   "color": "#4A4A48",
+   "doors": [
+    "s",
+    "n",
+    "e"
+   ],
+   "floors": 2,
+   "interiorWalls": true,
+   "name": "Main control room",
+   "pos": {
+    "x": 0,
+    "y": 0.0,
+    "z": -80
+   },
+   "size": {
+    "x": 40,
+    "y": 3.6,
+    "z": 30
+   },
+   "wallTexture": "red_brick_diff_1k"
+  },
+  {
+   "color": "#D8D8D0",
+   "doors": [
+    "w"
+   ],
+   "floors": 2,
+   "interiorWalls": true,
+   "name": "Underground lab",
+   "pos": {
+    "x": 80,
+    "y": 0.0,
+    "z": -120
+   },
+   "size": {
+    "x": 34,
+    "y": 3.4,
+    "z": 26
+   },
+   "wallTexture": "red_brick_diff_1k"
+  },
+  {
+   "color": "#5A5A40",
+   "doors": [
+    "w",
+    "s"
+   ],
+   "floors": 1,
+   "name": "Chemical storage",
+   "pos": {
+    "x": 150,
+    "y": 0.0,
+    "z": 100
+   },
+   "size": {
+    "x": 30,
+    "y": 5,
+    "z": 20
+   },
+   "wallTexture": "red_brick_diff_1k"
+  },
+  {
+   "color": "#555550",
+   "doors": [
+    "n",
+    "e"
+   ],
+   "floors": 1,
+   "name": "Maintenance hall",
+   "pos": {
+    "x": -160,
+    "y": 0.0,
+    "z": 160
+   },
+   "size": {
+    "x": 40,
+    "y": 7,
+    "z": 24
+   },
+   "wallTexture": "red_brick_diff_1k"
+  },
+  {
+   "color": "#555550",
+   "doors": [
+    "n"
+   ],
+   "floors": 2,
+   "interiorWalls": true,
+   "name": "Admin",
+   "pos": {
+    "x": -60,
+    "y": 0.0,
+    "z": 150
+   },
+   "size": {
+    "x": 20,
+    "y": 3.2,
+    "z": 14
+   },
+   "wallTexture": "red_brick_diff_1k"
+  }
+ ],
+ "description": "The petrochemical plant where it all began: refinery towers, pipe bridges, control rooms, labs and a chemical zone that needs a gas mask.",
+ "extracts": [
+  {
+   "id": "ext.x_gate",
+   "kind": "alwaysOpen",
+   "name": "South gate",
+   "pos": {
+    "x": 200,
+    "y": 0.0,
+    "z": 270
+   },
+   "radius": 6,
+   "seconds": 8,
+   "sides": [
+    "south"
+   ]
+  },
+  {
+   "id": "ext.x_rail",
+   "kind": "alwaysOpen",
+   "name": "Rail spur",
+   "pos": {
+    "x": -270,
+    "y": 0.0,
+    "z": 0
+   },
+   "radius": 6,
+   "seconds": 8,
+   "sides": [
+    "south"
+   ]
+  },
+  {
+   "cost": 30000,
+   "id": "ext.x_heli",
+   "kind": "paid",
+   "name": "Evac helicopter (paid)",
+   "pos": {
+    "x": 0,
+    "y": 0.0,
+    "z": 240
+   },
+   "radius": 6,
+   "seconds": 8
+  },
+  {
+   "chance": 0.5,
+   "id": "ext.x_sewer",
+   "kind": "random",
+   "name": "Sewer outflow (may be available)",
+   "pos": {
+    "x": 270,
+    "y": 0.0,
+    "z": -100
+   },
+   "radius": 6,
+   "seconds": 8
+  }
+ ],
+ "fogColor": "#6A5A4A",
+ "groundColor": "#3E3A34",
+ "groundTexture": "concrete_floor_diff_1k",
+ "id": "map.halden",
+ "lootPoints": [
+  {
+   "container": "pc",
+   "pos": {
+    "x": -15.88,
+    "y": 0.0,
+    "z": -81.77
+   },
+   "table": "loot.pc"
+  },
+  {
+   "container": "filing",
+   "pos": {
+    "x": -9.39,
+    "y": 3.6,
+    "z": -81.47
+   },
+   "table": "loot.filing"
+  },
+  {
+   "container": "safe",
+   "pos": {
+    "x": -9.02,
+    "y": 0.0,
+    "z": -70.24
+   },
+   "table": "loot.safe"
+  },
+  {
+   "container": "medbox",
+   "pos": {
+    "x": 2.24,
+    "y": 3.6,
+    "z": -73.4
+   },
+   "table": "loot.medbox"
+  },
+  {
+   "container": "medbox",
+   "pos": {
+    "x": 93.22,
+    "y": 0.0,
+    "z": -120.12
+   },
+   "table": "loot.lab"
+  },
+  {
+   "container": "pc",
+   "pos": {
+    "x": 79.02,
+    "y": 3.4,
+    "z": -128.56
+   },
+   "table": "loot.lab"
+  },
+  {
+   "container": "filing",
+   "pos": {
+    "x": 88.81,
+    "y": 0.0,
+    "z": -129.9
+   },
+   "table": "loot.lab"
+  },
+  {
+   "container": "safe",
+   "pos": {
+    "x": 75.76,
+    "y": 3.4,
+    "z": -127.65
+   },
+   "table": "loot.lab"
+  },
+  {
+   "container": "safe",
+   "locked": "item.keycard_lab",
+   "pos": {
+    "x": 84,
+    "y": 3.4,
+    "z": -124
+   },
+   "table": "loot.quest_halden_evidence"
+  },
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": 156.16,
+    "y": 0,
+    "z": 99.29
+   },
+   "table": "loot.armory"
+  },
+  {
+   "container": "medbox",
+   "pos": {
+    "x": 150.13,
+    "y": 0,
+    "z": 100.48
+   },
+   "table": "loot.lab"
+  },
+  {
+   "container": "toolbox",
+   "pos": {
+    "x": -147.31,
+    "y": 0,
+    "z": 170.08
+   },
+   "table": "loot.toolbox"
+  },
+  {
+   "container": "duffle",
+   "pos": {
+    "x": -164.8,
+    "y": 0,
+    "z": 167.99
+   },
+   "table": "loot.duffle"
+  },
+  {
+   "container": "filing",
+   "pos": {
+    "x": -56.43,
+    "y": 0.0,
+    "z": 152.17
+   },
+   "table": "loot.filing"
+  },
+  {
+   "container": "pc",
+   "pos": {
+    "x": -51.89,
+    "y": 3.2,
+    "z": 146.76
+   },
+   "table": "loot.pc"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -179.46,
+    "y": 0,
+    "z": -35.07
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 27.01,
+    "y": 0,
+    "z": -89.04
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -50.98,
+    "y": 0,
+    "z": 30.49
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 171.25,
+    "y": 0,
+    "z": -120.18
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 204.96,
+    "y": 0,
+    "z": 123.92
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -3.26,
+    "y": 0,
+    "z": 76.81
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -146.77,
+    "y": 0,
+    "z": 24.67
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -57.03,
+    "y": 0,
+    "z": 47.31
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 150.12,
+    "y": 0,
+    "z": -29.7
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -129.44,
+    "y": 0,
+    "z": -38.3
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -69.78,
+    "y": 0,
+    "z": 188.1
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -44.5,
+    "y": 0,
+    "z": 78.81
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 98.59,
+    "y": 0,
+    "z": 31.56
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 203.72,
+    "y": 0,
+    "z": 125.59
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 153.88,
+    "y": 0,
+    "z": 39.34
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 113.95,
+    "y": 0,
+    "z": 165.42
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -171.06,
+    "y": 0,
+    "z": 54.13
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 41.12,
+    "y": 0,
+    "z": 158.99
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 110.67,
+    "y": 0,
+    "z": 133.63
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -55.24,
+    "y": 0,
+    "z": 112.94
+   },
+   "table": "loot.loose"
+  }
+ ],
+ "minLevel": 24,
+ "name": "Halden Complex",
+ "raidMinutes": 35,
+ "routes": {
+  "chem": [
+   {
+    "x": 110,
+    "y": 0.0,
+    "z": 70
+   },
+   {
+    "x": 180,
+    "y": 0.0,
+    "z": 80
+   },
+   {
+    "x": 180,
+    "y": 0.0,
+    "z": 130
+   },
+   {
+    "x": 120,
+    "y": 0.0,
+    "z": 130
+   }
+  ],
+  "plant": [
+   {
+    "x": -150,
+    "y": 0.0,
+    "z": -120
+   },
+   {
+    "x": -10,
+    "y": 0.0,
+    "z": -120
+   },
+   {
+    "x": 60,
+    "y": 0.0,
+    "z": -40
+   },
+   {
+    "x": -60,
+    "y": 0.0,
+    "z": 0
+   },
+   {
+    "x": -150,
+    "y": 0.0,
+    "z": 40
+   }
+  ]
+ },
+ "size": {
+  "x": 560,
+  "y": 560
+ },
+ "spawns": [
+  {
+   "pos": {
+    "x": -260,
+    "y": 0.0,
+    "z": 260
+   },
+   "side": "south",
+   "yaw": 0.7
+  },
+  {
+   "pos": {
+    "x": 260,
+    "y": 0.0,
+    "z": 260
+   },
+   "side": "south",
+   "yaw": -0.7
+  },
+  {
+   "pos": {
+    "x": 0,
+    "y": 0.0,
+    "z": 270
+   },
+   "side": "south",
+   "yaw": 0
+  }
+ ],
+ "storyAct": 5,
+ "switches": [],
+ "zones": [
+  {
+   "center": {
+    "x": 150,
+    "y": 0.0,
+    "z": 100
+   },
+   "gasMask": true,
+   "hot": true,
+   "id": "chem",
+   "name": "Chemical zone",
+   "radius": 70
+  },
+  {
+   "center": {
+    "x": 0,
+    "y": 0.0,
+    "z": -80
+   },
+   "hot": true,
+   "id": "control",
+   "name": "Control room",
+   "radius": 35
+  },
+  {
+   "center": {
+    "x": 80,
+    "y": 0.0,
+    "z": -120
+   },
+   "hot": true,
+   "id": "lab",
+   "name": "Lab",
+   "radius": 30
+  }
+ ]
+}

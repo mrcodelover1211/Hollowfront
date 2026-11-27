@@ -58,7 +58,8 @@ public struct LiveProjectile: Sendable {
 /// The raid's combat simulation. Deterministic for a given seed — the app only renders it.
 public struct CombatWorld: Sendable {
     public var content: ContentDatabase
-    public var colliders: [Collider] = []
+    public var colliders: [Collider] = [] { didSet { grid.rebuild(colliders) } }
+    public private(set) var grid = ColliderGrid()
     public private(set) var actors: [Int: Actor] = [:]
     public private(set) var projectiles: [LiveProjectile] = []
     public var events: [CombatEvent] = []
@@ -101,11 +102,14 @@ public struct CombatWorld: Sendable {
     /// First hit along a segment: (fraction, collider index) for static geometry. Used for bullets and AI line-of-sight.
     public func firstCollider(from a: Vec3, to b: Vec3) -> (t: Double, index: Int)? {
         var best: (Double, Int)?
-        for (i, c) in colliders.enumerated() {
-            if let t = c.box.intersect(from: a, to: b), t < (best?.0 ?? .infinity) { best = (t, i) }
+        for i in grid.query(segmentFrom: a, to: b) {
+            if let t = colliders[i].box.intersect(from: a, to: b), t < (best?.0 ?? .infinity) { best = (t, i) }
         }
         return best.map { (t: $0.0, index: $0.1) }
     }
+
+    /// Colliders near a point (for movement / cover queries).
+    public func colliders(near p: Vec3, radius: Double) -> [Collider] { grid.query(around: p, radius: radius).map { colliders[$0] } }
 
     public func lineOfSight(from a: Vec3, to b: Vec3) -> Bool {
         guard let hit = firstCollider(from: a, to: b) else { return true }

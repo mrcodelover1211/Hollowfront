@@ -17,7 +17,7 @@ final class AppModel {
     var previousScreen: Screen = .mainMenu
     var raid: RaidController?
     var profile: Profile
-    var settings: Settings
+    var settings: GameSettings
     var toast: String?
     var cutscene: CutsceneDefinition?
     @ObservationIgnored private var cutsceneQueue: [String] = []
@@ -39,7 +39,7 @@ final class AppModel {
         for issue in content.issues { print("[content] \(issue)") }
         let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first
         store = docs.map { SaveStore(directory: $0.appendingPathComponent("HollowFront", isDirectory: true)) }
-        settings = Settings.load()
+        settings = GameSettings.load()
         var loaded: Profile?
         do { loaded = try store?.load() } catch { saveError = "Save could not be read (\(error)). Starting a new profile; the old file is kept as .bak." }
         profile = loaded ?? Profile.newGame(content: content)
@@ -149,7 +149,7 @@ final class AppModel {
     }
 }
 
-struct Settings: Codable, Equatable {
+struct GameSettings: Codable, Equatable {
     enum Quality: String, Codable, CaseIterable { case low, medium, high }
     var lookSensitivity = 1.0
     var adsSensitivity = 0.55
@@ -168,8 +168,8 @@ struct Settings: Codable, Equatable {
     var shadows: Bool { quality != .low }
 
     static let key = "hollowfront.settings"
-    static func load() -> Settings {
-        guard let d = UserDefaults.standard.data(forKey: key), let s = try? JSONDecoder().decode(Settings.self, from: d) else { return Settings() }
+    static func load() -> GameSettings {
+        guard let d = UserDefaults.standard.data(forKey: key), let s = try? JSONDecoder().decode(GameSettings.self, from: d) else { return GameSettings() }
         return s
     }
     func save() { if let d = try? JSONEncoder().encode(self) { UserDefaults.standard.set(d, forKey: Self.key) } }
@@ -178,7 +178,7 @@ struct Settings: Codable, Equatable {
     // Tolerant decoding so adding settings never resets the user's HUD layout.
     init(from decoder: any Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        let d = Settings()
+        let d = GameSettings()
         lookSensitivity = (try? c.decode(Double.self, forKey: .lookSensitivity)) ?? d.lookSensitivity
         adsSensitivity = (try? c.decode(Double.self, forKey: .adsSensitivity)) ?? d.adsSensitivity
         gyroAim = (try? c.decode(Bool.self, forKey: .gyroAim)) ?? d.gyroAim

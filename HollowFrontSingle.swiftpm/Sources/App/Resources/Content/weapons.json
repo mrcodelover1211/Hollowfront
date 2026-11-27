@@ -1,0 +1,693 @@
+{
+ "entries": [
+  {
+   "accuracyMOA": 9,
+   "caliber": "9x19",
+   "effectiveRange": 50,
+   "ergonomics": 82,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 450,
+   "id": "wpn.glock17",
+   "itemId": "item.glock17",
+   "magazineCapacity": 17,
+   "mount": "glock",
+   "muzzleVelocity": 375,
+   "recoilHorizontal": 280,
+   "recoilVertical": 430,
+   "slots": [
+    "muzzle",
+    "magazine",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "pistol"
+  },
+  {
+   "accuracyMOA": 8,
+   "caliber": ".45",
+   "effectiveRange": 45,
+   "ergonomics": 78,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 400,
+   "id": "wpn.m1911",
+   "itemId": "item.m1911",
+   "magazineCapacity": 7,
+   "mount": "m1911",
+   "muzzleVelocity": 250,
+   "recoilHorizontal": 300,
+   "recoilVertical": 520,
+   "slots": [
+    "muzzle",
+    "magazine",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "pistol"
+  },
+  {
+   "accuracyMOA": 7,
+   "caliber": ".50ae",
+   "effectiveRange": 60,
+   "ergonomics": 60,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 250,
+   "id": "wpn.deagle",
+   "itemId": "item.deagle",
+   "magazineCapacity": 7,
+   "mount": "deagle",
+   "muzzleVelocity": 470,
+   "recoilHorizontal": 500,
+   "recoilVertical": 900,
+   "slots": [
+    "muzzle",
+    "magazine",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "pistol"
+  },
+  {
+   "accuracyMOA": 8,
+   "caliber": "9x19",
+   "effectiveRange": 50,
+   "ergonomics": 84,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 400,
+   "id": "wpn.p226",
+   "itemId": "item.p226",
+   "magazineCapacity": 15,
+   "mount": "p226",
+   "muzzleVelocity": 370,
+   "recoilHorizontal": 260,
+   "recoilVertical": 410,
+   "slots": [
+    "muzzle",
+    "magazine",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "pistol"
+  },
+  {
+   "accuracyMOA": 6,
+   "caliber": "9x19",
+   "effectiveRange": 100,
+   "ergonomics": 72,
+   "fireModes": [
+    "single",
+    "burst",
+    "auto"
+   ],
+   "fireRateRPM": 800,
+   "id": "wpn.mp5",
+   "itemId": "item.mp5",
+   "magazineCapacity": 30,
+   "mount": "mp5",
+   "muzzleVelocity": 400,
+   "recoilHorizontal": 160,
+   "recoilVertical": 40,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "smg"
+  },
+  {
+   "accuracyMOA": 7,
+   "caliber": ".45",
+   "effectiveRange": 80,
+   "ergonomics": 60,
+   "fireModes": [
+    "single",
+    "burst",
+    "auto"
+   ],
+   "fireRateRPM": 1100,
+   "id": "wpn.vector",
+   "itemId": "item.vector",
+   "magazineCapacity": 25,
+   "mount": "picatinny",
+   "muzzleVelocity": 290,
+   "recoilHorizontal": 140,
+   "recoilVertical": 30,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "smg"
+  },
+  {
+   "accuracyMOA": 6.5,
+   "caliber": ".45",
+   "effectiveRange": 90,
+   "ergonomics": 62,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 600,
+   "id": "wpn.ump45",
+   "itemId": "item.ump45",
+   "magazineCapacity": 25,
+   "mount": "picatinny",
+   "muzzleVelocity": 300,
+   "recoilHorizontal": 190,
+   "recoilVertical": 55,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "smg"
+  },
+  {
+   "accuracyMOA": 4,
+   "caliber": "5.7x28",
+   "effectiveRange": 150,
+   "ergonomics": 74,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 900,
+   "id": "wpn.p90",
+   "itemId": "item.p90",
+   "magazineCapacity": 50,
+   "mount": "picatinny",
+   "muzzleVelocity": 715,
+   "recoilHorizontal": 120,
+   "recoilVertical": 45,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "smg"
+  },
+  {
+   "accuracyMOA": 4,
+   "caliber": "4.6x30",
+   "effectiveRange": 150,
+   "ergonomics": 80,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 950,
+   "id": "wpn.mp7",
+   "itemId": "item.mp7",
+   "magazineCapacity": 40,
+   "mount": "picatinny",
+   "muzzleVelocity": 735,
+   "recoilHorizontal": 110,
+   "recoilVertical": 40,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "smg"
+  },
+  {
+   "accuracyMOA": 3.4,
+   "caliber": "5.45x39",
+   "effectiveRange": 350,
+   "ergonomics": 44,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 650,
+   "id": "wpn.ak74n",
+   "itemId": "item.ak74n",
+   "magazineCapacity": 30,
+   "mount": "ak",
+   "muzzleVelocity": 880,
+   "recoilHorizontal": 320,
+   "recoilVertical": 140,
+   "slots": [
+    "muzzle",
+    "barrel",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "assaultRifle"
+  },
+  {
+   "accuracyMOA": 3.8,
+   "caliber": "7.62x39",
+   "effectiveRange": 300,
+   "ergonomics": 40,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 600,
+   "id": "wpn.akm",
+   "itemId": "item.akm",
+   "magazineCapacity": 30,
+   "mount": "ak",
+   "muzzleVelocity": 715,
+   "recoilHorizontal": 380,
+   "recoilVertical": 180,
+   "slots": [
+    "muzzle",
+    "barrel",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "assaultRifle"
+  },
+  {
+   "accuracyMOA": 2.8,
+   "caliber": "5.56x45",
+   "effectiveRange": 400,
+   "ergonomics": 52,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 800,
+   "id": "wpn.m4a1",
+   "itemId": "item.m4a1",
+   "magazineCapacity": 30,
+   "mount": "ar15",
+   "muzzleVelocity": 880,
+   "recoilHorizontal": 260,
+   "recoilVertical": 110,
+   "slots": [
+    "muzzle",
+    "barrel",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "assaultRifle"
+  },
+  {
+   "accuracyMOA": 2.5,
+   "caliber": "5.56x45",
+   "effectiveRange": 420,
+   "ergonomics": 50,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 850,
+   "id": "wpn.hk416",
+   "itemId": "item.hk416",
+   "magazineCapacity": 30,
+   "mount": "ar15",
+   "muzzleVelocity": 890,
+   "recoilHorizontal": 240,
+   "recoilVertical": 100,
+   "slots": [
+    "muzzle",
+    "barrel",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "assaultRifle"
+  },
+  {
+   "accuracyMOA": 4,
+   "caliber": "9x39",
+   "effectiveRange": 200,
+   "ergonomics": 58,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 900,
+   "id": "wpn.asval",
+   "itemId": "item.asval",
+   "magazineCapacity": 20,
+   "mount": "val",
+   "muzzleVelocity": 295,
+   "recoilHorizontal": 180,
+   "recoilVertical": 60,
+   "slots": [
+    "muzzle",
+    "barrel",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": true,
+   "weaponClass": "assaultRifle"
+  },
+  {
+   "accuracyMOA": 2.5,
+   "caliber": "7.62x39",
+   "effectiveRange": 400,
+   "ergonomics": 48,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 400,
+   "id": "wpn.sks",
+   "itemId": "item.sks",
+   "magazineCapacity": 10,
+   "mount": "sks",
+   "muzzleVelocity": 735,
+   "recoilHorizontal": 300,
+   "recoilVertical": 200,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "dmr"
+  },
+  {
+   "accuracyMOA": 1.6,
+   "caliber": "7.62x54r",
+   "effectiveRange": 800,
+   "ergonomics": 30,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 300,
+   "id": "wpn.svd",
+   "itemId": "item.svd",
+   "magazineCapacity": 10,
+   "mount": "svd",
+   "muzzleVelocity": 830,
+   "recoilHorizontal": 400,
+   "recoilVertical": 300,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "dmr"
+  },
+  {
+   "accuracyMOA": 1.5,
+   "caliber": "7.62x51",
+   "effectiveRange": 700,
+   "ergonomics": 34,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 700,
+   "id": "wpn.mk14",
+   "itemId": "item.mk14",
+   "magazineCapacity": 20,
+   "mount": "picatinny",
+   "muzzleVelocity": 850,
+   "recoilHorizontal": 360,
+   "recoilVertical": 260,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "dmr"
+  },
+  {
+   "accuracyMOA": 2.2,
+   "caliber": "7.62x51",
+   "effectiveRange": 600,
+   "ergonomics": 36,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 650,
+   "id": "wpn.fal",
+   "itemId": "item.fal",
+   "magazineCapacity": 20,
+   "mount": "fal",
+   "muzzleVelocity": 820,
+   "recoilHorizontal": 420,
+   "recoilVertical": 230,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "battleRifle"
+  },
+  {
+   "accuracyMOA": 1.9,
+   "caliber": "7.62x51",
+   "effectiveRange": 600,
+   "ergonomics": 42,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 600,
+   "id": "wpn.scarh",
+   "itemId": "item.scarh",
+   "magazineCapacity": 20,
+   "mount": "scar",
+   "muzzleVelocity": 790,
+   "recoilHorizontal": 390,
+   "recoilVertical": 210,
+   "slots": [
+    "muzzle",
+    "handguard",
+    "stock",
+    "pistolGrip",
+    "magazine",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "battleRifle"
+  },
+  {
+   "accuracyMOA": 2,
+   "caliber": "7.62x54r",
+   "effectiveRange": 900,
+   "ergonomics": 28,
+   "fireModes": [
+    "bolt"
+   ],
+   "fireRateRPM": 50,
+   "id": "wpn.mosin",
+   "itemId": "item.mosin",
+   "magazineCapacity": 5,
+   "mount": "mosin",
+   "muzzleVelocity": 865,
+   "recoilHorizontal": 500,
+   "recoilVertical": 420,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "sniper"
+  },
+  {
+   "accuracyMOA": 0.8,
+   "caliber": "7.62x51",
+   "effectiveRange": 1000,
+   "ergonomics": 36,
+   "fireModes": [
+    "bolt"
+   ],
+   "fireRateRPM": 50,
+   "id": "wpn.m700",
+   "itemId": "item.m700",
+   "magazineCapacity": 5,
+   "mount": "picatinny",
+   "muzzleVelocity": 850,
+   "recoilHorizontal": 450,
+   "recoilVertical": 380,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "sniper"
+  },
+  {
+   "accuracyMOA": 0.5,
+   "caliber": ".338",
+   "effectiveRange": 1500,
+   "ergonomics": 30,
+   "fireModes": [
+    "bolt"
+   ],
+   "fireRateRPM": 45,
+   "id": "wpn.axmc",
+   "itemId": "item.axmc",
+   "magazineCapacity": 10,
+   "mount": "picatinny",
+   "muzzleVelocity": 900,
+   "recoilHorizontal": 600,
+   "recoilVertical": 600,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "sniper"
+  },
+  {
+   "accuracyMOA": 30,
+   "caliber": "12g",
+   "effectiveRange": 40,
+   "ergonomics": 48,
+   "fireModes": [
+    "pump"
+   ],
+   "fireRateRPM": 70,
+   "id": "wpn.m870",
+   "itemId": "item.m870",
+   "magazineCapacity": 6,
+   "mount": "m870",
+   "muzzleVelocity": 410,
+   "recoilHorizontal": 500,
+   "recoilVertical": 600,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "shotgun"
+  },
+  {
+   "accuracyMOA": 28,
+   "caliber": "12g",
+   "effectiveRange": 40,
+   "ergonomics": 42,
+   "fireModes": [
+    "single"
+   ],
+   "fireRateRPM": 300,
+   "id": "wpn.saiga12",
+   "itemId": "item.saiga12",
+   "magazineCapacity": 8,
+   "mount": "ak",
+   "muzzleVelocity": 400,
+   "recoilHorizontal": 480,
+   "recoilVertical": 560,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic",
+    "tactical"
+   ],
+   "suppressed": false,
+   "weaponClass": "shotgun"
+  },
+  {
+   "accuracyMOA": 4,
+   "caliber": "7.62x54r",
+   "effectiveRange": 500,
+   "ergonomics": 18,
+   "fireModes": [
+    "auto"
+   ],
+   "fireRateRPM": 700,
+   "id": "wpn.pkm",
+   "itemId": "item.pkm",
+   "magazineCapacity": 100,
+   "mount": "pkm",
+   "muzzleVelocity": 825,
+   "recoilHorizontal": 420,
+   "recoilVertical": 150,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "lmg"
+  },
+  {
+   "accuracyMOA": 3.2,
+   "caliber": "5.45x39",
+   "effectiveRange": 400,
+   "ergonomics": 30,
+   "fireModes": [
+    "single",
+    "auto"
+   ],
+   "fireRateRPM": 700,
+   "id": "wpn.rpk16",
+   "itemId": "item.rpk16",
+   "magazineCapacity": 95,
+   "mount": "ak",
+   "muzzleVelocity": 900,
+   "recoilHorizontal": 300,
+   "recoilVertical": 120,
+   "slots": [
+    "muzzle",
+    "stock",
+    "optic"
+   ],
+   "suppressed": false,
+   "weaponClass": "lmg"
+  }
+ ],
+ "version": 1
+}

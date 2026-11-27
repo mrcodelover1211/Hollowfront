@@ -1,0 +1,198 @@
+{
+ "actors": [
+  {
+   "color": "#5A2F4A",
+   "id": "kreel",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -0.6,
+      "y": 0,
+      "z": -0.8
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0.3
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0.6,
+      "y": 0,
+      "z": 1.2
+     },
+     "pose": "sit",
+     "t": 0,
+     "yaw": 3.6
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "id": "lamp",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 2.4,
+      "z": -0.2
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "light"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": 0
+   },
+   "pos": {
+    "x": 0,
+    "y": 2.2,
+    "z": 6
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 35,
+   "lookAt": {
+    "x": -0.6,
+    "y": 1.5,
+    "z": -0.8
+   },
+   "pos": {
+    "x": 1.5,
+    "y": 1.6,
+    "z": 1.5
+   },
+   "shake": 0,
+   "t": 8
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": 0
+   },
+   "pos": {
+    "x": 0,
+    "y": 3,
+    "z": 8
+   },
+   "shake": 0,
+   "t": 16
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+   },
+   "pos": {
+    "x": -6,
+    "y": 8,
+    "z": 18
+   },
+   "shake": 0,
+   "t": 24
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+   },
+   "pos": {
+    "x": -10,
+    "y": 14,
+    "z": 30
+   },
+   "shake": 0,
+   "t": 32
+  }
+ ],
+ "duration": 32,
+ "environment": "ferry_night",
+ "events": [
+  {
+   "duration": 4.5,
+   "speaker": "Bastian Kreel",
+   "t": 1,
+   "text": "Halden Holdings paid more than I ever imagined. Your cut, as promised.",
+   "type": "subtitle",
+   "voice": 0.95
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Ghostline",
+   "t": 6.5,
+   "text": "The Directorate answers to me now. So do you.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Bastian Kreel",
+   "t": 11,
+   "text": "Of course. The zone needs a strong hand.",
+   "type": "subtitle",
+   "voice": 0.95
+  },
+  {
+   "duration": 4,
+   "speaker": "Rook",
+   "t": 16,
+   "text": "...Ghostline? The uplink's still hot. Why aren't you sending?",
+   "type": "radio",
+   "voice": 1.35
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Ghostline",
+   "t": 21,
+   "text": "Shut it down, Rook.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 3,
+   "t": 26,
+   "type": "fade",
+   "value": 1
+  },
+  {
+   "duration": 3.5,
+   "t": 28,
+   "text": "THE ZONE HAS A NEW MASTER",
+   "type": "title"
+  }
+ ],
+ "id": "ending_power",
+ "letterbox": true,
+ "title": "Ending: New Order"
+}

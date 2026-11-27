@@ -270,7 +270,7 @@ public struct AISystem: Sendable {
     /// Find a spot near `near` whose line to `threat` is blocked by geometry. `away` biases further from the threat.
     public func coverPoint(from threat: Vec3, near: Vec3, world: CombatWorld, rng: inout SeededRNG, away: Bool) -> Vec3? {
         var best: (Vec3, Double)?
-        for c in world.colliders where c.box.max.y >= 1.0 && c.box.max.y - c.box.min.y >= 0.9 {
+        for c in world.colliders(near: near, radius: 30) where c.box.max.y >= 1.0 && c.box.max.y - c.box.min.y >= 0.9 {
             let center = Vec3((c.box.min.x + c.box.max.x) / 2, 0, (c.box.min.z + c.box.max.z) / 2)
             let d = (center - near).horizontalLength
             guard d < 30 else { continue }
@@ -389,6 +389,7 @@ public struct AISystem: Sendable {
 
         // Movement with simple obstacle avoidance.
         var newPos = me.position
+        let nearby = world.colliders(near: me.position, radius: 4)
         if let m = moveTarget {
             let to = Vec3(m.x - me.position.x, 0, m.z - me.position.z)
             if to.length > 0.4 {
@@ -398,9 +399,9 @@ public struct AISystem: Sendable {
                     let c = cos(angle), s = sin(angle)
                     let d2 = Vec3(dir.x * c - dir.z * s, 0, dir.x * s + dir.z * c)
                     let cand = me.position + d2 * step
-                    if !Self.blocked(cand, world.colliders) { dir = d2; newPos = cand; break }
+                    if !Self.blocked(cand, nearby) { dir = d2; newPos = cand; break }
                 }
-                newPos.y = Self.ground(at: newPos, world.colliders, current: me.position.y)
+                newPos.y = Self.ground(at: newPos, nearby, current: me.position.y)
             }
             // Stuck detection → pick a new random goal.
             if (newPos - ag.lastPos).horizontalLength < 0.01 { ag.stuckTime += dt } else { ag.stuckTime = 0 }

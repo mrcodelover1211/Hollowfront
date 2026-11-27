@@ -17,3 +17,22 @@ final class CollisionTests: XCTestCase {
         XCTAssertNil(h.raycast(from: Vec3(2, 1.3, 0), to: Vec3(2, 1.3, -40)))
     }
 }
+
+final class GridTests: XCTestCase {
+    func testGridMatchesBruteForce() {
+        var rng = SeededRNG(seed: 3)
+        var cs: [Collider] = []
+        for _ in 0..<400 {
+            let c = Vec3(rng.range(-200...200), 0, rng.range(-200...200))
+            cs.append(Collider(box: AABB(center: c + Vec3(0, 1, 0), size: Vec3(rng.range(0.5...20), 2, rng.range(0.5...20)))))
+        }
+        var w = CombatWorld(content: ContentDatabase())
+        w.colliders = cs
+        for _ in 0..<300 {
+            let a = Vec3(rng.range(-220...220), 1, rng.range(-220...220)), b = a + Vec3(rng.range(-80...80), 0, rng.range(-80...80))
+            var brute: Double?
+            for c in cs { if let t = c.box.intersect(from: a, to: b), t < (brute ?? .infinity) { brute = t } }
+            XCTAssertEqual(w.firstCollider(from: a, to: b)?.t, brute)
+        }
+    }
+}

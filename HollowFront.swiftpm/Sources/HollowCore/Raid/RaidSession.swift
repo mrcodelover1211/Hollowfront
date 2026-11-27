@@ -515,7 +515,7 @@ public struct RaidSession: Sendable {
         player.tuning.maxStamina = 100 * (1 + 0.02 * Double(skills.level(.endurance)))
         if alive {
             let before = player.position
-            player.step(input.move, dt: dt, colliders: world.colliders)
+            player.step(input.move, dt: dt, colliders: world.colliders(near: player.position, radius: 6))
             let moved = (player.position - before).horizontalLength
             if player.isSprinting { skills.add(.endurance, dt * 0.6) }
             if weight > 25 && moved > 0 { skills.add(.strength, dt * 0.2) }

@@ -1,0 +1,241 @@
+{
+ "actors": [
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 6
+     },
+     "pose": "run",
+     "t": 0,
+     "yaw": 3.14
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -28
+     },
+     "pose": "run",
+     "t": 8,
+     "yaw": 3.14
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -30
+     },
+     "pose": "crouch",
+     "t": 9,
+     "yaw": 3.14
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "id": "flare",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -32
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "flare"
+  },
+  {
+   "color": "#5A5440",
+   "id": "raider1",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -25,
+      "y": 0,
+      "z": 12
+     },
+     "pose": "aim",
+     "t": 0,
+     "yaw": 2.0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -14,
+      "y": 0,
+      "z": -6
+     },
+     "pose": "run",
+     "t": 10,
+     "yaw": 2.4
+    }
+   ],
+   "kind": "human"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 60,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -20
+   },
+   "pos": {
+    "x": 6,
+    "y": 2,
+    "z": 10
+   },
+   "shake": 0.4,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -30
+   },
+   "pos": {
+    "x": 3,
+    "y": 1.6,
+    "z": -4
+   },
+   "shake": 0.5,
+   "t": 5
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 1,
+    "z": -30
+   },
+   "pos": {
+    "x": -6,
+    "y": 3,
+    "z": -24
+   },
+   "shake": 0,
+   "t": 9
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 0,
+    "z": -30
+   },
+   "pos": {
+    "x": 0,
+    "y": 6,
+    "z": -14
+   },
+   "shake": 0,
+   "t": 13
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 0,
+    "z": -30
+   },
+   "pos": {
+    "x": 0,
+    "y": 8,
+    "z": -10
+   },
+   "shake": 0,
+   "t": 18
+  }
+ ],
+ "duration": 18,
+ "environment": "farm_dusk",
+ "events": [
+  {
+   "duration": 3,
+   "speaker": "Rook",
+   "t": 0.5,
+   "text": "Flare's lit. Get in the zone and hold it!",
+   "type": "radio",
+   "voice": 1.35
+  },
+  {
+   "t": 2,
+   "target": "raider1",
+   "type": "muzzle"
+  },
+  {
+   "t": 4,
+   "target": "raider1",
+   "type": "muzzle"
+  },
+  {
+   "duration": 1,
+   "t": 9,
+   "text": "EXTRACTING  8",
+   "type": "title"
+  },
+  {
+   "duration": 1,
+   "t": 10,
+   "text": "EXTRACTING  6",
+   "type": "title"
+  },
+  {
+   "duration": 1.5,
+   "t": 11,
+   "type": "slowmo",
+   "value": 0.4
+  },
+  {
+   "duration": 1,
+   "t": 12,
+   "text": "EXTRACTING  4",
+   "type": "title"
+  },
+  {
+   "duration": 1,
+   "t": 14,
+   "text": "EXTRACTING  2",
+   "type": "title"
+  },
+  {
+   "duration": 1,
+   "t": 15.5,
+   "type": "fade",
+   "value": 1
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Mara Vos",
+   "t": 16,
+   "text": "Welcome back to the ferry, Ghostline. Try not to bleed on the deck.",
+   "type": "subtitle",
+   "voice": 1.05
+  }
+ ],
+ "id": "first_extract",
+ "letterbox": true,
+ "title": "First Extraction"
+}

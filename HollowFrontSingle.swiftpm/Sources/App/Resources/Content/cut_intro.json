@@ -1,0 +1,441 @@
+{
+ "actors": [
+  {
+   "id": "heli",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 30,
+      "z": 200
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 30,
+      "z": 0
+     },
+     "pose": "stand",
+     "t": 24,
+     "yaw": 0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 15,
+      "z": -80
+     },
+     "pose": "stand",
+     "t": 31,
+     "yaw": 0.2
+    },
+    {
+     "ease": "inQuad",
+     "pos": {
+      "x": 2,
+      "y": 1,
+      "z": -110
+     },
+     "pose": "stand",
+     "t": 34,
+     "yaw": 0.6
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 2,
+      "y": 0.5,
+      "z": -112
+     },
+     "pose": "stand",
+     "t": 46,
+     "yaw": 0.7
+    }
+   ],
+   "kind": "helicopter"
+  },
+  {
+   "id": "halden_fire",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 120,
+      "y": 0,
+      "z": -600
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "fire",
+   "size": {
+    "x": 60,
+    "y": 80,
+    "z": 60
+   }
+  },
+  {
+   "id": "halden_tower1",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 80,
+      "y": 0,
+      "z": -620
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "tower",
+   "size": {
+    "x": 12,
+    "y": 70,
+    "z": 12
+   }
+  },
+  {
+   "id": "halden_tower2",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 150,
+      "y": 0,
+      "z": -640
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "tower",
+   "size": {
+    "x": 10,
+    "y": 55,
+    "z": 10
+   }
+  },
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 3,
+      "y": 0,
+      "z": -114
+     },
+     "pose": "crouch",
+     "t": 37,
+     "yaw": 3.1
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 3,
+      "y": 0,
+      "z": -118
+     },
+     "pose": "stand",
+     "t": 42,
+     "yaw": 3.1
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 3,
+      "y": 0,
+      "z": -122
+     },
+     "pose": "run",
+     "t": 46,
+     "yaw": 3.1
+    }
+   ],
+   "kind": "human"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 20,
+    "z": 0
+   },
+   "pos": {
+    "x": 0,
+    "y": 60,
+    "z": 260
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 25,
+    "z": 0
+   },
+   "pos": {
+    "x": 10,
+    "y": 40,
+    "z": 140
+   },
+   "shake": 0.15,
+   "t": 8
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 30,
+    "z": -400
+   },
+   "pos": {
+    "x": -6,
+    "y": 34,
+    "z": 40
+   },
+   "shake": 0.2,
+   "t": 16
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 60,
+   "lookAt": {
+    "x": 0,
+    "y": 10,
+    "z": -300
+   },
+   "pos": {
+    "x": 4,
+    "y": 31,
+    "z": 0
+   },
+   "shake": 0.35,
+   "t": 24
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 65,
+   "lookAt": {
+    "x": 0,
+    "y": 8,
+    "z": -80
+   },
+   "pos": {
+    "x": 14,
+    "y": 12,
+    "z": -60
+   },
+   "shake": 0.6,
+   "t": 30
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 70,
+   "lookAt": {
+    "x": 0,
+    "y": 2,
+    "z": -110
+   },
+   "pos": {
+    "x": 8,
+    "y": 4,
+    "z": -100
+   },
+   "shake": 1.2,
+   "t": 34
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 60,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -130
+   },
+   "pos": {
+    "x": 3,
+    "y": 1.7,
+    "z": -112
+   },
+   "shake": 0.3,
+   "t": 38
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 6,
+    "z": -250
+   },
+   "pos": {
+    "x": 0,
+    "y": 2.5,
+    "z": -105
+   },
+   "shake": 0,
+   "t": 46
+  }
+ ],
+ "duration": 46,
+ "environment": "night_sea",
+ "events": [
+  {
+   "duration": 3,
+   "t": 0,
+   "type": "fade",
+   "value": 0
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Radio",
+   "t": 3,
+   "text": "...sector four is dark... repeat, sector four...",
+   "type": "radio",
+   "voice": 1.0
+  },
+  {
+   "duration": 3,
+   "speaker": "Pilot",
+   "t": 8,
+   "text": "Varask Peninsula. Two minutes.",
+   "type": "subtitle",
+   "voice": 0.85
+  },
+  {
+   "duration": 4.5,
+   "speaker": "Pilot",
+   "t": 12,
+   "text": "That glow on the horizon? That's Halden. Still burning after two years.",
+   "type": "subtitle",
+   "voice": 0.85
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Ghostline",
+   "t": 18,
+   "text": "I know what it is.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 3,
+   "speaker": "Pilot",
+   "t": 22,
+   "text": "Directorate air defence is up. I'm going low.",
+   "type": "subtitle",
+   "voice": 0.85
+  },
+  {
+   "t": 27,
+   "text": "alarm",
+   "type": "sound"
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Pilot",
+   "t": 27,
+   "text": "Lock on! Hold on!",
+   "type": "subtitle",
+   "voice": 0.85
+  },
+  {
+   "duration": 0.4,
+   "t": 30,
+   "type": "flash"
+  },
+  {
+   "duration": 0.6,
+   "pos": {
+    "x": -10,
+    "y": 25,
+    "z": -60
+   },
+   "t": 30,
+   "type": "explosion"
+  },
+  {
+   "duration": 3,
+   "t": 31,
+   "type": "shake",
+   "value": 1.0
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Pilot",
+   "t": 31,
+   "text": "We're hit! Going down!",
+   "type": "subtitle",
+   "voice": 0.85
+  },
+  {
+   "duration": 0.8,
+   "pos": {
+    "x": 2,
+    "y": 1,
+    "z": -110
+   },
+   "t": 34,
+   "type": "explosion"
+  },
+  {
+   "duration": 0.2,
+   "t": 34,
+   "type": "fade",
+   "value": 1
+  },
+  {
+   "duration": 1.5,
+   "t": 35.5,
+   "type": "fade",
+   "value": 0
+  },
+  {
+   "duration": 3,
+   "speaker": "Ghostline",
+   "t": 38,
+   "text": "...Still breathing. Good.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 4,
+   "speaker": "Rook",
+   "t": 41,
+   "text": "Whoa, you're alive! Okay. Head for the ferry. Mara's waiting.",
+   "type": "radio",
+   "voice": 1.35
+  },
+  {
+   "duration": 3,
+   "t": 43,
+   "text": "HOLLOW FRONT",
+   "type": "title"
+  }
+ ],
+ "id": "intro",
+ "letterbox": true,
+ "music": "drone",
+ "title": "Intro"
+}

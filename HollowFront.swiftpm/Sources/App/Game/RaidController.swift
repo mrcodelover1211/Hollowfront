@@ -9,7 +9,7 @@ final class RaidController {
     @ObservationIgnored var session: RaidSession
     @ObservationIgnored unowned let app: AppModel
     var content: ContentDatabase { session.content }
-    var settings: Settings { app.settings }
+    var settings: GameSettings { app.settings }
 
     // Input accumulators
     @ObservationIgnored var touchMove: Vec2 = .zero

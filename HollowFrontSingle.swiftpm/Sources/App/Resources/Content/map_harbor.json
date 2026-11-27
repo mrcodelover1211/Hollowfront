@@ -1,0 +1,6023 @@
+{
+ "aiSpawns": [
+  {
+   "boss": "ferryman",
+   "count": 1,
+   "kind": "boss",
+   "pos": {
+    "x": 60,
+    "y": 0.0,
+    "z": -175
+   }
+  },
+  {
+   "count": 4,
+   "kind": "raider",
+   "pos": {
+    "x": -100,
+    "y": 0.0,
+    "z": -80
+   },
+   "route": "docks"
+  },
+  {
+   "count": 3,
+   "kind": "raider",
+   "pos": {
+    "x": 0,
+    "y": 0.0,
+    "z": 140
+   },
+   "route": "warehouses"
+  },
+  {
+   "count": 3,
+   "kind": "raider",
+   "pos": {
+    "x": 180,
+    "y": 0.0,
+    "z": -20
+   }
+  },
+  {
+   "count": 2,
+   "kind": "directorate",
+   "pos": {
+    "x": -200,
+    "y": 0.0,
+    "z": 150
+   }
+  },
+  {
+   "count": 2,
+   "kind": "rivalOperator",
+   "pos": {
+    "x": -200,
+    "y": 0.0,
+    "z": -50
+   }
+  },
+  {
+   "count": 3,
+   "kind": "rivalOperator",
+   "pos": {
+    "x": 200,
+    "y": 0.0,
+    "z": 200
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "color": "#1E2A33",
+   "kind": "sea",
+   "pos": {
+    "x": 0,
+    "y": 0,
+    "z": -230
+   },
+   "size": {
+    "x": 560,
+    "y": 0.05,
+    "z": 60
+   },
+   "solid": false
+  },
+  {
+   "color": "#55524C",
+   "kind": "seawall",
+   "pos": {
+    "x": 0,
+    "y": 0,
+    "z": -200
+   },
+   "size": {
+    "x": 560,
+    "y": 3,
+    "z": 2
+   }
+  },
+  {
+   "color": "#4A4740",
+   "kind": "pier",
+   "pos": {
+    "x": 60,
+    "y": 0,
+    "z": -170
+   },
+   "size": {
+    "x": 40,
+    "y": 1.2,
+    "z": 60
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 2.6,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -154.8,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 2.6,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 0.0,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 2.6,
+    "z": -120.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 2.6,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 5.2,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 2.6,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 2.6,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 2.6,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 5.2,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 2.6,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 5.2,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 0.0,
+    "z": -112.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 2.6,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -175.8,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -175.8,
+    "y": 2.6,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -175.8,
+    "y": 5.2,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 2.6,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 5.2,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -154.8,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -154.8,
+    "y": 2.6,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 0.0,
+    "z": -104.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 0.0,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 2.6,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 5.2,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 0.0,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 2.6,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 5.2,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 0.0,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -154.8,
+    "y": 0.0,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -154.8,
+    "y": 2.6,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 0.0,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 2.6,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 5.2,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 0.0,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 2.6,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 5.2,
+    "z": -96.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -175.8,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 2.6,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 2.6,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 2.6,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 5.2,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 0.0,
+    "z": -88.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -180.0,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -175.8,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -171.6,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -167.4,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -163.2,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -159.0,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -154.8,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -150.6,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -146.4,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 0.0,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 2.6,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -142.2,
+    "y": 5.2,
+    "z": -81.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 2.6,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 2.6,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 2.6,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 2.6,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 5.2,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 36.8,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 2.6,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 5.2,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 2.6,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 5.2,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 0.0,
+    "z": -60.0
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 2.6,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 5.2,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 2.6,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 5.2,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 2.6,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 5.2,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 2.6,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 0.0,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 2.6,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 5.2,
+    "z": -52.2
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 0.0,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 2.6,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 5.2,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 0.0,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 2.6,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 0.0,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 2.6,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 5.2,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 0.0,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 2.6,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 5.2,
+    "z": -44.4
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 2.6,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 0.0,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 32.6,
+    "y": 0.0,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 0.0,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 2.6,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 0.0,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 45.2,
+    "y": 2.6,
+    "z": -36.6
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 0.0,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 2.6,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 24.2,
+    "y": 5.2,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 0.0,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 2.6,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 28.4,
+    "y": 5.2,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 36.8,
+    "y": 0.0,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 36.8,
+    "y": 2.6,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 0.0,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 41.0,
+    "y": 2.6,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": 49.4,
+    "y": 0.0,
+    "z": -28.8
+   },
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 0.0,
+    "z": 60.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 2.6,
+    "z": 60.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 0.0,
+    "z": 68.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 2.6,
+    "z": 68.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 0.0,
+    "z": 72.6
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 2.6,
+    "z": 72.6
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 0.0,
+    "z": 76.8
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 2.6,
+    "z": 76.8
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 0.0,
+    "z": 81.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -140.0,
+    "y": 0.0,
+    "z": 89.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 0.0,
+    "z": 60.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 2.6,
+    "z": 60.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 0.0,
+    "z": 68.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 2.6,
+    "z": 68.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 0.0,
+    "z": 72.6
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 0.0,
+    "z": 76.8
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 2.6,
+    "z": 76.8
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 0.0,
+    "z": 85.2
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 2.6,
+    "z": 85.2
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -132.2,
+    "y": 0.0,
+    "z": 89.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 60.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 2.6,
+    "z": 60.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 64.2
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 68.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 2.6,
+    "z": 68.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 72.6
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 76.8
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#3F5E3A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 2.6,
+    "z": 76.8
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#5A5A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 85.2
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 0.0,
+    "z": 89.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -124.4,
+    "y": 2.6,
+    "z": 89.4
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -116.6,
+    "y": 0.0,
+    "z": 64.2
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -116.6,
+    "y": 0.0,
+    "z": 72.6
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#7A2E22",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -116.6,
+    "y": 2.6,
+    "z": 72.6
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#2E4A6A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -116.6,
+    "y": 0.0,
+    "z": 81.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#8A6A2A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -116.6,
+    "y": 2.6,
+    "z": 81.0
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#6A3A5A",
+   "kind": "container",
+   "material": "thinMetal",
+   "pos": {
+    "x": -116.6,
+    "y": 0.0,
+    "z": 85.2
+   },
+   "rotY": 90,
+   "size": {
+    "x": 2.5,
+    "y": 2.6,
+    "z": 6.1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": -66,
+    "y": 0,
+    "z": -156
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": -66,
+    "y": 0,
+    "z": -144
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": -54,
+    "y": 0,
+    "z": -156
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": -54,
+    "y": 0,
+    "z": -144
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_boom",
+   "material": "metal",
+   "pos": {
+    "x": -60,
+    "y": 30,
+    "z": -165
+   },
+   "size": {
+    "x": 4,
+    "y": 2,
+    "z": 70
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -130.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 0.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -130.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 0.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -131.4
+   },
+   "size": {
+    "x": 1.4,
+    "y": 1.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -132.1
+   },
+   "size": {
+    "x": 1.4,
+    "y": 1.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -132.8
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -133.5
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -134.2
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -134.9
+   },
+   "size": {
+    "x": 1.4,
+    "y": 3.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -135.6
+   },
+   "size": {
+    "x": 1.4,
+    "y": 3.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -136.3
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -137.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -137.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -138.4
+   },
+   "size": {
+    "x": 1.4,
+    "y": 5.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -139.1
+   },
+   "size": {
+    "x": 1.4,
+    "y": 5.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -139.8
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -140.5
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -141.2
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -141.9
+   },
+   "size": {
+    "x": 1.4,
+    "y": 7.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -142.6
+   },
+   "size": {
+    "x": 1.4,
+    "y": 7.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -143.3
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -144.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -51,
+    "y": 0,
+    "z": -144.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": -56,
+    "y": 0,
+    "z": -146.5
+   },
+   "size": {
+    "x": 12,
+    "y": 8.8,
+    "z": 3
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 54,
+    "y": 0,
+    "z": -156
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 54,
+    "y": 0,
+    "z": -144
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 66,
+    "y": 0,
+    "z": -156
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 66,
+    "y": 0,
+    "z": -144
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_boom",
+   "material": "metal",
+   "pos": {
+    "x": 60,
+    "y": 30,
+    "z": -165
+   },
+   "size": {
+    "x": 4,
+    "y": 2,
+    "z": 70
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -130.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 0.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -130.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 0.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -131.4
+   },
+   "size": {
+    "x": 1.4,
+    "y": 1.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -132.1
+   },
+   "size": {
+    "x": 1.4,
+    "y": 1.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -132.8
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -133.5
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -134.2
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -134.9
+   },
+   "size": {
+    "x": 1.4,
+    "y": 3.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -135.6
+   },
+   "size": {
+    "x": 1.4,
+    "y": 3.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -136.3
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -137.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -137.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -138.4
+   },
+   "size": {
+    "x": 1.4,
+    "y": 5.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -139.1
+   },
+   "size": {
+    "x": 1.4,
+    "y": 5.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -139.8
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -140.5
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -141.2
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -141.9
+   },
+   "size": {
+    "x": 1.4,
+    "y": 7.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -142.6
+   },
+   "size": {
+    "x": 1.4,
+    "y": 7.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -143.3
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -144.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 69,
+    "y": 0,
+    "z": -144.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 64,
+    "y": 0,
+    "z": -146.5
+   },
+   "size": {
+    "x": 12,
+    "y": 8.8,
+    "z": 3
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 154,
+    "y": 0,
+    "z": -156
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 154,
+    "y": 0,
+    "z": -144
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 166,
+    "y": 0,
+    "z": -156
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_leg",
+   "material": "metal",
+   "pos": {
+    "x": 166,
+    "y": 0,
+    "z": -144
+   },
+   "size": {
+    "x": 1,
+    "y": 30,
+    "z": 1
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "crane_boom",
+   "material": "metal",
+   "pos": {
+    "x": 160,
+    "y": 30,
+    "z": -165
+   },
+   "size": {
+    "x": 4,
+    "y": 2,
+    "z": 70
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -130.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 0.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -130.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 0.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -131.4
+   },
+   "size": {
+    "x": 1.4,
+    "y": 1.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -132.1
+   },
+   "size": {
+    "x": 1.4,
+    "y": 1.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -132.8
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -133.5
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -134.2
+   },
+   "size": {
+    "x": 1.4,
+    "y": 2.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -134.9
+   },
+   "size": {
+    "x": 1.4,
+    "y": 3.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -135.6
+   },
+   "size": {
+    "x": 1.4,
+    "y": 3.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -136.3
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -137.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -137.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 4.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -138.4
+   },
+   "size": {
+    "x": 1.4,
+    "y": 5.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -139.1
+   },
+   "size": {
+    "x": 1.4,
+    "y": 5.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -139.8
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -140.5
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -141.2
+   },
+   "size": {
+    "x": 1.4,
+    "y": 6.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -141.9
+   },
+   "size": {
+    "x": 1.4,
+    "y": 7.2,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -142.6
+   },
+   "size": {
+    "x": 1.4,
+    "y": 7.6,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -143.3
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.0,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -144.0
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.4,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 169,
+    "y": 0,
+    "z": -144.7
+   },
+   "size": {
+    "x": 1.4,
+    "y": 8.8,
+    "z": 0.72
+   }
+  },
+  {
+   "color": "#B8862A",
+   "kind": "floor",
+   "material": "metal",
+   "pos": {
+    "x": 164,
+    "y": 0,
+    "z": -146.5
+   },
+   "size": {
+    "x": 12,
+    "y": 8.8,
+    "z": 3
+   }
+  },
+  {
+   "color": "#3A2A22",
+   "kind": "hull",
+   "material": "metal",
+   "pos": {
+    "x": 60,
+    "y": 0,
+    "z": -175
+   },
+   "size": {
+    "x": 24,
+    "y": 9,
+    "z": 90
+   },
+   "solid": false,
+   "texture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": 57.8,
+    "y": 0.0,
+    "z": -176.82
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": 54.49,
+    "y": 3.0,
+    "z": -207.02
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#2F3A2A",
+   "kind": "loot_duffle",
+   "pos": {
+    "x": 60.02,
+    "y": 6.0,
+    "z": -193.94
+   },
+   "size": {
+    "x": 0.8,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#B8B8B0",
+   "kind": "loot_medbox",
+   "pos": {
+    "x": 59.05,
+    "y": 0.0,
+    "z": -178.79
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6A6E72",
+   "kind": "loot_filing",
+   "pos": {
+    "x": 63.35,
+    "y": 3.0,
+    "z": -169.03
+   },
+   "size": {
+    "x": 0.6,
+    "y": 1.3,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": 55.38,
+    "y": 6.0,
+    "z": -199.66
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": 60,
+    "y": 6,
+    "z": -210
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": 56,
+    "y": 6,
+    "z": -140
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#2F3A2A",
+   "kind": "loot_duffle",
+   "pos": {
+    "x": -190.32,
+    "y": 0,
+    "z": 141.46
+   },
+   "size": {
+    "x": 0.8,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6B5433",
+   "kind": "loot_toolbox",
+   "pos": {
+    "x": -210.18,
+    "y": 0,
+    "z": 141.83
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.3,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": -191.19,
+    "y": 0,
+    "z": 150.78
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#2F3A2A",
+   "kind": "loot_duffle",
+   "pos": {
+    "x": -108.56,
+    "y": 0,
+    "z": 162.4
+   },
+   "size": {
+    "x": 0.8,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6B5433",
+   "kind": "loot_toolbox",
+   "pos": {
+    "x": -124.44,
+    "y": 0,
+    "z": 158.68
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.3,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": -113.73,
+    "y": 0,
+    "z": 154.89
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#2F3A2A",
+   "kind": "loot_duffle",
+   "pos": {
+    "x": 108.18,
+    "y": 0,
+    "z": 138.24
+   },
+   "size": {
+    "x": 0.8,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6B5433",
+   "kind": "loot_toolbox",
+   "pos": {
+    "x": 87.64,
+    "y": 0,
+    "z": 137.03
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.3,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": 101.63,
+    "y": 0,
+    "z": 133.28
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#2F3A2A",
+   "kind": "loot_duffle",
+   "pos": {
+    "x": 200.95,
+    "y": 0,
+    "z": 128.1
+   },
+   "size": {
+    "x": 0.8,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6B5433",
+   "kind": "loot_toolbox",
+   "pos": {
+    "x": 190.31,
+    "y": 0,
+    "z": 127.69
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.3,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#4F5A3A",
+   "kind": "loot_weapon_crate",
+   "pos": {
+    "x": 195.13,
+    "y": 0,
+    "z": 120.72
+   },
+   "size": {
+    "x": 1.2,
+    "y": 0.6,
+    "z": 0.7
+   },
+   "solid": false
+  },
+  {
+   "color": "#6A6E72",
+   "kind": "loot_filing",
+   "pos": {
+    "x": 173.5,
+    "y": 0.0,
+    "z": -15.02
+   },
+   "size": {
+    "x": 0.6,
+    "y": 1.3,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#2A2A2E",
+   "kind": "loot_pc",
+   "pos": {
+    "x": 187.97,
+    "y": 3.2,
+    "z": -20.53
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.5,
+    "z": 0.5
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3A3E",
+   "kind": "loot_safe",
+   "pos": {
+    "x": 177.81,
+    "y": 6.4,
+    "z": -24.69
+   },
+   "size": {
+    "x": 0.7,
+    "y": 0.9,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#3E4A3A",
+   "kind": "loot_jacket",
+   "pos": {
+    "x": 182.26,
+    "y": 0.0,
+    "z": -16.1
+   },
+   "size": {
+    "x": 0.5,
+    "y": 0.1,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#6A6E72",
+   "kind": "loot_filing",
+   "pos": {
+    "x": 184,
+    "y": 6.4,
+    "z": -24
+   },
+   "size": {
+    "x": 0.6,
+    "y": 1.3,
+    "z": 0.6
+   },
+   "solid": false
+  },
+  {
+   "color": "#B8B8B0",
+   "kind": "loot_medbox",
+   "pos": {
+    "x": -42.56,
+    "y": 0,
+    "z": 117.25
+   },
+   "size": {
+    "x": 0.6,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -37.4,
+    "y": 0,
+    "z": 123.81
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#3A3530",
+   "kind": "rail",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": 50
+   },
+   "size": {
+    "x": 4,
+    "y": 0.2,
+    "z": 380
+   },
+   "solid": false
+  },
+  {
+   "color": "#5A3A2A",
+   "kind": "wagon",
+   "material": "thinMetal",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": -100
+   },
+   "size": {
+    "x": 3,
+    "y": 3.5,
+    "z": 16
+   }
+  },
+  {
+   "color": "#5A3A2A",
+   "kind": "wagon",
+   "material": "thinMetal",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": -78
+   },
+   "size": {
+    "x": 3,
+    "y": 3.5,
+    "z": 16
+   }
+  },
+  {
+   "color": "#5A3A2A",
+   "kind": "wagon",
+   "material": "thinMetal",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": -56
+   },
+   "size": {
+    "x": 3,
+    "y": 3.5,
+    "z": 16
+   }
+  },
+  {
+   "color": "#5A3A2A",
+   "kind": "wagon",
+   "material": "thinMetal",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": -34
+   },
+   "size": {
+    "x": 3,
+    "y": 3.5,
+    "z": 16
+   }
+  },
+  {
+   "color": "#5A3A2A",
+   "kind": "wagon",
+   "material": "thinMetal",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": -12
+   },
+   "size": {
+    "x": 3,
+    "y": 3.5,
+    "z": 16
+   }
+  },
+  {
+   "color": "#5A3A2A",
+   "kind": "wagon",
+   "material": "thinMetal",
+   "pos": {
+    "x": -240,
+    "y": 0,
+    "z": 10
+   },
+   "size": {
+    "x": 3,
+    "y": 3.5,
+    "z": 16
+   }
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -148.63,
+    "y": 0,
+    "z": -87.06
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 64.03,
+    "y": 0,
+    "z": -183.47
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 142.56,
+    "y": 0,
+    "z": -73.78
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 149.45,
+    "y": 0,
+    "z": -18.05
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -150.5,
+    "y": 0,
+    "z": -192.24
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -174.02,
+    "y": 0,
+    "z": -95.88
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 115.91,
+    "y": 0,
+    "z": 117.61
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 59.05,
+    "y": 0,
+    "z": -77.14
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 73.81,
+    "y": 0,
+    "z": 93.0
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -59.69,
+    "y": 0,
+    "z": -167.38
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -13.99,
+    "y": 0,
+    "z": -111.2
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -140.11,
+    "y": 0,
+    "z": -43.77
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -191.38,
+    "y": 0,
+    "z": 159.17
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -98.66,
+    "y": 0,
+    "z": 159.37
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 106.82,
+    "y": 0,
+    "z": -195.68
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 179.66,
+    "y": 0,
+    "z": 123.77
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 11.43,
+    "y": 0,
+    "z": 153.71
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -9.74,
+    "y": 0,
+    "z": -189.95
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -157.53,
+    "y": 0,
+    "z": -75.77
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": 161.11,
+    "y": 0,
+    "z": 131.79
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -171.92,
+    "y": 0,
+    "z": -60.04
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -174.8,
+    "y": 0,
+    "z": -108.63
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -66.54,
+    "y": 0,
+    "z": -34.23
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -157.54,
+    "y": 0,
+    "z": 63.04
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  },
+  {
+   "color": "#7A6A4A",
+   "kind": "loot_loose",
+   "pos": {
+    "x": -116.04,
+    "y": 0,
+    "z": 156.03
+   },
+   "size": {
+    "x": 0.3,
+    "y": 0.2,
+    "z": 0.3
+   },
+   "solid": false
+  }
+ ],
+ "buildings": [
+  {
+   "doors": [
+    "s",
+    "n"
+   ],
+   "floors": 3,
+   "interiorWalls": true,
+   "material": "metal",
+   "name": "Freighter",
+   "pos": {
+    "x": 60,
+    "y": 0.0,
+    "z": -175
+   },
+   "size": {
+    "x": 20,
+    "y": 3.0,
+    "z": 80
+   },
+   "wallTexture": "rusty_metal_diff_1k"
+  },
+  {
+   "color": "#6A6A66",
+   "doors": [
+    "s",
+    "n"
+   ],
+   "floors": 1,
+   "name": "Warehouse",
+   "pos": {
+    "x": -200,
+    "y": 0.0,
+    "z": 150
+   },
+   "size": {
+    "x": 30,
+    "y": 7,
+    "z": 22
+   },
+   "wallTexture": "concrete_floor_diff_1k"
+  },
+  {
+   "color": "#6A6A66",
+   "doors": [
+    "s",
+    "n"
+   ],
+   "floors": 1,
+   "name": "Warehouse",
+   "pos": {
+    "x": -120,
+    "y": 0.0,
+    "z": 160
+   },
+   "size": {
+    "x": 30,
+    "y": 7,
+    "z": 22
+   },
+   "wallTexture": "concrete_floor_diff_1k"
+  },
+  {
+   "color": "#6A6A66",
+   "doors": [
+    "s",
+    "n"
+   ],
+   "floors": 1,
+   "name": "Warehouse",
+   "pos": {
+    "x": 100,
+    "y": 0.0,
+    "z": 140
+   },
+   "size": {
+    "x": 30,
+    "y": 7,
+    "z": 22
+   },
+   "wallTexture": "concrete_floor_diff_1k"
+  },
+  {
+   "color": "#6A6A66",
+   "doors": [
+    "s",
+    "n"
+   ],
+   "floors": 1,
+   "name": "Warehouse",
+   "pos": {
+    "x": 190,
+    "y": 0.0,
+    "z": 120
+   },
+   "size": {
+    "x": 30,
+    "y": 7,
+    "z": 22
+   },
+   "wallTexture": "concrete_floor_diff_1k"
+  },
+  {
+   "doors": [
+    "w",
+    "s"
+   ],
+   "floors": 3,
+   "interiorWalls": true,
+   "name": "Customs office",
+   "pos": {
+    "x": 180,
+    "y": 0.0,
+    "z": -20
+   },
+   "size": {
+    "x": 22,
+    "y": 3.2,
+    "z": 14
+   },
+   "wallTexture": "red_brick_diff_1k"
+  },
+  {
+   "color": "#5A6E6A",
+   "doors": [
+    "s",
+    "e",
+    "w"
+   ],
+   "floors": 1,
+   "name": "Fish market",
+   "pos": {
+    "x": -40,
+    "y": 0.0,
+    "z": 120
+   },
+   "size": {
+    "x": 26,
+    "y": 5,
+    "z": 16
+   },
+   "wallTexture": "red_brick_diff_1k"
+  }
+ ],
+ "description": "A frozen cargo port: container mazes, cranes, warehouses and a docked freighter full of high-value loot. The Ferryman collects his toll here.",
+ "extracts": [
+  {
+   "cost": 12000,
+   "id": "ext.h_boat",
+   "kind": "paid",
+   "name": "Smuggler boat (paid)",
+   "pos": {
+    "x": -150,
+    "y": 0.0,
+    "z": -195
+   },
+   "radius": 6,
+   "seconds": 8
+  },
+  {
+   "id": "ext.h_rail",
+   "kind": "alwaysOpen",
+   "name": "Rail yard",
+   "pos": {
+    "x": -250,
+    "y": 0.0,
+    "z": -150
+   },
+   "radius": 6,
+   "seconds": 8,
+   "sides": [
+    "east"
+   ]
+  },
+  {
+   "id": "ext.h_breach",
+   "kind": "conditional",
+   "name": "Sea wall breach",
+   "pos": {
+    "x": 230,
+    "y": 0.0,
+    "z": -195
+   },
+   "radius": 6,
+   "requiresItem": "item.charge",
+   "seconds": 8
+  },
+  {
+   "id": "ext.h_gate",
+   "kind": "alwaysOpen",
+   "name": "Port gate",
+   "pos": {
+    "x": 260,
+    "y": 0.0,
+    "z": 240
+   },
+   "radius": 6,
+   "seconds": 8,
+   "sides": [
+    "west"
+   ]
+  },
+  {
+   "chance": 0.5,
+   "id": "ext.h_south",
+   "kind": "random",
+   "name": "Southern fence (may be available)",
+   "pos": {
+    "x": 0,
+    "y": 0.0,
+    "z": 255
+   },
+   "radius": 6,
+   "seconds": 8
+  }
+ ],
+ "fogColor": "#7A8088",
+ "groundColor": "#5A5A58",
+ "groundTexture": "concrete_floor_diff_1k",
+ "id": "map.harbor",
+ "lootPoints": [
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": 57.8,
+    "y": 0.0,
+    "z": -176.82
+   },
+   "table": "loot.weapon_crate"
+  },
+  {
+   "container": "safe",
+   "pos": {
+    "x": 54.49,
+    "y": 3.0,
+    "z": -207.02
+   },
+   "table": "loot.safe"
+  },
+  {
+   "container": "duffle",
+   "pos": {
+    "x": 60.02,
+    "y": 6.0,
+    "z": -193.94
+   },
+   "table": "loot.duffle"
+  },
+  {
+   "container": "medbox",
+   "pos": {
+    "x": 59.05,
+    "y": 0.0,
+    "z": -178.79
+   },
+   "table": "loot.medbox"
+  },
+  {
+   "container": "filing",
+   "pos": {
+    "x": 63.35,
+    "y": 3.0,
+    "z": -169.03
+   },
+   "table": "loot.filing"
+  },
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": 55.38,
+    "y": 6.0,
+    "z": -199.66
+   },
+   "table": "loot.armory"
+  },
+  {
+   "container": "safe",
+   "pos": {
+    "x": 60,
+    "y": 6,
+    "z": -210
+   },
+   "table": "loot.quest_ferryman_manifest"
+  },
+  {
+   "container": "safe",
+   "locked": "item.key_freighter",
+   "pos": {
+    "x": 56,
+    "y": 6,
+    "z": -140
+   },
+   "table": "loot.safe"
+  },
+  {
+   "container": "duffle",
+   "pos": {
+    "x": -190.32,
+    "y": 0,
+    "z": 141.46
+   },
+   "table": "loot.duffle"
+  },
+  {
+   "container": "toolbox",
+   "pos": {
+    "x": -210.18,
+    "y": 0,
+    "z": 141.83
+   },
+   "table": "loot.toolbox"
+  },
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": -191.19,
+    "y": 0,
+    "z": 150.78
+   },
+   "table": "loot.weapon_crate"
+  },
+  {
+   "container": "duffle",
+   "pos": {
+    "x": -108.56,
+    "y": 0,
+    "z": 162.4
+   },
+   "table": "loot.duffle"
+  },
+  {
+   "container": "toolbox",
+   "pos": {
+    "x": -124.44,
+    "y": 0,
+    "z": 158.68
+   },
+   "table": "loot.toolbox"
+  },
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": -113.73,
+    "y": 0,
+    "z": 154.89
+   },
+   "table": "loot.weapon_crate"
+  },
+  {
+   "container": "duffle",
+   "pos": {
+    "x": 108.18,
+    "y": 0,
+    "z": 138.24
+   },
+   "table": "loot.duffle"
+  },
+  {
+   "container": "toolbox",
+   "pos": {
+    "x": 87.64,
+    "y": 0,
+    "z": 137.03
+   },
+   "table": "loot.toolbox"
+  },
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": 101.63,
+    "y": 0,
+    "z": 133.28
+   },
+   "table": "loot.weapon_crate"
+  },
+  {
+   "container": "duffle",
+   "pos": {
+    "x": 200.95,
+    "y": 0,
+    "z": 128.1
+   },
+   "table": "loot.duffle"
+  },
+  {
+   "container": "toolbox",
+   "pos": {
+    "x": 190.31,
+    "y": 0,
+    "z": 127.69
+   },
+   "table": "loot.toolbox"
+  },
+  {
+   "container": "weapon_crate",
+   "pos": {
+    "x": 195.13,
+    "y": 0,
+    "z": 120.72
+   },
+   "table": "loot.weapon_crate"
+  },
+  {
+   "container": "filing",
+   "pos": {
+    "x": 173.5,
+    "y": 0.0,
+    "z": -15.02
+   },
+   "table": "loot.filing"
+  },
+  {
+   "container": "pc",
+   "pos": {
+    "x": 187.97,
+    "y": 3.2,
+    "z": -20.53
+   },
+   "table": "loot.pc"
+  },
+  {
+   "container": "safe",
+   "pos": {
+    "x": 177.81,
+    "y": 6.4,
+    "z": -24.69
+   },
+   "table": "loot.safe"
+  },
+  {
+   "container": "jacket",
+   "pos": {
+    "x": 182.26,
+    "y": 0.0,
+    "z": -16.1
+   },
+   "table": "loot.jacket"
+  },
+  {
+   "container": "filing",
+   "locked": "item.key_customs",
+   "pos": {
+    "x": 184,
+    "y": 6.4,
+    "z": -24
+   },
+   "table": "loot.quest_beacon_logs"
+  },
+  {
+   "container": "medbox",
+   "pos": {
+    "x": -42.56,
+    "y": 0,
+    "z": 117.25
+   },
+   "table": "loot.medbox"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -37.4,
+    "y": 0,
+    "z": 123.81
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -148.63,
+    "y": 0,
+    "z": -87.06
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 64.03,
+    "y": 0,
+    "z": -183.47
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 142.56,
+    "y": 0,
+    "z": -73.78
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 149.45,
+    "y": 0,
+    "z": -18.05
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -150.5,
+    "y": 0,
+    "z": -192.24
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -174.02,
+    "y": 0,
+    "z": -95.88
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 115.91,
+    "y": 0,
+    "z": 117.61
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 59.05,
+    "y": 0,
+    "z": -77.14
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 73.81,
+    "y": 0,
+    "z": 93.0
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -59.69,
+    "y": 0,
+    "z": -167.38
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -13.99,
+    "y": 0,
+    "z": -111.2
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -140.11,
+    "y": 0,
+    "z": -43.77
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -191.38,
+    "y": 0,
+    "z": 159.17
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -98.66,
+    "y": 0,
+    "z": 159.37
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 106.82,
+    "y": 0,
+    "z": -195.68
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 179.66,
+    "y": 0,
+    "z": 123.77
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 11.43,
+    "y": 0,
+    "z": 153.71
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -9.74,
+    "y": 0,
+    "z": -189.95
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -157.53,
+    "y": 0,
+    "z": -75.77
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": 161.11,
+    "y": 0,
+    "z": 131.79
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -171.92,
+    "y": 0,
+    "z": -60.04
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -174.8,
+    "y": 0,
+    "z": -108.63
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -66.54,
+    "y": 0,
+    "z": -34.23
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -157.54,
+    "y": 0,
+    "z": 63.04
+   },
+   "table": "loot.loose"
+  },
+  {
+   "container": "loose",
+   "pos": {
+    "x": -116.04,
+    "y": 0,
+    "z": 156.03
+   },
+   "table": "loot.loose"
+  }
+ ],
+ "minLevel": 5,
+ "name": "Grey Harbor",
+ "raidMinutes": 30,
+ "routes": {
+  "docks": [
+   {
+    "x": -60,
+    "y": 0.0,
+    "z": -140
+   },
+   {
+    "x": 60,
+    "y": 0.0,
+    "z": -140
+   },
+   {
+    "x": 160,
+    "y": 0.0,
+    "z": -140
+   },
+   {
+    "x": 160,
+    "y": 0.0,
+    "z": -60
+   },
+   {
+    "x": -60,
+    "y": 0.0,
+    "z": -60
+   }
+  ],
+  "warehouses": [
+   {
+    "x": -200,
+    "y": 0.0,
+    "z": 130
+   },
+   {
+    "x": -120,
+    "y": 0.0,
+    "z": 130
+   },
+   {
+    "x": 100,
+    "y": 0.0,
+    "z": 120
+   },
+   {
+    "x": 190,
+    "y": 0.0,
+    "z": 100
+   }
+  ]
+ },
+ "size": {
+  "x": 560,
+  "y": 520
+ },
+ "spawns": [
+  {
+   "pos": {
+    "x": -260,
+    "y": 0.0,
+    "z": 240
+   },
+   "side": "west",
+   "yaw": 0.8
+  },
+  {
+   "pos": {
+    "x": -260,
+    "y": 0.0,
+    "z": 0
+   },
+   "side": "west",
+   "yaw": 1.5
+  },
+  {
+   "pos": {
+    "x": 260,
+    "y": 0.0,
+    "z": 240
+   },
+   "side": "east",
+   "yaw": -0.8
+  },
+  {
+   "pos": {
+    "x": 260,
+    "y": 0.0,
+    "z": 60
+   },
+   "side": "east",
+   "yaw": -1.4
+  }
+ ],
+ "storyAct": 2,
+ "switches": [],
+ "zones": [
+  {
+   "center": {
+    "x": 60,
+    "y": 0.0,
+    "z": -175
+   },
+   "hot": true,
+   "id": "freighter",
+   "name": "Freighter",
+   "radius": 50
+  },
+  {
+   "center": {
+    "x": 180,
+    "y": 0.0,
+    "z": -20
+   },
+   "hot": true,
+   "id": "customs",
+   "name": "Customs",
+   "radius": 30
+  }
+ ]
+}

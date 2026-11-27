@@ -141,6 +141,7 @@ final class CutsceneStage {
     private var actors: [String: (def: CutsceneActor, entity: Entity)] = [:]
     private var rotors: [Entity] = []
     private var fires: [PointLight] = []
+    private var fireBase: [ObjectIdentifier: Float] = [:]
     private let explosionLight = PointLight()
     private var explosionTime = -10.0
     private var muzzleLights: [String: (PointLight, Double)] = [:]
@@ -287,7 +288,10 @@ final class CutsceneStage {
             if a.def.kind == "human" { HumanFigure.pose(a.entity, s.pose, t: t) }
         }
         for r in rotors { r.orientation = simd_quatf(angle: Float(t * 25), axis: [0, 1, 0]) }
-        for f in fires { f.light.intensity *= Float(0.97 + 0.06 * abs(sin(t * 13))); f.light.intensity = max(f.light.intensity, 10_000) }
+        for (i, f) in fires.enumerated() {
+            let base = fireBase[ObjectIdentifier(f)] ?? { fireBase[ObjectIdentifier(f)] = f.light.intensity; return f.light.intensity }()
+            f.light.intensity = base * Float(0.8 + 0.2 * abs(sin(t * 13 + Double(i))) + 0.1 * sin(t * 31))
+        }
         let age = t - explosionTime
         explosionLight.light.intensity = age < 0.6 ? Float(3_000_000 * (1 - age / 0.6)) : 0
         for (id, (l, born)) in muzzleLights { l.light.intensity = t - born < 0.06 ? 40_000 : 0; if t - born > 1 { muzzleLights[id] = nil } }

@@ -1,0 +1,392 @@
+{
+ "actors": [
+  {
+   "color": "#2E302E",
+   "id": "truck1",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 60
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -36
+     },
+     "pose": "stand",
+     "t": 14,
+     "yaw": 0
+    },
+    {
+     "ease": "outQuad",
+     "pos": {
+      "x": 2,
+      "y": 0,
+      "z": -40
+     },
+     "pose": "stand",
+     "t": 15,
+     "yaw": 0.6
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 3,
+      "y": 0,
+      "z": -41
+     },
+     "pose": "stand",
+     "t": 26,
+     "yaw": 0.7
+    }
+   ],
+   "kind": "truck"
+  },
+  {
+   "color": "#2E302E",
+   "id": "truck2",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 80
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -14
+     },
+     "pose": "stand",
+     "t": 14,
+     "yaw": 0
+    },
+    {
+     "ease": "outQuad",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -20
+     },
+     "pose": "stand",
+     "t": 16,
+     "yaw": 0
+    }
+   ],
+   "kind": "truck"
+  },
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 14,
+      "y": 0,
+      "z": -30
+     },
+     "pose": "crouch",
+     "t": 0,
+     "yaw": 1.6
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 12,
+      "y": 0,
+      "z": -32
+     },
+     "pose": "aim",
+     "t": 16,
+     "yaw": 1.6
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "armband": true,
+   "color": "#222226",
+   "id": "dir1",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -20
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -3,
+      "y": 0,
+      "z": -22
+     },
+     "pose": "aim",
+     "t": 17,
+     "yaw": -1.2
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -3,
+      "y": 0,
+      "z": -22
+     },
+     "pose": "dead",
+     "t": 20,
+     "yaw": -1.2
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "armband": true,
+   "color": "#222226",
+   "id": "dir2",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 1,
+      "y": 0,
+      "z": -16
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -4,
+      "y": 0,
+      "z": -14
+     },
+     "pose": "aim",
+     "t": 18,
+     "yaw": -1.4
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "id": "smoke",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 2,
+      "y": 0,
+      "z": -40
+     },
+     "pose": "stand",
+     "t": 14,
+     "yaw": 0
+    }
+   ],
+   "kind": "smoke"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pos": {
+    "x": -40,
+    "y": 30,
+    "z": 40
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 1,
+    "z": -20
+   },
+   "pos": {
+    "x": -12,
+    "y": 4,
+    "z": 10
+   },
+   "shake": 0,
+   "t": 6
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -30
+   },
+   "pos": {
+    "x": 8,
+    "y": 2,
+    "z": -10
+   },
+   "shake": 0.2,
+   "t": 11
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 60,
+   "lookAt": {
+    "x": 0,
+    "y": 2,
+    "z": -35
+   },
+   "pos": {
+    "x": 6,
+    "y": 3,
+    "z": -20
+   },
+   "shake": 1.4,
+   "t": 14
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 1,
+    "z": -40
+   },
+   "pos": {
+    "x": -10,
+    "y": 6,
+    "z": -30
+   },
+   "shake": 0.3,
+   "t": 19
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 0,
+    "z": -45
+   },
+   "pos": {
+    "x": -30,
+    "y": 20,
+    "z": -10
+   },
+   "shake": 0,
+   "t": 26
+  }
+ ],
+ "duration": 26,
+ "environment": "mountain_road",
+ "events": [
+  {
+   "duration": 4,
+   "speaker": "Rook",
+   "t": 1,
+   "text": "Convoy's on the pass. Three trucks. Brandt's beacon is in the lead one.",
+   "type": "radio",
+   "voice": 1.35
+  },
+  {
+   "duration": 2,
+   "speaker": "Ghostline",
+   "t": 6,
+   "text": "Charge is set.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 0.8,
+   "pos": {
+    "x": 0,
+    "y": 1,
+    "z": -36
+   },
+   "t": 14,
+   "type": "explosion"
+  },
+  {
+   "duration": 3,
+   "t": 14,
+   "type": "slowmo",
+   "value": 0.25
+  },
+  {
+   "duration": 2,
+   "t": 14,
+   "type": "shake",
+   "value": 1.2
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Directorate",
+   "t": 16.5,
+   "text": "Contact! Contact east!",
+   "type": "subtitle",
+   "voice": 0.7
+  },
+  {
+   "t": 17.5,
+   "target": "ghost",
+   "type": "muzzle"
+  },
+  {
+   "t": 18,
+   "target": "dir2",
+   "type": "muzzle"
+  },
+  {
+   "t": 19,
+   "target": "ghost",
+   "type": "muzzle"
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Ghostline",
+   "t": 21,
+   "text": "Schedule's in the cab. Next stop... Station Nine.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 1.5,
+   "t": 24.5,
+   "type": "fade",
+   "value": 1
+  }
+ ],
+ "id": "convoy",
+ "letterbox": true,
+ "title": "Convoy Ambush"
+}

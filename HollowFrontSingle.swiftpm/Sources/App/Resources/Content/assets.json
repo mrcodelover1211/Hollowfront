@@ -1,0 +1,246 @@
+{
+ "entries": [
+  {
+   "file": "Textures/concrete_floor_diff_1k.jpg",
+   "id": "tex.concrete",
+   "kind": "texture",
+   "license": "CC0",
+   "source": "https://polyhaven.com/a/concrete_floor_02"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.2",
+   "file": "Models/weapons/glock17.usdz",
+   "id": "weapon.glock17",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.2",
+   "file": "Models/weapons/m1911.usdz",
+   "id": "weapon.m1911",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.2",
+   "file": "Models/weapons/deagle.usdz",
+   "id": "weapon.deagle",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.2",
+   "file": "Models/weapons/p226.usdz",
+   "id": "weapon.p226",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.55",
+   "file": "Models/weapons/mp5.usdz",
+   "id": "weapon.mp5",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.55",
+   "file": "Models/weapons/vector.usdz",
+   "id": "weapon.vector",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.55",
+   "file": "Models/weapons/ump45.usdz",
+   "id": "weapon.ump45",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.55",
+   "file": "Models/weapons/p90.usdz",
+   "id": "weapon.p90",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.55",
+   "file": "Models/weapons/mp7.usdz",
+   "id": "weapon.mp7",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.85",
+   "file": "Models/weapons/ak74n.usdz",
+   "id": "weapon.ak74n",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.85",
+   "file": "Models/weapons/akm.usdz",
+   "id": "weapon.akm",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.85",
+   "file": "Models/weapons/m4a1.usdz",
+   "id": "weapon.m4a1",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.85",
+   "file": "Models/weapons/hk416.usdz",
+   "id": "weapon.hk416",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x0.85",
+   "file": "Models/weapons/asval.usdz",
+   "id": "weapon.asval",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.05",
+   "file": "Models/weapons/sks.usdz",
+   "id": "weapon.sks",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.05",
+   "file": "Models/weapons/svd.usdz",
+   "id": "weapon.svd",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.05",
+   "file": "Models/weapons/mk14.usdz",
+   "id": "weapon.mk14",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.0",
+   "file": "Models/weapons/fal.usdz",
+   "id": "weapon.fal",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.0",
+   "file": "Models/weapons/scarh.usdz",
+   "id": "weapon.scarh",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.15",
+   "file": "Models/weapons/mosin.usdz",
+   "id": "weapon.mosin",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.15",
+   "file": "Models/weapons/m700.usdz",
+   "id": "weapon.m700",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.15",
+   "file": "Models/weapons/axmc.usdz",
+   "id": "weapon.axmc",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.0",
+   "file": "Models/weapons/m870.usdz",
+   "id": "weapon.m870",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.0",
+   "file": "Models/weapons/saiga12.usdz",
+   "id": "weapon.saiga12",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.1",
+   "file": "Models/weapons/pkm.usdz",
+   "id": "weapon.pkm",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.05x0.16x1.1",
+   "file": "Models/weapons/rpk16.usdz",
+   "id": "weapon.rpk16",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_aramid2.usdz",
+   "id": "armor.vest_aramid2",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_aramid3.usdz",
+   "id": "armor.vest_aramid3",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_steel4.usdz",
+   "id": "armor.vest_steel4",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_ceramic4.usdz",
+   "id": "armor.vest_ceramic4",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_pe5.usdz",
+   "id": "armor.vest_pe5",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_ti5.usdz",
+   "id": "armor.vest_ti5",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/vest_ceramic6.usdz",
+   "id": "armor.vest_ceramic6",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/helmet_basic.usdz",
+   "id": "armor.helmet_basic",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/helmet_aramid3.usdz",
+   "id": "armor.helmet_aramid3",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/helmet_pe4.usdz",
+   "id": "armor.helmet_pe4",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:0.4x0.5x0.3",
+   "file": "Models/armor/helmet_ti5.usdz",
+   "id": "armor.helmet_ti5",
+   "kind": "model"
+  },
+  {
+   "fallback": "box:1x1x1",
+   "file": "Models/props/crate.usdz",
+   "id": "prop.crate",
+   "kind": "model"
+  },
+  {
+   "fallback": "cylinder:0.3x0.9",
+   "file": "Models/props/barrel_rusty.usdz",
+   "id": "prop.barrel_rusty",
+   "kind": "model"
+  }
+ ],
+ "version": 1
+}

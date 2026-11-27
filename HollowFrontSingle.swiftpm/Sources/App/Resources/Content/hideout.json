@@ -1,0 +1,416 @@
+{
+ "entries": [
+  {
+   "description": "Powers the other stations.",
+   "id": "generator",
+   "levels": [
+    {
+     "bonus": "Power for crafting stations",
+     "credits": 50000,
+     "items": [
+      {
+       "count": 1,
+       "itemId": "item.fuel"
+      },
+      {
+       "count": 2,
+       "itemId": "item.wires"
+      }
+     ],
+     "level": 1,
+     "minutes": 20
+    },
+    {
+     "bonus": "Crafting 10 % faster",
+     "credits": 180000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.fuel"
+      },
+      {
+       "count": 2,
+       "itemId": "item.circuit"
+      }
+     ],
+     "level": 2,
+     "minutes": 90,
+     "requires": {
+      "workbench": 1
+     }
+    },
+    {
+     "bonus": "Crafting 20 % faster",
+     "credits": 500000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.battery"
+      },
+      {
+       "count": 4,
+       "itemId": "item.circuit"
+      }
+     ],
+     "level": 3,
+     "minutes": 240,
+     "requires": {
+      "intel": 1
+     }
+    }
+   ],
+   "name": "Generator",
+   "needsPower": false
+  },
+  {
+   "description": "More room for your gear.",
+   "id": "stash",
+   "levels": [
+    {
+     "bonus": "Stash 10\u00d738",
+     "credits": 120000,
+     "items": [
+      {
+       "count": 3,
+       "itemId": "item.bolts"
+      }
+     ],
+     "level": 1,
+     "minutes": 30
+    },
+    {
+     "bonus": "Stash 10\u00d748",
+     "credits": 400000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.tools"
+      },
+      {
+       "count": 4,
+       "itemId": "item.tape"
+      }
+     ],
+     "level": 2,
+     "minutes": 120
+    },
+    {
+     "bonus": "Stash 10\u00d760",
+     "credits": 1200000,
+     "items": [
+      {
+       "count": 3,
+       "itemId": "item.tools"
+      },
+      {
+       "count": 1,
+       "itemId": "item.battery"
+      }
+     ],
+     "level": 3,
+     "minutes": 360
+    }
+   ],
+   "name": "Stash",
+   "needsPower": false
+  },
+  {
+   "description": "Craft medical supplies.",
+   "id": "medstation",
+   "levels": [
+    {
+     "bonus": "Craft bandages and medkits",
+     "credits": 60000,
+     "items": [
+      {
+       "count": 3,
+       "itemId": "item.antiseptic"
+      }
+     ],
+     "level": 1,
+     "minutes": 30,
+     "requires": {
+      "generator": 1
+     }
+    },
+    {
+     "bonus": "Craft hemostats and surgical kits",
+     "credits": 220000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.bio_sample"
+      },
+      {
+       "count": 1,
+       "itemId": "item.circuit"
+      }
+     ],
+     "level": 2,
+     "minutes": 120
+    },
+    {
+     "bonus": "Craft stimulants",
+     "credits": 600000,
+     "items": [
+      {
+       "count": 1,
+       "itemId": "item.lab_sample"
+      }
+     ],
+     "level": 3,
+     "minutes": 300,
+     "requires": {
+      "intel": 2
+     }
+    }
+   ],
+   "name": "Medical station",
+   "needsPower": true
+  },
+  {
+   "description": "Craft ammo and attachments.",
+   "id": "workbench",
+   "levels": [
+    {
+     "bonus": "Craft common ammo",
+     "credits": 80000,
+     "items": [
+      {
+       "count": 1,
+       "itemId": "item.tools"
+      },
+      {
+       "count": 2,
+       "itemId": "item.bolts"
+      }
+     ],
+     "level": 1,
+     "minutes": 30,
+     "requires": {
+      "generator": 1
+     }
+    },
+    {
+     "bonus": "Craft AP ammo and attachments",
+     "credits": 260000,
+     "items": [
+      {
+       "count": 3,
+       "itemId": "item.gunpowder"
+      },
+      {
+       "count": 1,
+       "itemId": "item.tools"
+      }
+     ],
+     "level": 2,
+     "minutes": 150
+    },
+    {
+     "bonus": "Craft high-tier ammo",
+     "credits": 700000,
+     "items": [
+      {
+       "count": 3,
+       "itemId": "item.circuit"
+      },
+      {
+       "count": 5,
+       "itemId": "item.gunpowder"
+      }
+     ],
+     "level": 3,
+     "minutes": 360,
+     "requires": {
+      "generator": 2
+     }
+    }
+   ],
+   "name": "Workbench",
+   "needsPower": true
+  },
+  {
+   "description": "Clean water over time.",
+   "id": "water",
+   "levels": [
+    {
+     "bonus": "Craft water",
+     "credits": 40000,
+     "items": [
+      {
+       "count": 1,
+       "itemId": "item.filter"
+      }
+     ],
+     "level": 1,
+     "minutes": 20,
+     "requires": {
+      "generator": 1
+     }
+    },
+    {
+     "bonus": "Water + energy drinks",
+     "credits": 150000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.filter"
+      },
+      {
+       "count": 2,
+       "itemId": "item.tape"
+      }
+     ],
+     "level": 2,
+     "minutes": 90
+    }
+   ],
+   "name": "Water filter",
+   "needsPower": true
+  },
+  {
+   "description": "Cheaper insurance, faster quest scanning.",
+   "id": "intel",
+   "levels": [
+    {
+     "bonus": "Insurance \u22125 %, flea fee \u221210 %",
+     "credits": 150000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.circuit"
+      },
+      {
+       "count": 1,
+       "itemId": "item.radio_part"
+      }
+     ],
+     "level": 1,
+     "minutes": 60,
+     "requires": {
+      "generator": 1
+     }
+    },
+    {
+     "bonus": "Insurance \u221210 %, intel crafts",
+     "credits": 450000,
+     "items": [
+      {
+       "count": 1,
+       "itemId": "item.gpu"
+      },
+      {
+       "count": 1,
+       "itemId": "item.radio_part"
+      }
+     ],
+     "level": 2,
+     "minutes": 240
+    }
+   ],
+   "name": "Intel center",
+   "needsPower": true
+  },
+  {
+   "description": "Test weapons in the hideout.",
+   "id": "range",
+   "levels": [
+    {
+     "bonus": "Practice range unlocked",
+     "credits": 60000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.bolts"
+      }
+     ],
+     "level": 1,
+     "minutes": 20
+    }
+   ],
+   "name": "Shooting range",
+   "needsPower": false
+  },
+  {
+   "description": "Better rest = faster recovery.",
+   "id": "rest",
+   "levels": [
+    {
+     "bonus": "Health regenerates between raids",
+     "credits": 50000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.tape"
+      }
+     ],
+     "level": 1,
+     "minutes": 20
+    },
+    {
+     "bonus": "Skill XP +5 %",
+     "credits": 200000,
+     "items": [
+      {
+       "count": 1,
+       "itemId": "item.tools"
+      },
+      {
+       "count": 1,
+       "itemId": "item.battery"
+      }
+     ],
+     "level": 2,
+     "minutes": 90
+    }
+   ],
+   "name": "Rest area",
+   "needsPower": false
+  },
+  {
+   "description": "Sela can stitch you a bigger secure pouch.",
+   "id": "pouch",
+   "levels": [
+    {
+     "bonus": "Pouch 3\u00d72",
+     "credits": 300000,
+     "items": [
+      {
+       "count": 5,
+       "itemId": "item.tape"
+      },
+      {
+       "count": 3,
+       "itemId": "item.bolts"
+      }
+     ],
+     "level": 1,
+     "minutes": 60
+    },
+    {
+     "bonus": "Pouch 3\u00d73",
+     "credits": 900000,
+     "items": [
+      {
+       "count": 2,
+       "itemId": "item.tools"
+      },
+      {
+       "count": 2,
+       "itemId": "item.gold_chain"
+      }
+     ],
+     "level": 2,
+     "minutes": 240,
+     "requires": {
+      "stash": 1
+     }
+    }
+   ],
+   "name": "Secure pouch upgrade",
+   "needsPower": false
+  }
+ ],
+ "version": 1
+}

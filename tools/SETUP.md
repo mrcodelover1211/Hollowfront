@@ -45,3 +45,10 @@ to shrink meshes/textures before running them through Blender.
 ## Asset rules
 CC0 or explicitly game-licensed only. Every asset goes in `Resources/CREDITS.md` and `Resources/Content/assets.json`.
 Triangle budgets: FP weapon ≤15k, character ≤10k, large prop ≤3k, small prop ≤500, scene ≤~600k.
+
+## 5. Content & variants
+```bash
+python3 tools/gen_content.py          # regenerate all JSON content (weapons, quests, maps, cutscenes…)
+cd HollowFront.swiftpm && swift test  # ContentTests validate every cross-reference; RaidSessionTests run headless raids
+python3 tools/make_single_target.py   # refresh HollowFrontSingle.swiftpm after code changes
+```

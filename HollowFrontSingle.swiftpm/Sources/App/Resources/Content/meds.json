@@ -1,0 +1,189 @@
+{
+ "entries": [
+  {
+   "cures": [
+    "lightBleed"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": 0,
+   "id": "med.bandage",
+   "itemId": "item.bandage",
+   "restoresDestroyed": false,
+   "useTime": 2.5,
+   "uses": 1
+  },
+  {
+   "cures": [
+    "heavyBleed"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": 0,
+   "id": "med.hemostat",
+   "itemId": "item.hemostat",
+   "restoresDestroyed": false,
+   "useTime": 3,
+   "uses": 1
+  },
+  {
+   "cures": [
+    "fracture"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": 0,
+   "id": "med.splint",
+   "itemId": "item.splint",
+   "restoresDestroyed": false,
+   "useTime": 5,
+   "uses": 1
+  },
+  {
+   "cures": [],
+   "energy": 0,
+   "grants": {
+    "painkiller": 240
+   },
+   "hpPool": 0,
+   "hydration": 0,
+   "id": "med.painkiller",
+   "itemId": "item.painkiller",
+   "restoresDestroyed": false,
+   "useTime": 2,
+   "uses": 4
+  },
+  {
+   "cures": [
+    "lightBleed"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 100,
+   "hydration": 0,
+   "id": "med.medkit_small",
+   "itemId": "item.medkit_small",
+   "restoresDestroyed": false,
+   "useTime": 3,
+   "uses": 1
+  },
+  {
+   "cures": [
+    "lightBleed",
+    "heavyBleed"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 220,
+   "hydration": 0,
+   "id": "med.medkit_medium",
+   "itemId": "item.medkit_medium",
+   "restoresDestroyed": false,
+   "useTime": 3,
+   "uses": 1
+  },
+  {
+   "cures": [
+    "lightBleed",
+    "heavyBleed",
+    "fracture"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 450,
+   "hydration": 0,
+   "id": "med.medkit_large",
+   "itemId": "item.medkit_large",
+   "restoresDestroyed": false,
+   "useTime": 4,
+   "uses": 1
+  },
+  {
+   "cures": [],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": 0,
+   "id": "med.surgical",
+   "itemId": "item.surgical",
+   "restoresDestroyed": true,
+   "useTime": 16,
+   "uses": 3
+  },
+  {
+   "cures": [
+    "pain"
+   ],
+   "energy": -5,
+   "grants": {
+    "painkiller": 120,
+    "stimulant": 120
+   },
+   "hpPool": 0,
+   "hydration": -10,
+   "id": "med.stim_stamina",
+   "itemId": "item.stim_stamina",
+   "restoresDestroyed": false,
+   "useTime": 2,
+   "uses": 1
+  },
+  {
+   "cures": [],
+   "energy": -10,
+   "grants": {
+    "stimulant": 60
+   },
+   "hpPool": 120,
+   "hydration": -15,
+   "id": "med.stim_regen",
+   "itemId": "item.stim_regen",
+   "restoresDestroyed": false,
+   "useTime": 2,
+   "uses": 1
+  },
+  {
+   "cures": [
+    "dehydration"
+   ],
+   "energy": 0,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": 60,
+   "id": "med.water",
+   "itemId": "item.water",
+   "restoresDestroyed": false,
+   "useTime": 4,
+   "uses": 1
+  },
+  {
+   "cures": [
+    "hunger"
+   ],
+   "energy": 60,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": -5,
+   "id": "med.ration",
+   "itemId": "item.ration",
+   "restoresDestroyed": false,
+   "useTime": 5,
+   "uses": 1
+  },
+  {
+   "cures": [],
+   "energy": 15,
+   "grants": {},
+   "hpPool": 0,
+   "hydration": 30,
+   "id": "med.energy_drink",
+   "itemId": "item.energy_drink",
+   "restoresDestroyed": false,
+   "useTime": 3,
+   "uses": 1
+  }
+ ],
+ "version": 1
+}

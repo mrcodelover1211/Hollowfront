@@ -1,0 +1,963 @@
+{
+ "entries": [
+  {
+   "buyRate": 0.52,
+   "buys": [
+    "weapon",
+    "ammo",
+    "attachment",
+    "grenade",
+    "magazine"
+   ],
+   "description": "Ex-army quartermaster running guns out of a converted ferry. Dry as gunpowder.",
+   "id": "mara",
+   "loyalty": [
+    {
+     "level": 2,
+     "minPlayerLevel": 5,
+     "minRep": 0.15,
+     "minSpent": 300000
+    },
+    {
+     "level": 3,
+     "minPlayerLevel": 15,
+     "minRep": 0.35,
+     "minSpent": 1200000
+    },
+    {
+     "level": 4,
+     "minPlayerLevel": 25,
+     "minRep": 0.6,
+     "minSpent": 3000000
+    }
+   ],
+   "markup": 1.15,
+   "name": "Mara Vos",
+   "portraitColor": "#8C5A2B",
+   "restockMinutes": 90,
+   "stock": [
+    {
+     "itemId": "item.glock17",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.m1911",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.deagle",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.p226",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.mp5",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.vector",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.ump45",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.p90",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.mp7",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.ak74n",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.akm",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.m4a1",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.hk416",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.asval",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.sks",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.svd",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.mk14",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.fal",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.scarh",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.mosin",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.m700",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.m870",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.saiga12",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.rpk16",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.9x19_pst",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.9x19_ap",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.9x19_t",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.45_fmj",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.45_ap",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.50ae_jhp",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.50ae_fmj",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.46x30_fmj",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.46x30_ap",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.57x28_ss190",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.57x28_l191",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.545x39_ps",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.545x39_bp",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.545x39_t",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.545x39_igolnik",
+     "limit": 120,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.556x45_m855",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.556x45_m855a1",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.556x45_m995",
+     "limit": 120,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.762x39_ps",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.762x39_bp",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.762x39_hp",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.762x51_m80",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.762x51_m61",
+     "limit": 120,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.762x51_bcp",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.762x54r_lps",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.762x54r_snb",
+     "limit": 120,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.762x54r_t46m",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.9x39_sp5",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.9x39_bp",
+     "limit": 120,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.12g_buck",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.12g_slug",
+     "limit": 600,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.12g_ap20",
+     "limit": 120,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.338_fmj",
+     "limit": 120,
+     "loyalty": 4
+    },
+    {
+     "itemId": "item.att_ak_brake",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_ak_supp",
+     "limit": 4,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.att_ar_comp",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_ar_supp",
+     "limit": 4,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.att_762_supp",
+     "limit": 4,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.att_pistol_supp",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_long_barrel",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_short_barrel",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_ak_rail",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_ar_rail",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_smg_rail",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_dmr_rail",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_vgrip",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_angled",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_ak_stock",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_ar_stock",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_heavy_stock",
+     "limit": 4,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.att_folding",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_grip_ergo",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_mag_ak60",
+     "limit": 4,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.att_mag_ar40",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_mag_ext9",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_mag_762_25",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_red_dot",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_holo",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_acog4",
+     "limit": 4,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.att_pso",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_scope8",
+     "limit": 4,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.att_flashlight",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.att_laser",
+     "limit": 4,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.frag",
+     "limit": 6,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.flash",
+     "limit": 6,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.smoke",
+     "limit": 6,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.impact",
+     "limit": 6,
+     "loyalty": 2
+    },
+    {
+     "barter": [
+      {
+       "count": 1,
+       "itemId": "item.gpu"
+      }
+     ],
+     "itemId": "item.pkm",
+     "limit": 1,
+     "loyalty": 4
+    }
+   ],
+   "title": "Quartermaster"
+  },
+  {
+   "buyRate": 0.55,
+   "buys": [
+    "medical",
+    "food",
+    "barter",
+    "valuable"
+   ],
+   "description": "Stayed behind when everyone else ran. Pays for samples. Knows more about Halden than he says.",
+   "id": "doc",
+   "loyalty": [
+    {
+     "level": 2,
+     "minPlayerLevel": 5,
+     "minRep": 0.15,
+     "minSpent": 300000
+    },
+    {
+     "level": 3,
+     "minPlayerLevel": 15,
+     "minRep": 0.35,
+     "minSpent": 1200000
+    },
+    {
+     "level": 4,
+     "minPlayerLevel": 25,
+     "minRep": 0.6,
+     "minSpent": 3000000
+    }
+   ],
+   "markup": 1.1,
+   "name": "Doc Ilyin",
+   "portraitColor": "#3C6E5A",
+   "restockMinutes": 60,
+   "stock": [
+    {
+     "itemId": "item.bandage",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.hemostat",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.splint",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.painkiller",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.medkit_small",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.medkit_medium",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.medkit_large",
+     "limit": 10,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.surgical",
+     "limit": 10,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.stim_stamina",
+     "limit": 10,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.stim_regen",
+     "limit": 10,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.water",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.ration",
+     "limit": 10,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.energy_drink",
+     "limit": 10,
+     "loyalty": 1
+    }
+   ],
+   "title": "Field medic"
+  },
+  {
+   "buyRate": 0.5,
+   "buys": [
+    "key",
+    "info",
+    "barter",
+    "valuable"
+   ],
+   "description": "Sounds like a kid on the radio. Isn't. Sells keys, intel and maps.",
+   "id": "rook",
+   "loyalty": [
+    {
+     "level": 2,
+     "minPlayerLevel": 5,
+     "minRep": 0.15,
+     "minSpent": 300000
+    },
+    {
+     "level": 3,
+     "minPlayerLevel": 15,
+     "minRep": 0.35,
+     "minSpent": 1200000
+    },
+    {
+     "level": 4,
+     "minPlayerLevel": 25,
+     "minRep": 0.6,
+     "minSpent": 3000000
+    }
+   ],
+   "markup": 1.25,
+   "name": "Rook",
+   "portraitColor": "#3B4F7A",
+   "restockMinutes": 120,
+   "stock": [
+    {
+     "itemId": "item.key_barn",
+     "limit": 1,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.key_customs",
+     "limit": 1,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.key_fuel",
+     "limit": 1,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.key_dam",
+     "limit": 1,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.key_sawmill",
+     "limit": 1,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.keycard_s9",
+     "limit": 1,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.flare",
+     "limit": 1,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.radio_part",
+     "limit": 1,
+     "loyalty": 2
+    },
+    {
+     "barter": [
+      {
+       "count": 3,
+       "itemId": "item.gunpowder"
+      },
+      {
+       "count": 2,
+       "itemId": "item.wires"
+      }
+     ],
+     "itemId": "item.charge",
+     "limit": 1,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.keycard_vault",
+     "limit": 1,
+     "loyalty": 4,
+     "questUnlock": "quest.rook_09"
+    }
+   ],
+   "title": "Signals"
+  },
+  {
+   "buyRate": 0.6,
+   "buys": [
+    "armor",
+    "helmet",
+    "rig",
+    "backpack",
+    "headset",
+    "faceCover",
+    "valuable"
+   ],
+   "description": "Smooth, well-dressed, always has what you need. Offers insurance. Who pays him?",
+   "id": "kreel",
+   "insuranceRate": 0.08,
+   "loyalty": [
+    {
+     "level": 2,
+     "minPlayerLevel": 5,
+     "minRep": 0.15,
+     "minSpent": 300000
+    },
+    {
+     "level": 3,
+     "minPlayerLevel": 15,
+     "minRep": 0.35,
+     "minSpent": 1200000
+    },
+    {
+     "level": 4,
+     "minPlayerLevel": 25,
+     "minRep": 0.6,
+     "minSpent": 3000000
+    }
+   ],
+   "markup": 1.2,
+   "name": "Bastian Kreel",
+   "portraitColor": "#5A2F4A",
+   "restockMinutes": 90,
+   "stock": [
+    {
+     "itemId": "item.vest_aramid2",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.vest_aramid3",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.vest_steel4",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.vest_ceramic4",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.vest_pe5",
+     "limit": 2,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.vest_ti5",
+     "limit": 2,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.vest_ceramic6",
+     "limit": 2,
+     "loyalty": 4
+    },
+    {
+     "itemId": "item.helmet_basic",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.helmet_aramid3",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.helmet_pe4",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.helmet_ti5",
+     "limit": 2,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.rig_light",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.rig_assault",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.rig_armored",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.backpack_small",
+     "limit": 3,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.backpack_medium",
+     "limit": 3,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.backpack_large",
+     "limit": 3,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.headset",
+     "limit": 3,
+     "loyalty": 2
+    }
+   ],
+   "title": "Fixer"
+  },
+  {
+   "buyRate": 0.5,
+   "buys": [
+    "barter",
+    "container",
+    "faceCover",
+    "melee",
+    "valuable"
+   ],
+   "description": "Fixes anything with a motor or a seam. Sells cases and hideout parts.",
+   "id": "sela",
+   "loyalty": [
+    {
+     "level": 2,
+     "minPlayerLevel": 5,
+     "minRep": 0.15,
+     "minSpent": 300000
+    },
+    {
+     "level": 3,
+     "minPlayerLevel": 15,
+     "minRep": 0.35,
+     "minSpent": 1200000
+    },
+    {
+     "level": 4,
+     "minPlayerLevel": 25,
+     "minRep": 0.6,
+     "minSpent": 3000000
+    }
+   ],
+   "markup": 1.15,
+   "name": "Sela Ward",
+   "portraitColor": "#6E6A3A",
+   "restockMinutes": 120,
+   "stock": [
+    {
+     "itemId": "item.facecover",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.gasmask",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.case_ammo",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.case_meds",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.case_keys",
+     "limit": 2,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.case_weapons",
+     "limit": 2,
+     "loyalty": 3
+    },
+    {
+     "itemId": "item.case_items",
+     "limit": 2,
+     "loyalty": 4
+    },
+    {
+     "itemId": "item.tools",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.tape",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.bolts",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.wires",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.filter",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.fuel",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.battery",
+     "limit": 2,
+     "loyalty": 2
+    },
+    {
+     "itemId": "item.knife",
+     "limit": 2,
+     "loyalty": 1
+    },
+    {
+     "itemId": "item.axe",
+     "limit": 2,
+     "loyalty": 2
+    }
+   ],
+   "title": "Tailor & mechanic"
+  }
+ ],
+ "version": 1
+}
