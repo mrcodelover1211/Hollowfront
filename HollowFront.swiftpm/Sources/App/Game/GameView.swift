@@ -7,15 +7,13 @@ struct GameView: View {
     let raid: RaidController
     @Environment(AppModel.self) private var app
     @State private var updateSubscription: EventSubscription?
-    @State private var renderer: WorldRenderer?
 
     var body: some View {
         RealityView { content in
             content.camera = .virtual
-            let r = WorldRenderer(manifest: raid.content.assets)
-            content.add(r.buildMap(raid.blocks))
+            let r = WorldRenderer(manifest: raid.content.assets, drawDistance: app.settings.drawDistance, shadows: app.settings.shadows)
+            content.add(r.buildMap(raid.session))
             content.add(r.root)
-            renderer = r
             updateSubscription = content.subscribe(to: SceneEvents.Update.self) { event in
                 let dt = event.deltaTime
                 MainActor.assumeIsolated {

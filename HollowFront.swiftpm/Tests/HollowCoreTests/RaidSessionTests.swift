@@ -122,3 +122,67 @@ final class RaidSessionTests: XCTestCase {
         XCTAssertTrue(s.questEvents.contains(.switchUsed(map: "map.ridgeline", id: "dam_power")))
     }
 }
+
+final class MetaGameTests: XCTestCase {
+    var content: ContentDatabase { RaidSessionTests.content }
+
+    func testFullLoopNewGameToExtraction() {
+        var p = Profile.newGame(content: content)
+        _ = MetaGame.boot(&p, content: content, now: 1000)
+        XCTAssertEqual(p.quests["quest.mara_01"]?.state, .available)
+        XCTAssertTrue(QuestEngine.accept("quest.mara_01", profile: &p, quests: Array(content.quests.values)))
+        // Equip starter kit from stash.
+        for (def, slot) in [("item.ak74n", EquipmentSlot.primary), ("item.rig_light", .rig), ("item.vest_aramid3", .armor), ("item.backpack_small", .backpack)] {
+            let id = p.stash.items.first { $0.item.defId == def }!.item.id
+            XCTAssertTrue(MetaGame.equipFromStash(id, slot: slot, profile: &p, content: content), def)
+        }
+        let ammo = p.stash.items.first { $0.item.defId == "item.545x39_ps" }!.item.id
+        XCTAssertTrue(MetaGame.moveToLoadout(ammo, profile: &p, content: content))
+        var s = RaidSession(content: content, config: RaidConfig(mapId: "map.kessel", seed: 7), inventory: p.loadout)
+        s.ai = AISystem()
+        s.player.place(at: s.state.extracts.first { $0.kind == .alwaysOpen }!.pos)
+        for _ in 0..<(30 * 12) { s.tick(dt: 1.0 / 30, input: RaidInput()) }
+        let (result, kept, lost) = s.finish()
+        let ach = MetaGame.applyRaid(result: result, kept: kept, lost: lost, questEvents: s.questEvents, creditsSpent: 0, skills: s.skills, profile: &p, content: content, now: 2000)
+        XCTAssertEqual(p.stats.survived, 1)
+        XCTAssertTrue(ach.contains("first_extract"))
+        let q = content.quests["quest.mara_01"]!
+        XCTAssertTrue(QuestEngine.isReady(q, p))
+        XCTAssertTrue(QuestEngine.complete(q, profile: &p, content: content, quests: Array(content.quests.values)))
+        XCTAssertEqual(p.quests["quest.doc_01"]?.state, .available)
+        // Save round trip of a real profile.
+        let data = try! JSONEncoder().encode(SaveEnvelope(version: 1, savedAt: 0, profile: p))
+        XCTAssertEqual(try SaveStore.decode(data), p)
+    }
+
+    func testDeathWithInsurance() {
+        var p = Profile.newGame(content: content)
+        let id = p.stash.items.first { $0.item.defId == "item.ak74n" }!.item.id
+        _ = MetaGame.equipFromStash(id, slot: .primary, profile: &p, content: content)
+        p.insured[id] = .premium
+        var s = RaidSession(content: content, config: RaidConfig(mapId: "map.kessel", seed: 2), inventory: p.loadout)
+        s.ai = AISystem()
+        var rng = SeededRNG(seed: 1)
+        s.world.update(0) { $0.health.damage(999, to: .thorax, rng: &rng) }
+        s.tick(dt: 0.1, input: RaidInput())
+        let (result, kept, lost) = s.finish()
+        MetaGame.applyRaid(result: result, kept: kept, lost: lost, questEvents: [], creditsSpent: 0, skills: s.skills, profile: &p, content: content, now: 0)
+        XCTAssertNil(p.loadout.equipment[.primary]); XCTAssertNotNil(p.loadout.equipment[.pouch])
+        XCTAssertEqual(p.stats.deaths, 1)
+        XCTAssertLessThanOrEqual(p.claims.count, 1)
+    }
+
+    func testAllQuestsReachableWithoutContradictions() {
+        // Every quest must be unlockable by completing its prerequisites (no cycles / dangling requirements).
+        let qs = content.quests
+        var done = Set<String>(), changed = true
+        while changed {
+            changed = false
+            for q in qs.values where !done.contains(q.id) && (q.requires ?? []).allSatisfy(done.contains) { done.insert(q.id); changed = true }
+        }
+        XCTAssertEqual(done.count, qs.count)
+        XCTAssertGreaterThanOrEqual(qs.count, 40)
+        XCTAssertGreaterThanOrEqual(content.weapons.count, 25)
+        XCTAssertEqual(content.maps.count, 6); XCTAssertEqual(content.cutscenes.count, 8)
+    }
+}

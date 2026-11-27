@@ -114,7 +114,17 @@ public struct RaidSession: Sendable {
         setupWeapons()
         setupLoot(rng: &rng)
         spawnAI(rng: &rng)
+        if map.id == Self.fallbackMap.id {
+            // Shooting range: training dummies, some armored.
+            for (i, p) in TestArena.dummyPositions.enumerated() {
+                let id = world.spawn(.dummy, faction: .neutral, name: "Dummy \(i + 1)", at: p)
+                if i % 2 == 1, let vest = content.armor["armor.vest_aramid3"] { world.update(id) { $0.armor = ArmorPiece(def: vest) } }
+            }
+        }
     }
+
+    public static let rangeMapId = "map.fallback"
+
 
     static let fallbackMap = MapDefinition(id: "map.fallback", name: "Fallback", description: "", size: Vec2(200, 200), raidMinutes: 20,
         groundTexture: nil, groundColor: nil, fogColor: nil, blocks: TestArena.blocks(), buildings: nil, zones: nil,
@@ -399,6 +409,35 @@ public struct RaidSession: Sendable {
     }
 
     public func container(_ id: Int) -> RaidContainer? { containers.first { $0.id == id } }
+    mutating func setContainerGrid(_ id: Int, _ g: ItemGrid) {
+        if let i = containers.firstIndex(where: { $0.id == id }) { containers[i].grid = g }
+    }
+    /// Unequip a slot into a grid position (drag from slot onto a grid).
+    public mutating func unequip(_ slot: EquipmentSlot, to r: GridRef, x: Int, y: Int, rotated: Bool) -> Bool {
+        guard slot != .pouch, let item = inventory.equipment[slot], var g = grid(r) else { return false }
+        if case let .slot(s) = r, s == slot { return false }
+        guard g.place(item, x: x, y: y, rotated: rotated, content) else { return false }
+        inventory.equipment[slot] = nil
+        setGrid(r, g)
+        refreshWeaponsAfterChange()
+        return true
+    }
+    /// Equip from any grid onto a slot (drag onto slot).
+    public mutating func equip(_ itemId: String, fromGrid r: GridRef, slot: EquipmentSlot) -> Bool {
+        guard var g = grid(r), let item = g.find(itemId), inventory.equipment[slot] == nil, inventory.canEquip(item, in: slot, content) else { return false }
+        g.remove(itemId); setGrid(r, g)
+        inventory.equip(item, in: slot, content)
+        refreshWeaponsAfterChange()
+        return true
+    }
+    /// Discard into the world: drop at the player's feet as a loose container.
+    public mutating func drop(_ itemId: String) {
+        guard let item = inventory.removeAnywhere(itemId) else { return }
+        var g = ItemGrid(width: 6, height: 6); g.add(item, content)
+        containers.append(RaidContainer(id: 20_000 + containers.count, pos: player.position, kind: "loose", name: "Dropped", grid: g, locked: nil,
+                                        opened: true, revealed: 1, _progress: 1, isBody: true))
+        refreshWeaponsAfterChange()
+    }
 
     /// Reveal items progressively (search animation). Call each frame while the loot screen is open.
     public mutating func search(_ id: Int, dt: Double) {
@@ -535,6 +574,7 @@ public struct RaidSession: Sendable {
         ai.pendingGrenades.removeAll()
         grenades.step(dt: dt, world: &world)
         world.step(dt: dt)
+        if map.id == Self.fallbackMap.id { world.resetDummies(after: 4) }
         for e in world.drainEvents() { handle(e) }
         for e in grenades.drainEvents() {
             switch e {
@@ -608,7 +648,10 @@ public struct RaidSession: Sendable {
             ai.remove(target)
         case let .impact(at, material):
             notices.append(.sound("impact_\(material.rawValue)", at))
-        case .shot: break
+        case let .shot(shooter, origin, _):
+            if shooter != CombatWorld.playerId, let ag = ai.agent(shooter) {
+                notices.append(.sound(ag.weapon.def.weaponClass == .pistol ? "ai_pistol" : "ai_rifle", origin))
+            }
         }
     }
 

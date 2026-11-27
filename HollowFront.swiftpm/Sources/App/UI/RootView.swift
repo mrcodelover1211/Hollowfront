@@ -4,53 +4,80 @@ import HollowCore
 struct RootView: View {
     @Environment(AppModel.self) private var app
     var body: some View {
-        ZStack {
-            Color.black.ignoresSafeArea()
-            switch app.screen {
-            case .mainMenu: MainMenuView()
-            case .raid:
-                if let raid = app.raid { RaidScreen(raid: raid) } else { MainMenuView() }
-            case .postRaid: MainMenuView()
-            }
-        }
-    }
-}
-
-struct RaidScreen: View {
-    let raid: RaidController
-    @Environment(AppModel.self) private var app
-    var body: some View {
-        ZStack {
-            GameView(raid: raid)
-            TouchControls(raid: raid)
-            HUDOverlay(raid: raid)
-            VStack {
-                HStack {
-                    Spacer()
-                    Button("LEAVE") { app.leaveRaid() }
-                        .font(.caption.bold()).padding(8).background(.black.opacity(0.5), in: Capsule())
-                        .padding(.top, 14).padding(.trailing, 280)
+        ZStack(alignment: .top) {
+            Theme.bg.ignoresSafeArea()
+            Group {
+                switch app.screen {
+                case .mainMenu: MainMenuView()
+                case .hideout: HideoutView()
+                case .stash: StashView()
+                case .traders: TradersView()
+                case .market: MarketView()
+                case .gunsmith: GunsmithView()
+                case .quests: QuestsView()
+                case .story: StoryView()
+                case .stats: StatsView()
+                case .settings: SettingsView()
+                case .hudEditor: HUDEditorView()
+                case .preRaid: PreRaidView()
+                case .raid: if let raid = app.raid { RaidScreen(raid: raid) } else { MainMenuView() }
+                case .postRaid: PostRaidView()
+                case .cutscene: if let c = app.cutscene { CutscenePlayerView(def: c) } else { MainMenuView() }
                 }
-                Spacer()
             }
+            .transition(.opacity)
+            Toast()
         }
+        .foregroundStyle(Theme.text)
+        .animation(.easeInOut(duration: 0.2), value: app.screen)
     }
 }
 
 struct MainMenuView: View {
     @Environment(AppModel.self) private var app
+    @State private var confirmNew = false
     var body: some View {
         ZStack {
-            LinearGradient(colors: [Color(white: 0.08), Color(red: 0.12, green: 0.1, blue: 0.08)], startPoint: .top, endPoint: .bottom)
-                .ignoresSafeArea()
-            VStack(alignment: .leading, spacing: 18) {
-                Text("HOLLOW FRONT").font(.system(size: 64, weight: .black, design: .monospaced)).foregroundStyle(.white)
-                Text("VARASK PENINSULA · EXCLUSION ZONE").font(.headline.monospaced()).foregroundStyle(.orange)
-                Spacer().frame(height: 30)
-                MenuButton(title: "SHOOTING RANGE") { app.startTraining() }
+            MenuBackgroundView().ignoresSafeArea()
+            LinearGradient(colors: [.black.opacity(0.85), .black.opacity(0.2), .clear], startPoint: .leading, endPoint: .trailing).ignoresSafeArea()
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 10) {
+                    Text("HOLLOW FRONT").font(Theme.title(58)).foregroundStyle(.white)
+                    Text("VARASK PENINSULA · EXCLUSION ZONE · ACT \(app.profile.act)").font(Theme.mono(14, .bold)).foregroundStyle(Theme.accent)
+                    Spacer().frame(height: 16)
+                    MenuButton(title: "DEPLOY", subtitle: "Choose map, mode and time") { app.go(.preRaid) }
+                    MenuButton(title: "STASH & LOADOUT", subtitle: "\(app.profile.stash.items.count) items · gear \(Theme.credits(app.profile.loadout.totalValue(app.content)))") { app.go(.stash) }
+                    MenuButton(title: "TRADERS", subtitle: "Mara · Doc · Rook · Kreel · Sela") { app.tickMeta(); app.go(.traders) }
+                    MenuButton(title: "FLEA MARKET", enabled: app.profile.level >= FleaMarket.unlockLevel) { app.tickMeta(); app.go(.market) }
+                    MenuButton(title: "GUNSMITH") { app.go(.gunsmith) }
+                    MenuButton(title: "QUESTS", subtitle: "\(app.profile.quests.values.filter { $0.state == .active }.count) active") { app.go(.quests) }
+                    MenuButton(title: "HIDEOUT") { app.tickMeta(); app.go(.hideout) }
+                    HStack(spacing: 10) {
+                        SmallMenuButton("STORY") { app.go(.story) }
+                        SmallMenuButton("STATS") { app.go(.stats) }
+                        SmallMenuButton("SETTINGS") { app.go(.settings) }
+                        SmallMenuButton("NEW GAME") { confirmNew = true }
+                    }
+                    if let e = app.saveError { Text(e).font(Theme.mono(11)).foregroundStyle(Theme.bad).frame(maxWidth: 420, alignment: .leading) }
+                }
+                .padding(.leading, 48).padding(.top, 36)
+                Spacer()
+                VStack(alignment: .trailing, spacing: 6) {
+                    Text(app.profile.name.uppercased()).font(Theme.mono(18, .black))
+                    Text("LEVEL \(app.profile.level) · \(app.profile.xp) XP").font(Theme.mono(12))
+                    Text(Theme.credits(app.profile.credits)).font(Theme.mono(16, .bold)).foregroundStyle(Theme.accent)
+                    if !app.profile.mailbox.isEmpty {
+                        Button { app.mutate { p in let mail = p.mailbox; p.mailbox = []; for m in mail where p.stash.add(m, app.content) != 0 { p.mailbox.append(m) } }; app.notify("Mailbox collected") } label: {
+                            Label("MAILBOX (\(app.profile.mailbox.count))", systemImage: "envelope.fill").font(Theme.mono(12, .bold))
+                        }.buttonStyle(.plain).foregroundStyle(Theme.accent)
+                    }
+                }
+                .padding(.trailing, 40).padding(.top, 40)
             }
-            .padding(60)
-            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .alert("Start a new game? Your current profile will be overwritten.", isPresented: $confirmNew) {
+            Button("Cancel", role: .cancel) {}
+            Button("New game", role: .destructive) { app.newGame() }
         }
     }
 }
@@ -63,16 +90,28 @@ struct MenuButton: View {
     var body: some View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.title2.weight(.heavy).monospaced())
-                if let subtitle { Text(subtitle).font(.caption.monospaced()).opacity(0.7) }
+                Text(title).font(.system(size: 20, weight: .heavy, design: .monospaced))
+                if let subtitle { Text(subtitle).font(Theme.mono(11)).opacity(0.7) }
             }
             .foregroundStyle(enabled ? .white : .gray)
-            .padding(.vertical, 10).padding(.horizontal, 18)
-            .frame(minWidth: 320, alignment: .leading)
-            .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 4))
-            .overlay(Rectangle().fill(Color.orange).frame(width: 3), alignment: .leading)
+            .padding(.vertical, 7).padding(.horizontal, 16)
+            .frame(width: 360, alignment: .leading)
+            .background(Color.black.opacity(0.35), in: RoundedRectangle(cornerRadius: 3))
+            .overlay(Rectangle().fill(Theme.accent).frame(width: 3), alignment: .leading)
         }
         .buttonStyle(.plain)
         .disabled(!enabled)
+    }
+}
+
+struct SmallMenuButton: View {
+    let title: String
+    let action: () -> Void
+    init(_ title: String, action: @escaping () -> Void) { self.title = title; self.action = action }
+    var body: some View {
+        Button(action: action) {
+            Text(title).font(Theme.mono(12, .bold)).padding(.vertical, 6).padding(.horizontal, 10)
+                .background(Color.black.opacity(0.4), in: RoundedRectangle(cornerRadius: 3))
+        }.buttonStyle(.plain)
     }
 }

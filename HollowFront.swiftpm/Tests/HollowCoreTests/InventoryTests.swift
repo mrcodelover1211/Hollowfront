@@ -105,3 +105,23 @@ final class InventoryTests: XCTestCase {
         XCTAssertEqual(back, inv)
     }
 }
+
+final class GridMoveTests: XCTestCase {
+    func testProfileMoveStashToPocketsAndBack() {
+        var db = ContentDatabase()
+        db.setItemsForTesting([ItemDefinition(id: "a", name: "A", shortName: "A", category: .ammo, width: 1, height: 1, weightKg: 0, basePrice: 1, rarity: .common, maxStack: 50),
+                               ItemDefinition(id: "big", name: "B", shortName: "B", category: .barter, width: 2, height: 2, weightKg: 0, basePrice: 1, rarity: .common)])
+        var p = Profile()
+        let a = ItemInstance(defId: "a", count: 20); p.stash.add(a, db)
+        let big = ItemInstance(defId: "big"); p.stash.add(big, db)
+        XCTAssertTrue(p.moveItem(a.id, from: .stash, to: .pockets, x: 2, y: 0, rotated: false, content: db))
+        XCTAssertEqual(p.loadout.pockets.placement(of: a.id)?.x, 2)
+        XCTAssertFalse(p.moveItem(big.id, from: .stash, to: .pockets, x: 0, y: 0, rotated: false, content: db))   // 2×2 doesn't fit 4×1
+        XCTAssertNotNil(p.stash.find(big.id))                                                                      // unchanged on failure
+        // Merge stacks on drop.
+        let b = ItemInstance(defId: "a", count: 10); p.stash.add(b, db)
+        XCTAssertTrue(p.moveItem(b.id, from: .stash, to: .pockets, x: 2, y: 0, rotated: false, content: db))
+        XCTAssertEqual(p.loadout.pockets.find(a.id)?.count, 30)
+        XCTAssertTrue(p.moveItem(a.id, from: .pockets, to: .slot(.pouch), x: 1, y: 1, rotated: false, content: db))
+    }
+}

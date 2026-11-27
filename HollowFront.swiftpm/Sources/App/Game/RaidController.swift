@@ -2,215 +2,230 @@ import Foundation
 import Observation
 import HollowCore
 
-/// One live raid (or training session). Owns the Core simulation and turns input into actions.
+/// App-side wrapper around a Core `RaidSession`: merges input, plays sounds, exposes HUD state.
 @MainActor
 @Observable
 final class RaidController {
-    let content: ContentDatabase
-    @ObservationIgnored let audio: GameAudio
-    var settings: Settings
+    @ObservationIgnored var session: RaidSession
+    @ObservationIgnored unowned let app: AppModel
+    var content: ContentDatabase { session.content }
+    var settings: Settings { app.settings }
 
-    // Simulation
-    @ObservationIgnored var world: CombatWorld
-    @ObservationIgnored var blocks: [MapBlock]
-    @ObservationIgnored private var colliders: [Collider]
-    var player = PlayerMovement()
-    var weapons: [WeaponState] = []
-    var currentWeapon = 0
-    @ObservationIgnored var spareMags: [String: [Magazine]] = [:]   // by weapon id
-    var ads = false
-    var frameStats = FrameStats()
-
-    // Input accumulators (touch / controller / keyboard)
+    // Input accumulators
     @ObservationIgnored var touchMove: Vec2 = .zero
     @ObservationIgnored var pendingLook: Vec2 = .zero
     @ObservationIgnored var triggerDown = false
     @ObservationIgnored var crouchRequested = false
+    @ObservationIgnored var proneRequested = false
     @ObservationIgnored var jumpRequested = false
+    @ObservationIgnored var slowWalk = false
     @ObservationIgnored let hardware = HardwareInput()
+    @ObservationIgnored let gyro = GyroAim()
 
-    // Presentation state read by HUD / renderer
+    // UI state
+    var ads = false
+    var lean = 0.0
+    var flashlight = false
+    var paused = false
+    enum Overlay: Equatable { case none, inventory, loot(Int), map, health }
+    var overlay: Overlay = .none
+    var frameStats = FrameStats()
     enum Marker { case penetrated, blocked, kill }
     var hitMarker: (kind: Marker, time: Double)?
-    var damageFlash: Double = 0
+    var damageFlash = 0.0
     var message: (text: String, time: Double)?
-    var time: Double = 0
-    @ObservationIgnored var muzzleFlashTime: Double = -1
+    var time = 0.0
+    var interactLabel: String?
+    var finished = false
+    @ObservationIgnored var muzzleFlashTime = -1.0
     @ObservationIgnored var pendingImpacts: [Vec3] = []
-    @ObservationIgnored var viewKick: Double = 0
-    @ObservationIgnored private var footstepTimer = 0.0
+    @ObservationIgnored var pendingExplosions: [(Vec3, GrenadeDefinition.Kind)] = []
+    @ObservationIgnored var viewKick = 0.0
     @ObservationIgnored private var adsBlend = 0.0
+    @ObservationIgnored private var endTimer = 0.0
+    @ObservationIgnored private var hudTick = 0.0
     var adsAmount: Double { adsBlend }
 
-    init(content: ContentDatabase, audio: GameAudio, settings: Settings) {
-        self.content = content; self.audio = audio; self.settings = settings
-        blocks = TestArena.blocks()
-        colliders = blocks.colliders
-        world = CombatWorld(content: content, seed: UInt64(Date().timeIntervalSince1970))
-        world.colliders = colliders
-        world.spawn(.player, faction: .player, name: "Ghostline", at: Vec3(0, 0, 6), id: CombatWorld.playerId)
-        player.place(at: Vec3(0, 0, 6))
-        for (i, p) in TestArena.dummyPositions.enumerated() {
-            let id = world.spawn(.dummy, faction: .neutral, name: "Dummy \(i + 1)", at: p)
-            if i % 2 == 1, let vest = content.armor["armor.vest_aramid3"] { world.update(id) { $0.armor = ArmorPiece(def: vest) } }
-        }
-        for wid in ["wpn.ak74n", "wpn.glock17"] { if let def = content.weapons[wid] { equip(def) } }
-        if weapons.isEmpty { equip(Self.fallbackWeapon) }
-    }
+    // Snapshots for SwiftUI (refreshed ~10×/s so the HUD doesn't re-render every frame)
+    var hud = HUDSnapshot()
 
-    static let fallbackWeapon = WeaponDefinition(id: "wpn.fallback", itemId: "item.ak74n", weaponClass: .assaultRifle, caliber: "5.45x39",
-        fireRateRPM: 600, fireModes: [.auto, .single], muzzleVelocity: 880, recoilVertical: 140, recoilHorizontal: 300,
-        ergonomics: 45, accuracyMOA: 3.5, effectiveRange: 300, magazineCapacity: 30)
-
-    private func defaultAmmo(for caliber: String) -> String {
-        content.ammo.values.filter { $0.caliber == caliber }.sorted { $0.penetration < $1.penetration }.first?.id ?? "ammo.unknown"
-    }
-
-    private func fullMag(_ def: WeaponDefinition) -> Magazine {
-        var m = Magazine(capacity: def.magazineCapacity); m.load(defaultAmmo(for: def.caliber), count: def.magazineCapacity); return m
-    }
-
-    private func equip(_ def: WeaponDefinition) {
-        weapons.append(WeaponState(def: def, magazine: fullMag(def), seed: UInt64(weapons.count + 7)))
-        spareMags[def.id] = (0..<4).map { _ in fullMag(def) }
-    }
-
-    var weapon: WeaponState? { weapons.indices.contains(currentWeapon) ? weapons[currentWeapon] : nil }
-    var playerActor: Actor? { world.player }
-
-    // MARK: actions
-    func reload() {
-        guard weapons.indices.contains(currentWeapon) else { return }
-        let id = weapons[currentWeapon].def.id
-        guard var mags = spareMags[id], !mags.isEmpty, !weapons[currentWeapon].isReloading else { flash("No spare magazines"); return }
-        mags.sort { $0.count > $1.count }
-        let fresh = mags.removeFirst()
-        if let old = weapons[currentWeapon].beginReload(with: fresh), old.count > 0 { mags.append(old) }
-        spareMags[id] = mags
-        audio.play(.reload, at: listener, volume: 0.6)
-    }
-
-    func checkMag() {
-        guard let w = weapon else { return }
-        let n = w.magazine?.count ?? 0, cap = w.magazine?.capacity ?? 1
-        let f = Double(n) / Double(cap)
-        flash(n == 0 ? "Empty" : f > 0.9 ? "Full" : f > 0.5 ? "More than half" : f > 0.2 ? "Less than half" : "Almost empty")
-    }
-
-    func switchWeapon() {
-        guard weapons.count > 1 else { return }
-        currentWeapon = (currentWeapon + 1) % weapons.count
-        audio.play(.click, at: listener)
-    }
-
-    func toggleFireMode() {
-        guard weapons.indices.contains(currentWeapon) else { return }
-        let modes = weapons[currentWeapon].def.fireModes
-        guard modes.count > 1, let i = modes.firstIndex(of: weapons[currentWeapon].fireMode) else { return }
-        weapons[currentWeapon].fireMode = modes[(i + 1) % modes.count]
-        audio.play(.click, at: listener)
-        flash(weapons[currentWeapon].fireMode.rawValue.uppercased())
+    init(session: RaidSession, app: AppModel) {
+        self.session = session
+        self.app = app
+        gyro.enabled = app.settings.gyroAim
+        if session.state.mode != .training { flash(session.map.name.uppercased() + " · " + session.state.timeOfDay.rawValue.uppercased()) }
     }
 
     func flash(_ text: String) { message = (text, time) }
 
-    private var listener: Vec3 { player.position + Vec3(0, player.eyeHeight, 0) }
-
-    /// Aim direction including recoil offset.
-    var aimDirection: Vec3 {
-        let r = weapon?.recoil ?? .zero
-        let yaw = player.yaw - r.x, pitch = player.pitch + r.y
-        return Vec3(-sin(yaw) * cos(pitch), sin(pitch), -cos(yaw) * cos(pitch))
+    // MARK: actions (buttons)
+    func reload() { session.reload() }
+    func checkMag() { flash(session.magazineEstimate()) }
+    func switchWeapon() { session.switchWeapon() }
+    func toggleFireMode() { session.toggleFireMode() }
+    func quickHeal() { session.quickHeal() }
+    func grenade() { session.throwGrenade() }
+    func toggleFlashlight() { flashlight.toggle(); app.audio.play(.click, at: listener, volume: 0.3) }
+    func interact() {
+        if let id = session.interact() { overlay = .loot(id); triggerDown = false }
     }
+    func toggleInventory() { overlay = overlay == .inventory ? .none : .inventory; triggerDown = false }
+    func toggleMap() { overlay = overlay == .map ? .none : .map }
+    func setLean(_ v: Double) { lean = lean == v ? 0 : v }
+
+    var listener: Vec3 { session.player.position + Vec3(0, session.player.eyeHeight, 0) }
 
     // MARK: frame
     func tick(dt: Double) {
+        guard !paused else { return }
         time += dt
         frameStats.add(frameTime: dt)
         let hw = hardware.poll(dt: dt)
-        if hw.fire { triggerDown = true } else if hw.fireReleased { triggerDown = false }
-        if hw.ads { ads.toggle() }
-        if hw.reload { reload() }
-        if hw.swap { switchWeapon() }
+        if overlay == .none {
+            if hw.fire { triggerDown = true } else if hw.fireReleased { triggerDown = false }
+            if hw.ads { ads.toggle() }
+            if hw.reload { reload() }
+            if hw.swap { switchWeapon() }
+            if hw.interact { interact() }
+            if hw.meds { quickHeal() }
+        }
+        if hw.inventory { toggleInventory() }
 
         var move = touchMove
         if hw.move.length > move.length { move = hw.move }
-        let sens = settings.lookSensitivity * (ads ? settings.adsSensitivity : 1)
-        let look = Vec2((pendingLook.x + hw.look.x) * sens, (pendingLook.y + hw.look.y) * sens)
+        let sens = settings.lookSensitivity * (ads ? settings.adsSensitivity : 1) / max(1, (session.activeBuild?.zoom ?? 1) * adsBlend + (1 - adsBlend))
+        var look = Vec2((pendingLook.x + hw.look.x) * sens, (pendingLook.y + hw.look.y) * sens * (settings.invertY ? -1 : 1))
+        if settings.gyroAim { let g = gyro.consume(); look.x += g.x * settings.gyroSensitivity; look.y += g.y * settings.gyroSensitivity }
+        pendingLook = .zero
+        if overlay != .none { move = .zero; look = .zero; triggerDown = false }
 
-        let health = world.player?.health ?? Health()
-        player.canSprint = health.canSprint && !ads
-        player.injurySpeedFactor = health.canSprint ? 1 : 0.55
-        let input = MovementInput(move: move, lookDelta: look, sprint: hw.sprint && !ads,
-                                  crouchToggled: crouchRequested || hw.crouch, jump: jumpRequested || hw.jump, slowWalk: hw.slowWalk)
-        pendingLook = .zero; crouchRequested = false; jumpRequested = false
-        let alive = world.player?.alive ?? false
-        if alive { player.step(input, dt: dt, colliders: colliders) }
-        world.update(CombatWorld.playerId) { $0.position = player.position; $0.crouched = player.stance != .standing }
+        var mi = MovementInput(move: move, lookDelta: look, sprint: hw.sprint && !ads, crouchToggled: crouchRequested || hw.crouch,
+                               jump: jumpRequested || hw.jump, slowWalk: slowWalk || hw.slowWalk)
+        if proneRequested { session.player.setStance(session.player.stance == .prone ? .standing : .prone); mi.crouchToggled = false }
+        crouchRequested = false; jumpRequested = false; proneRequested = false
 
+        let input = RaidInput(move: mi, trigger: triggerDown, ads: ads, lean: lean, flashlight: flashlight)
+        session.tick(dt: dt, input: input)
         adsBlend += ((ads ? 1 : 0) - adsBlend) * min(1, dt * 12)
-
-        // Weapon
-        if alive, weapons.indices.contains(currentWeapon) {
-            let wasReloading = weapons[currentWeapon].isReloading
-            let firing = triggerDown && !player.isSprinting
-            if firing, weapons[currentWeapon].roundsAvailable == 0, !wasReloading {
-                if triggerDown { audio.play(.empty, at: listener, volume: 0.5); triggerDown = false }
-            }
-            if let ammo = weapons[currentWeapon].update(dt: dt, triggerDown: firing) {
-                let w = weapons[currentWeapon]
-                let muzzle = listener + aimDirection * 0.6
-                let sway = health.swayMultiplier
-                world.fire(shooter: CombatWorld.playerId, origin: listener, direction: aimDirection, ammoId: ammo,
-                           muzzleVelocity: w.def.muzzleVelocity, spread: w.spread(ads: ads) * sway)
-                audio.play(w.def.weaponClass == .pistol ? .pistol : .rifle, at: muzzle, volume: 1)
-                muzzleFlashTime = time
-                viewKick = min(1, viewKick + 0.35)
-                // Part of the recoil becomes permanent muzzle climb.
-                pendingLook.y -= w.def.recoilVertical / 100_000 * 0.9 * (ads ? 0.8 : 1)
-            }
-            if wasReloading && !weapons[currentWeapon].isReloading { audio.play(.reload, at: listener, volume: 0.5) }
-        }
         viewKick = max(0, viewKick - dt * 6)
-
-        // Footsteps
-        let speed = player.velocity.horizontalLength
-        if player.onGround && speed > 0.5 {
-            footstepTimer -= dt * speed / 1.6
-            if footstepTimer <= 0 {
-                footstepTimer = 1
-                audio.play(.footstep, at: player.position, volume: player.stance == .standing ? (player.isSprinting ? 0.9 : 0.5) : 0.25)
-            }
-        }
-
-        world.step(dt: dt)
-        world.resetDummies(after: 4)
-        for e in world.drainEvents() { handle(e) }
-
         damageFlash = max(0, damageFlash - dt * 1.5)
-        audio.setListener(position: listener, yaw: player.yaw, pitch: player.pitch)
+        handleNotices()
+        app.audio.setListener(position: listener, yaw: session.player.yaw, pitch: session.player.pitch)
+
+        hudTick -= dt
+        if hudTick <= 0 {
+            hudTick = 0.1
+            hud = HUDSnapshot(session: session)
+            interactLabel = session.nearestInteractable()?.1
+        }
+        if session.state.outcome != .inProgress && !finished {
+            endTimer += dt
+            if endTimer > (session.state.outcome == .extracted ? 1.0 : 3.0) { finished = true; app.finishRaid() }
+        }
     }
 
-    private func handle(_ e: CombatEvent) {
-        switch e {
-        case let .hit(target, shooter, _, outcome, _, at):
-            if shooter == CombatWorld.playerId {
-                hitMarker = (outcome == .blocked ? .blocked : .penetrated, time)
-                audio.play(.hitmarker, at: listener, volume: 0.5, pitchVariance: 0)
+    private func handleNotices() {
+        for n in session.notices {
+            switch n {
+            case let .message(t): flash(t)
+            case let .hitMarker(outcome, kill):
+                hitMarker = (kill ? .kill : (outcome == .blocked ? .blocked : .penetrated), time)
+                app.audio.play(.hitmarker, at: listener, volume: 0.5, pitchVariance: 0)
+            case let .playerHit(_, dmg): damageFlash = min(1, damageFlash + dmg / 30)
+            case let .explosion(at, kind):
+                pendingExplosions.append((at, kind))
+                app.audio.play(kind == .smoke ? .impact : .rifle, at: at, volume: kind == .smoke ? 0.4 : 1.6,
+                               occluded: !session.world.lineOfSight(from: listener, to: at + Vec3(0, 0.5, 0)), pitchVariance: 0.2)
+            case let .blinded(s): flash(String(format: "Blinded %.0fs", s))
+            case let .extracted(id): flash("Extracted — \(session.map.extracts.first { $0.id == id }?.name ?? "")")
+            case .died: flash("KILLED IN ACTION")
+            case let .questProgress(t): flash("Quest: \(t)")
+            case let .sound(name, at):
+                let occluded = (at - listener).length > 3 && !session.world.lineOfSight(from: listener, to: at + Vec3(0, 0.3, 0))
+                switch name {
+                case "rifle": app.audio.play(.rifle, at: at, occluded: occluded); markShot(at)
+                case "pistol": app.audio.play(.pistol, at: at, occluded: occluded); markShot(at)
+                case "suppressed": app.audio.play(.pistol, at: at, volume: 0.25, occluded: occluded); markShot(at)
+                case "reload": app.audio.play(.reload, at: at, volume: 0.6)
+                case "click": app.audio.play(.click, at: at, volume: 0.4)
+                case "door": app.audio.play(.door, at: at, occluded: occluded)
+                case "step": app.audio.play(.footstep, at: at, volume: 0.45)
+                case "step_run": app.audio.play(.footstep, at: at, volume: 0.8)
+                case "ai_rifle": app.audio.play(.rifle, at: at, volume: 0.9, occluded: occluded)
+                case "ai_pistol": app.audio.play(.pistol, at: at, volume: 0.9, occluded: occluded)
+                default:
+                    if name.hasPrefix("impact") { pendingImpacts.append(at); app.audio.play(.impact, at: at, volume: 0.5, occluded: occluded) }
+                }
             }
-            if target == CombatWorld.playerId { damageFlash = 1 }
-            pendingImpacts.append(at)
-        case let .kill(target, shooter, part, _):
-            if shooter == CombatWorld.playerId {
-                hitMarker = (.kill, time)
-                flash("\(world.actors[target]?.name ?? "Target") down · \(part.rawValue)")
-            }
-        case let .impact(at, _):
-            pendingImpacts.append(at)
-            let occluded = !world.lineOfSight(from: listener, to: at + Vec3(0, 0.05, 0))
-            audio.play(.impact, at: at, volume: 0.6, occluded: occluded)
-        case .shot: break
         }
+        session.notices.removeAll(keepingCapacity: true)
         if pendingImpacts.count > 32 { pendingImpacts.removeFirst(pendingImpacts.count - 32) }
+    }
+
+    private func markShot(_ at: Vec3) {
+        if (at - listener).length < 2 { muzzleFlashTime = time; viewKick = min(1, viewKick + 0.35) }
+    }
+}
+
+/// Throttled copy of everything the SwiftUI HUD needs.
+struct HUDSnapshot {
+    var health = Health()
+    var stamina = 1.0
+    var exhausted = false
+    var stance = "STAND"
+    var weaponName = ""
+    var fireMode = ""
+    var reloading = false
+    var carriedAmmo = 0
+    var raidTime = ""
+    var extractText: String?
+    var extracts: [(name: String, status: String, distance: Int)] = []
+    var compass = 0.0
+    var weight = 0.0
+    var overweight = false
+    var usingMed: String?
+    var blind = 0.0
+    var outcome: RaidOutcome = .inProgress
+    var bleeding = false
+    var training = false
+
+    init() {}
+    @MainActor init(session s: RaidSession) {
+        health = s.playerActor?.health ?? Health()
+        stamina = s.player.stamina / max(1, s.player.tuning.maxStamina)
+        exhausted = s.player.exhausted
+        stance = s.player.stance == .prone ? "PRONE" : s.player.stance == .crouching ? "CROUCH" : (s.player.isSprinting ? "SPRINT" : "STAND")
+        if let w = s.activeWeapon {
+            weaponName = s.content.items[w.def.itemId]?.shortName ?? w.def.id
+            fireMode = w.fireMode.rawValue.uppercased()
+            reloading = w.isReloading
+            carriedAmmo = s.carriedAmmo(w.def.caliber)
+        }
+        let r = Int(s.state.remaining)
+        raidTime = String(format: "%02d:%02d", r / 60, r % 60)
+        if let p = s.state.extractProgress { extractText = String(format: "EXTRACTING  %.1f", p.remaining) }
+        let inv = s.inventory
+        extracts = s.state.extracts.map { e in
+            let st: String
+            switch s.state.availability(e, hasItem: { inv.count(of: $0) > 0 }, wearingBackpack: inv.equipment[.backpack] != nil) {
+            case .open: st = "OPEN"
+            case .mayBeAvailable: st = "MAY BE AVAILABLE"
+            case let .needsPayment(c): st = "PAY \(c) VC"
+            case let .needsItem(i): st = "NEEDS \(s.content.items[i]?.shortName ?? i)"
+            case .needsSwitch: st = "NEEDS POWER"
+            case .noBackpack: st = "NO BACKPACK"
+            case .departed: st = "DEPARTED"
+            case .closed: st = "CLOSED"
+            }
+            return (e.name, st, Int((e.pos - s.player.position).horizontalLength))
+        }
+        compass = s.player.yaw
+        weight = s.weight
+        overweight = s.encumbrance == .overweight
+        usingMed = s.medUse.flatMap { u in s.inventory.allItems.first { $0.id == u.itemId }.flatMap { s.content.items[$0.defId]?.shortName } }
+        blind = s.blindTime
+        outcome = s.state.outcome
+        bleeding = health.bleeding
+        training = s.state.mode == .training
     }
 }
