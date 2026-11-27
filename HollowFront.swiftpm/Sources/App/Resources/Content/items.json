@@ -1,0 +1,10 @@
+{ "version": 1, "entries": [
+  { "id": "item.ak74n", "name": "AK-74N 5.45x39 assault rifle", "shortName": "AK-74N", "category": "weapon", "width": 5, "height": 2, "weightKg": 3.4, "basePrice": 42000, "rarity": "uncommon", "maxStack": 1, "modelId": "weapon.ak74n", "description": "Soviet-pattern assault rifle with a side rail. Reliable and cheap." },
+  { "id": "item.glock17", "name": "Glock 17 9x19 pistol", "shortName": "G17", "category": "weapon", "width": 2, "height": 1, "weightKg": 0.7, "basePrice": 18000, "rarity": "common", "maxStack": 1, "modelId": "weapon.glock17", "description": "Polymer-frame service pistol." },
+  { "id": "item.545_ps", "name": "5.45x39 PS", "shortName": "PS", "category": "ammo", "width": 1, "height": 1, "weightKg": 0.01, "basePrice": 110, "rarity": "common", "maxStack": 60, "description": "Steel-core 5.45 round." },
+  { "id": "item.545_bp", "name": "5.45x39 BP", "shortName": "BP", "category": "ammo", "width": 1, "height": 1, "weightKg": 0.01, "basePrice": 420, "rarity": "rare", "maxStack": 60, "description": "Armor-piercing 5.45 round." },
+  { "id": "item.9x19_pst", "name": "9x19 Pst gzh", "shortName": "Pst", "category": "ammo", "width": 1, "height": 1, "weightKg": 0.008, "basePrice": 80, "rarity": "common", "maxStack": 50, "description": "Standard 9mm round." },
+  { "id": "item.vest_aramid3", "name": "Patrol aramid vest (class 3)", "shortName": "Patrol", "category": "armor", "width": 3, "height": 3, "weightKg": 3.2, "basePrice": 26000, "rarity": "uncommon", "maxStack": 1, "description": "Soft vest worn by zone militia." },
+  { "id": "item.bandage", "name": "Field bandage", "shortName": "Bndg", "category": "medical", "width": 1, "height": 1, "weightKg": 0.05, "basePrice": 900, "rarity": "common", "maxStack": 1, "description": "Stops light bleeding." },
+  { "id": "item.dogtag_unit", "name": "Dog tag (Ghostline's unit)", "shortName": "Tag", "category": "quest", "width": 1, "height": 1, "weightKg": 0.02, "basePrice": 0, "rarity": "exotic", "maxStack": 1, "description": "Engraved: 4th Recon Det." }
+]}

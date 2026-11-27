@@ -1,0 +1,3 @@
+{ "version": 1, "entries": [
+  { "id": "armor.vest_aramid3", "itemId": "item.vest_aramid3", "armorClass": 3, "maxDurability": 50, "material": "aramid", "zones": ["thorax", "stomach"] }
+]}

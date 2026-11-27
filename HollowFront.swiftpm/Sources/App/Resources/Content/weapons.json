@@ -1,0 +1,4 @@
+{ "version": 1, "entries": [
+  { "id": "wpn.ak74n", "itemId": "item.ak74n", "weaponClass": "assaultRifle", "caliber": "5.45x39", "fireRateRPM": 650, "fireModes": ["single", "auto"], "muzzleVelocity": 880, "recoilVertical": 140, "recoilHorizontal": 320, "ergonomics": 44, "accuracyMOA": 3.4, "effectiveRange": 350, "magazineCapacity": 30 },
+  { "id": "wpn.glock17", "itemId": "item.glock17", "weaponClass": "pistol", "caliber": "9x19", "fireRateRPM": 450, "fireModes": ["single"], "muzzleVelocity": 375, "recoilVertical": 430, "recoilHorizontal": 280, "ergonomics": 82, "accuracyMOA": 9.0, "effectiveRange": 50, "magazineCapacity": 17 }
+]}

@@ -1,0 +1,5 @@
+{ "version": 1, "entries": [
+  { "id": "ammo.545_ps", "itemId": "item.545_ps", "caliber": "5.45x39", "damage": 50, "armorDamage": 36, "penetration": 3, "fragmentationChance": 0.1, "speedMultiplier": 1.0, "tracer": false },
+  { "id": "ammo.545_bp", "itemId": "item.545_bp", "caliber": "5.45x39", "damage": 42, "armorDamage": 50, "penetration": 5, "fragmentationChance": 0.05, "speedMultiplier": 1.02, "tracer": false },
+  { "id": "ammo.9x19_pst", "itemId": "item.9x19_pst", "caliber": "9x19", "damage": 54, "armorDamage": 30, "penetration": 2, "fragmentationChance": 0.15, "speedMultiplier": 1.0, "tracer": false }
+]}

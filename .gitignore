@@ -1,0 +1,6 @@
+raw_assets/
+.build/
+*.swiftpm/.build/
+.swiftpm/xcode/
+__pycache__/
+.DS_Store

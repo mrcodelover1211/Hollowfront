@@ -1,0 +1,7 @@
+{ "version": 1, "entries": [
+  { "id": "tex.concrete", "kind": "texture", "file": "Textures/concrete_floor", "fallback": null, "source": "https://polyhaven.com/a/concrete_floor_02", "license": "CC0" },
+  { "id": "prop.crate", "kind": "model", "file": "Models/props/crate.usdz", "fallback": "box:1x1x1", "source": null, "license": null },
+  { "id": "prop.barrel_rusty", "kind": "model", "file": "Models/props/barrel_rusty.usdz", "fallback": "cylinder:0.3x0.9", "source": null, "license": null },
+  { "id": "weapon.ak74n", "kind": "model", "file": "Models/weapons/ak74n.usdz", "fallback": "box:0.06x0.2x0.9", "source": null, "license": null },
+  { "id": "weapon.glock17", "kind": "model", "file": "Models/weapons/glock17.usdz", "fallback": "box:0.04x0.13x0.2", "source": null, "license": null }
+]}
