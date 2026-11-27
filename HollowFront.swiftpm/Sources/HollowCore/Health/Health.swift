@@ -68,6 +68,12 @@ public struct Health: Codable, Sendable {
         }
     }
 
+    /// Restore HP on a living (non-destroyed) part.
+    public mutating func heal(_ amount: Double, part: BodyPart) {
+        guard var s = parts[part], !s.destroyed, amount > 0 else { return }
+        s.hp = min(s.maxHP, s.hp + amount); parts[part] = s
+    }
+
     public mutating func addEffect(_ e: StatusEffect, _ part: BodyPart) { parts[part]?.effects.insert(e) }
     public mutating func removeEffect(_ e: StatusEffect, _ part: BodyPart) { parts[part]?.effects.remove(e) }
 

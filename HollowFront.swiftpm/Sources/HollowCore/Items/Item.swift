@@ -6,7 +6,7 @@ public enum Rarity: String, Codable, Sendable, CaseIterable, Comparable {
 }
 
 public enum ItemCategory: String, Codable, Sendable {
-    case weapon, ammo, magazine, armor, helmet, rig, backpack, medical, food, key, valuable, barter, container, attachment, grenade, quest
+    case weapon, ammo, magazine, armor, helmet, headset, faceCover, rig, backpack, medical, food, key, valuable, barter, container, attachment, grenade, quest, melee, info
 }
 
 /// Static definition of an item type, loaded from Content/items.json.
@@ -23,13 +23,24 @@ public struct ItemDefinition: Codable, Hashable, Sendable, Identifiable {
     public var maxStack: Int
     public var modelId: String?
     public var description: String
+    /// Containers (rigs, backpacks, cases, secure pouch) have an inner grid.
+    public var gridWidth: Int?
+    public var gridHeight: Int?
+    /// Equipment slot this item fits, if any.
+    public var slot: EquipmentSlot?
+    /// Barred from the flea market.
+    public var fleaBanned: Bool?
+    /// Container restriction: only these categories may go inside (cases).
+    public var accepts: [ItemCategory]?
 
     public init(id: String, name: String, shortName: String, category: ItemCategory, width: Int, height: Int,
-                weightKg: Double, basePrice: Int, rarity: Rarity, maxStack: Int = 1, modelId: String? = nil, description: String = "") {
+                weightKg: Double, basePrice: Int, rarity: Rarity, maxStack: Int = 1, modelId: String? = nil, description: String = "",
+                gridWidth: Int? = nil, gridHeight: Int? = nil, slot: EquipmentSlot? = nil, fleaBanned: Bool? = nil, accepts: [ItemCategory]? = nil) {
         self.id = id; self.name = name; self.shortName = shortName; self.category = category
         self.width = max(1, width); self.height = max(1, height); self.weightKg = max(0, weightKg)
         self.basePrice = max(0, basePrice); self.rarity = rarity; self.maxStack = max(1, maxStack)
         self.modelId = modelId; self.description = description
+        self.gridWidth = gridWidth; self.gridHeight = gridHeight; self.slot = slot; self.fleaBanned = fleaBanned; self.accepts = accepts
     }
 }
 
