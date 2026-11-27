@@ -58,14 +58,24 @@ public struct PlayerMovement: Sendable {
     public var forward: Vec3 { Vec3(-sin(yaw), 0, -cos(yaw)) }
     public var right: Vec3 { Vec3(cos(yaw), 0, -sin(yaw)) }
 
-    public mutating func step(_ input: MovementInput, dt rawDt: Double) {
+    public static let radius = 0.35
+    public static let stepHeight = 0.45
+
+    /// Teleport (spawns, extraction, map load).
+    public mutating func place(at p: Vec3, yaw newYaw: Double = 0) { position = p; velocity = .zero; yaw = newYaw; pitch = 0; onGround = true }
+    public mutating func setStance(_ s: Stance) { stance = s }
+    /// External speed multiplier from injuries (fractures etc.), 0...1.
+    public var injurySpeedFactor = 1.0
+    public var canSprint = true
+
+    public mutating func step(_ input: MovementInput, dt rawDt: Double, colliders: [Collider] = []) {
         let dt = clamp(rawDt, 0, 0.1)   // avoid huge jumps after a hitch / background
         yaw = (yaw - input.lookDelta.x).truncatingRemainder(dividingBy: 2 * .pi)
         pitch = clamp(pitch - input.lookDelta.y, -tuning.maxPitch, tuning.maxPitch)
         if input.crouchToggled { stance = (stance == .standing) ? .crouching : .standing }
 
         let move = input.move.clampedToUnit
-        let wantsSprint = (input.sprint || move.length >= 0.95) && move.y > 0.3 && stance == .standing
+        let wantsSprint = (input.sprint || move.length >= 0.95) && move.y > 0.3 && stance == .standing && canSprint
         if stamina <= 0 { exhausted = true } else if stamina > tuning.maxStamina * 0.3 { exhausted = false }
         isSprinting = wantsSprint && !exhausted && onGround
 
@@ -75,7 +85,7 @@ public struct PlayerMovement: Sendable {
         case .crouching, .prone: speed = tuning.crouchSpeed
         }
         if input.slowWalk && !isSprinting { speed *= tuning.slowWalkFactor }
-        speed *= weightFactor
+        speed *= weightFactor * injurySpeedFactor
 
         let wish = (forward * move.y + right * move.x) * speed
         // Accelerate horizontal velocity toward wish velocity.
@@ -93,11 +103,45 @@ public struct PlayerMovement: Sendable {
         }
         stamina = clamp(stamina, 0, tuning.maxStamina)
 
-        // Gravity + flat ground at y = 0.
-        if !onGround { velocity.y -= tuning.gravity * dt }
-        position += velocity * dt
-        if position.y <= 0 { position.y = 0; velocity.y = 0; onGround = true }
+        // Gravity, then move per-axis and resolve against boxes (slide along walls, step up low ledges).
+        if !onGround || velocity.y > 0 { velocity.y -= tuning.gravity * dt }
+        let height = stance == .standing ? 1.8 : 1.2
+        for axis in 0..<2 {
+            var next = position
+            if axis == 0 { next.x += velocity.x * dt } else { next.z += velocity.z * dt }
+            if let blocker = colliders.first(where: { Self.overlaps($0.box, next, height, stepUp: true) }) {
+                // Step onto it if low enough, else block this axis.
+                if blocker.box.max.y - position.y <= Self.stepHeight && onGround,
+                   !colliders.contains(where: { Self.overlaps($0.box, Vec3(next.x, blocker.box.max.y + 0.01, next.z), height, stepUp: false) }) {
+                    next.y = blocker.box.max.y; position = next
+                } else if axis == 0 { velocity.x = 0 } else { velocity.z = 0 }
+            } else { position = next }
+        }
+        position.y += velocity.y * dt
+        let ground = groundHeight(at: position, colliders: colliders)
+        if position.y <= ground { position.y = ground; if velocity.y < 0 { velocity.y = 0 }; onGround = true }
+        else { onGround = position.y - ground < 0.05 && velocity.y <= 0 }
+        // Head bump
+        if velocity.y > 0, colliders.contains(where: { Self.overlaps($0.box, position, height, stepUp: false) }) { velocity.y = 0 }
         position.x = clamp(position.x, -bounds, bounds)
         position.z = clamp(position.z, -bounds, bounds)
+    }
+
+    static func overlaps(_ b: AABB, _ p: Vec3, _ height: Double, stepUp: Bool) -> Bool {
+        let feet = p.y + (stepUp ? 0.02 : 0)
+        return p.x + radius > b.min.x && p.x - radius < b.max.x && p.z + radius > b.min.z && p.z - radius < b.max.z
+            && feet < b.max.y && p.y + height > b.min.y
+    }
+
+    /// Highest walkable surface under the player's footprint that is not above them (+ step tolerance).
+    public func groundHeight(at p: Vec3, colliders: [Collider]) -> Double {
+        var g = 0.0
+        for c in colliders {
+            let b = c.box
+            guard p.x + Self.radius * 0.7 > b.min.x, p.x - Self.radius * 0.7 < b.max.x,
+                  p.z + Self.radius * 0.7 > b.min.z, p.z - Self.radius * 0.7 < b.max.z else { continue }
+            if b.max.y <= p.y + 0.05 { g = max(g, b.max.y) }
+        }
+        return g
     }
 }

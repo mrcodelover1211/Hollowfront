@@ -2,13 +2,14 @@ import SwiftUI
 
 @main
 struct HollowFrontApp: App {
-    @State private var session = GameSession()
+    @State private var app = AppModel()
     var body: some Scene {
         WindowGroup {
             RootView()
-                .environment(session)
+                .environment(app)
                 .persistentSystemOverlays(.hidden)
                 .statusBarHidden()
+                .preferredColorScheme(.dark)
         }
     }
 }

@@ -1,4 +1,5 @@
 import RealityKit
+import Metal
 import Foundation
 import UIKit
 import HollowCore
@@ -17,6 +18,12 @@ enum AssetLibrary {
         return procedural(ProceduralShape.parse(entry?.fallback), material: SimpleMaterial(color: color, roughness: 0.8, isMetallic: false))
     }
 
+    static func hasFile(_ id: String, manifest: AssetManifest) -> Bool {
+        guard let e = manifest.entry(id) else { return false }
+        return Bundle.module.url(forResource: e.file, withExtension: nil) != nil
+            || Bundle.module.url(forResource: (e.file as NSString).lastPathComponent, withExtension: nil) != nil
+    }
+
     static func procedural(_ shape: ProceduralShape, material: any RealityKit.Material) -> ModelEntity {
         let mesh: MeshResource
         var yOffset: Float = 0
@@ -31,11 +38,10 @@ enum AssetLibrary {
             mesh = .generateSphere(radius: Float(r))
             yOffset = Float(r)
         }
-        let e = ModelEntity(mesh: mesh, materials: [material])
+        let child = ModelEntity(mesh: mesh, materials: [material])
         // Pivot at the base so props sit on the floor.
-        let child = e
-        let root = ModelEntity()
         child.position.y = yOffset
+        let root = ModelEntity()
         root.addChild(child)
         return root
     }
@@ -46,7 +52,11 @@ enum AssetLibrary {
         m.baseColor = .init(tint: tint)
         m.roughness = 0.9
         if let name, let tex = try? TextureResource.load(named: name, in: Bundle.module) {
-            m.baseColor = .init(tint: .white, texture: .init(tex))
+            let d = MTLSamplerDescriptor()
+            d.sAddressMode = .repeat; d.tAddressMode = .repeat
+            d.minFilter = .linear; d.magFilter = .linear; d.mipFilter = .linear
+            d.maxAnisotropy = 4
+            m.baseColor = .init(tint: tint, texture: .init(tex, sampler: .init(d)))
             m.textureCoordinateTransform = .init(scale: SIMD2(repeating: scale))
         }
         return m

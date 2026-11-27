@@ -2,35 +2,29 @@ import SwiftUI
 import RealityKit
 import HollowCore
 
-/// First-person RealityKit view. Uses a virtual (non-AR) camera driven by `PlayerMovement`.
+/// First-person RealityKit view of the current raid (virtual camera, no AR).
 struct GameView: View {
-    @Environment(GameSession.self) private var session
+    let raid: RaidController
+    @Environment(AppModel.self) private var app
     @State private var updateSubscription: EventSubscription?
+    @State private var renderer: WorldRenderer?
 
     var body: some View {
         RealityView { content in
             content.camera = .virtual
-            let world = ArenaBuilder.build(manifest: session.content.assets)
-            content.add(world)
-
-            let camera = PerspectiveCamera()
-            camera.name = "fpCamera"
-            camera.camera.fieldOfViewInDegrees = 70
-            camera.camera.near = 0.05
-            camera.camera.far = 500
-            content.add(camera)
-
+            let r = WorldRenderer(manifest: raid.content.assets)
+            content.add(r.buildMap(raid.blocks))
+            content.add(r.root)
+            renderer = r
             updateSubscription = content.subscribe(to: SceneEvents.Update.self) { event in
                 let dt = event.deltaTime
                 MainActor.assumeIsolated {
-                    session.tick(dt: dt)
-                    let p = session.player
-                    camera.position = [Float(p.position.x), Float(p.position.y + p.eyeHeight), Float(p.position.z)]
-                    camera.orientation = simd_quatf(angle: Float(p.yaw), axis: [0, 1, 0])
-                        * simd_quatf(angle: Float(p.pitch), axis: [1, 0, 0])
+                    raid.tick(dt: dt)
+                    r.update(raid: raid)
                 }
             }
         }
         .ignoresSafeArea()
+        .onDisappear { updateSubscription?.cancel(); updateSubscription = nil }
     }
 }

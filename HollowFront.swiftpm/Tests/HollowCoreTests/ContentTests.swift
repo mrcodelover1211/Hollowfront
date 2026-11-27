@@ -22,7 +22,7 @@ final class ContentTests: XCTestCase {
     func testMissingFilesProduceIssuesNotCrash() {
         let db = ContentDatabase.load { _ in nil }
         XCTAssertTrue(db.items.isEmpty)
-        XCTAssertEqual(db.issues.count, 5)
+        XCTAssertEqual(db.issues.count, 6)
     }
 
     func testCorruptJSONIsReported() {

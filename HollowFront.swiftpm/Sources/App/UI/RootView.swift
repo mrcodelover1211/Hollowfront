@@ -2,63 +2,77 @@ import SwiftUI
 import HollowCore
 
 struct RootView: View {
-    @Environment(GameSession.self) private var session
+    @Environment(AppModel.self) private var app
     var body: some View {
         ZStack {
             Color.black.ignoresSafeArea()
-            GameView()
-            TouchControls()
-            HUDOverlay()
+            switch app.screen {
+            case .mainMenu: MainMenuView()
+            case .raid:
+                if let raid = app.raid { RaidScreen(raid: raid) } else { MainMenuView() }
+            case .postRaid: MainMenuView()
+            }
         }
     }
 }
 
-struct HUDOverlay: View {
-    @Environment(GameSession.self) private var session
+struct RaidScreen: View {
+    let raid: RaidController
+    @Environment(AppModel.self) private var app
     var body: some View {
-        VStack {
-            HStack(alignment: .top) {
-                if session.showFPS { FPSOverlay(stats: session.frameStats) }
+        ZStack {
+            GameView(raid: raid)
+            TouchControls(raid: raid)
+            HUDOverlay(raid: raid)
+            VStack {
+                HStack {
+                    Spacer()
+                    Button("LEAVE") { app.leaveRaid() }
+                        .font(.caption.bold()).padding(8).background(.black.opacity(0.5), in: Capsule())
+                        .padding(.top, 14).padding(.trailing, 280)
+                }
                 Spacer()
-                Text("HOLLOW FRONT · TEST ARENA").font(.caption.monospaced()).foregroundStyle(.white.opacity(0.6))
-            }
-            Spacer()
-            HStack {
-                StaminaBar(value: session.player.stamina / session.player.tuning.maxStamina,
-                           exhausted: session.player.exhausted)
-                    .frame(width: 220, height: 8)
-                Text(session.player.stance == .crouching ? "CROUCH" : (session.player.isSprinting ? "SPRINT" : "STAND"))
-                    .font(.caption.monospaced().bold()).foregroundStyle(.white)
-                Spacer()
             }
         }
-        .padding(20)
-        .allowsHitTesting(false)
-        .overlay { Image(systemName: "plus").font(.system(size: 14, weight: .light)).foregroundStyle(.white.opacity(0.7)) }
     }
 }
 
-struct FPSOverlay: View {
-    let stats: FrameStats
+struct MainMenuView: View {
+    @Environment(AppModel.self) private var app
     var body: some View {
-        Text(String(format: "%.0f FPS  %.1f ms  worst %.1f", stats.fps, stats.averageFrameTime * 1000, stats.worstFrameTime * 1000))
-            .font(.caption.monospaced())
-            .foregroundStyle(stats.fps >= 55 ? .green : (stats.fps >= 30 ? .yellow : .red))
-            .padding(6)
-            .background(.black.opacity(0.5), in: RoundedRectangle(cornerRadius: 4))
+        ZStack {
+            LinearGradient(colors: [Color(white: 0.08), Color(red: 0.12, green: 0.1, blue: 0.08)], startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea()
+            VStack(alignment: .leading, spacing: 18) {
+                Text("HOLLOW FRONT").font(.system(size: 64, weight: .black, design: .monospaced)).foregroundStyle(.white)
+                Text("VARASK PENINSULA · EXCLUSION ZONE").font(.headline.monospaced()).foregroundStyle(.orange)
+                Spacer().frame(height: 30)
+                MenuButton(title: "SHOOTING RANGE") { app.startTraining() }
+            }
+            .padding(60)
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
     }
 }
 
-struct StaminaBar: View {
-    let value: Double
-    let exhausted: Bool
+struct MenuButton: View {
+    let title: String
+    var subtitle: String? = nil
+    var enabled = true
+    let action: () -> Void
     var body: some View {
-        GeometryReader { g in
-            ZStack(alignment: .leading) {
-                Capsule().fill(.white.opacity(0.2))
-                Capsule().fill(exhausted ? Color.red : Color.white.opacity(0.85))
-                    .frame(width: g.size.width * CGFloat(clamp(value, 0, 1)))
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.title2.weight(.heavy).monospaced())
+                if let subtitle { Text(subtitle).font(.caption.monospaced()).opacity(0.7) }
             }
+            .foregroundStyle(enabled ? .white : .gray)
+            .padding(.vertical, 10).padding(.horizontal, 18)
+            .frame(minWidth: 320, alignment: .leading)
+            .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 4))
+            .overlay(Rectangle().fill(Color.orange).frame(width: 3), alignment: .leading)
         }
+        .buttonStyle(.plain)
+        .disabled(!enabled)
     }
 }

@@ -19,6 +19,7 @@ public struct ContentDatabase: Sendable {
     public private(set) var weapons: [String: WeaponDefinition] = [:]
     public private(set) var ammo: [String: AmmoDefinition] = [:]
     public private(set) var armor: [String: ArmorDefinition] = [:]
+    public private(set) var meds: [String: MedDefinition] = [:]
     public private(set) var assets: AssetManifest = AssetManifest(version: 1, entries: [])
     public private(set) var issues: [ContentIssue] = []
 
@@ -31,6 +32,7 @@ public struct ContentDatabase: Sendable {
         db.weapons = db.decodeTable("weapons.json", loader, WeaponDefinition.self)
         db.ammo = db.decodeTable("ammo.json", loader, AmmoDefinition.self)
         db.armor = db.decodeTable("armor.json", loader, ArmorDefinition.self)
+        db.meds = db.decodeTable("meds.json", loader, MedDefinition.self)
         if let data = loader("assets.json") {
             do { db.assets = try JSONDecoder().decode(AssetManifest.self, from: data) }
             catch { db.issues.append(ContentIssue(file: "assets.json", message: "\(error)")) }
@@ -72,4 +74,13 @@ public struct ContentDatabase: Sendable {
             issues.append(ContentIssue(file: "weapons.json", message: "\(w.id) has no ammo for caliber \(w.caliber)"))
         }
     }
+}
+
+extension ContentDatabase {
+    /// Test/tooling hooks to build a database in code.
+    public mutating func setAmmoForTesting(_ list: [AmmoDefinition]) { for a in list { ammo[a.id] = a } }
+    public mutating func setItemsForTesting(_ list: [ItemDefinition]) { for a in list { items[a.id] = a } }
+    public mutating func setWeaponsForTesting(_ list: [WeaponDefinition]) { for a in list { weapons[a.id] = a } }
+    public mutating func setMedsForTesting(_ list: [MedDefinition]) { for a in list { meds[a.id] = a } }
+    public mutating func setArmorForTesting(_ list: [ArmorDefinition]) { for a in list { armor[a.id] = a } }
 }
