@@ -1,0 +1,242 @@
+{
+ "actors": [
+  {
+   "color": "#4A4A48",
+   "id": "door",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -1.2
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "box",
+   "size": {
+    "x": 2,
+    "y": 3,
+    "z": 0.3
+   }
+  },
+  {
+   "color": "#3A3E36",
+   "id": "sq0",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -1.2,
+      "y": 0,
+      "z": 2.0
+     },
+     "pose": "crouch",
+     "t": 0,
+     "yaw": 3.14
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "color": "#8C5A2B",
+   "id": "sq1",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -1.2,
+      "y": 0,
+      "z": 2.9
+     },
+     "pose": "crouch",
+     "t": 0,
+     "yaw": 3.14
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "color": "#3C6E5A",
+   "id": "sq2",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -1.2,
+      "y": 0,
+      "z": 3.8
+     },
+     "pose": "crouch",
+     "t": 0,
+     "yaw": 3.14
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "color": "#3B4F7A",
+   "id": "sq3",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -1.2,
+      "y": 0,
+      "z": 4.7
+     },
+     "pose": "crouch",
+     "t": 0,
+     "yaw": 3.14
+    }
+   ],
+   "kind": "human"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 10,
+    "z": -20
+   },
+   "pos": {
+    "x": -30,
+    "y": 25,
+    "z": 40
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -2
+   },
+   "pos": {
+    "x": -4,
+    "y": 1.7,
+    "z": 8
+   },
+   "shake": 0,
+   "t": 6
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 40,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -1
+   },
+   "pos": {
+    "x": 2,
+    "y": 1.4,
+    "z": 3
+   },
+   "shake": 0,
+   "t": 12
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -2
+   },
+   "pos": {
+    "x": 0.5,
+    "y": 1.7,
+    "z": 4
+   },
+   "shake": 0.3,
+   "t": 17
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 60,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -6
+   },
+   "pos": {
+    "x": 0,
+    "y": 1.7,
+    "z": 2
+   },
+   "shake": 0,
+   "t": 24
+  }
+ ],
+ "duration": 24,
+ "environment": "halden",
+ "events": [
+  {
+   "duration": 3.5,
+   "speaker": "Rook",
+   "t": 1,
+   "text": "Codes accepted. Outer gate is open. Halden's all yours.",
+   "type": "radio",
+   "voice": 1.35
+  },
+  {
+   "duration": 3,
+   "speaker": "Mara Vos",
+   "t": 6,
+   "text": "Stack up. Charge on the door.",
+   "type": "subtitle",
+   "voice": 1.05
+  },
+  {
+   "duration": 3,
+   "speaker": "Doc Ilyin",
+   "t": 10,
+   "text": "Whatever's down there... we end it.",
+   "type": "subtitle",
+   "voice": 0.8
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Ghostline",
+   "t": 14,
+   "text": "Three. Two. One.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 0.5,
+   "pos": {
+    "x": 0,
+    "y": 1.5,
+    "z": -1.2
+   },
+   "t": 17,
+   "type": "explosion"
+  },
+  {
+   "duration": 1,
+   "t": 17,
+   "type": "shake",
+   "value": 1.5
+  },
+  {
+   "duration": 0.3,
+   "t": 17.2,
+   "type": "fade",
+   "value": 1
+  }
+ ],
+ "id": "breach",
+ "letterbox": true,
+ "title": "Breaching Halden"
+}

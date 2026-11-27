@@ -1,0 +1,279 @@
+{
+ "entries": [
+  {
+   "count": 3,
+   "facility": "medstation",
+   "id": "r.bandage",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.antiseptic"
+    }
+   ],
+   "level": 1,
+   "minutes": 10,
+   "output": "item.bandage"
+  },
+  {
+   "count": 2,
+   "facility": "medstation",
+   "id": "r.medkit_s",
+   "inputs": [
+    {
+     "count": 2,
+     "itemId": "item.antiseptic"
+    }
+   ],
+   "level": 1,
+   "minutes": 25,
+   "output": "item.medkit_small"
+  },
+  {
+   "count": 1,
+   "facility": "medstation",
+   "id": "r.medkit_m",
+   "inputs": [
+    {
+     "count": 2,
+     "itemId": "item.antiseptic"
+    },
+    {
+     "count": 1,
+     "itemId": "item.bio_sample"
+    }
+   ],
+   "level": 2,
+   "minutes": 40,
+   "output": "item.medkit_medium"
+  },
+  {
+   "count": 2,
+   "facility": "medstation",
+   "id": "r.hemostat",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.bio_sample"
+    }
+   ],
+   "level": 2,
+   "minutes": 35,
+   "output": "item.hemostat"
+  },
+  {
+   "count": 1,
+   "facility": "medstation",
+   "id": "r.surgical",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.tools"
+    },
+    {
+     "count": 3,
+     "itemId": "item.antiseptic"
+    }
+   ],
+   "level": 2,
+   "minutes": 90,
+   "output": "item.surgical"
+  },
+  {
+   "count": 2,
+   "facility": "medstation",
+   "id": "r.stim",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.lab_sample"
+    }
+   ],
+   "level": 3,
+   "minutes": 120,
+   "output": "item.stim_regen"
+  },
+  {
+   "count": 60,
+   "facility": "workbench",
+   "id": "r.545ps",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.gunpowder"
+    },
+    {
+     "count": 1,
+     "itemId": "item.bolts"
+    }
+   ],
+   "level": 1,
+   "minutes": 30,
+   "output": "item.545x39_ps"
+  },
+  {
+   "count": 60,
+   "facility": "workbench",
+   "id": "r.9pst",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.gunpowder"
+    }
+   ],
+   "level": 1,
+   "minutes": 20,
+   "output": "item.9x19_pst"
+  },
+  {
+   "count": 60,
+   "facility": "workbench",
+   "id": "r.545bp",
+   "inputs": [
+    {
+     "count": 2,
+     "itemId": "item.gunpowder"
+    },
+    {
+     "count": 2,
+     "itemId": "item.bolts"
+    }
+   ],
+   "level": 2,
+   "minutes": 60,
+   "output": "item.545x39_bp"
+  },
+  {
+   "count": 60,
+   "facility": "workbench",
+   "id": "r.m855a1",
+   "inputs": [
+    {
+     "count": 2,
+     "itemId": "item.gunpowder"
+    },
+    {
+     "count": 1,
+     "itemId": "item.wires"
+    }
+   ],
+   "level": 2,
+   "minutes": 60,
+   "output": "item.556x45_m855a1"
+  },
+  {
+   "count": 40,
+   "facility": "workbench",
+   "id": "r.m61",
+   "inputs": [
+    {
+     "count": 3,
+     "itemId": "item.gunpowder"
+    },
+    {
+     "count": 1,
+     "itemId": "item.circuit"
+    }
+   ],
+   "level": 3,
+   "minutes": 120,
+   "output": "item.762x51_m61"
+  },
+  {
+   "count": 1,
+   "facility": "workbench",
+   "id": "r.supp",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.tools"
+    },
+    {
+     "count": 3,
+     "itemId": "item.bolts"
+    }
+   ],
+   "level": 2,
+   "minutes": 90,
+   "output": "item.att_ar_supp"
+  },
+  {
+   "count": 2,
+   "facility": "workbench",
+   "id": "r.frag",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.gunpowder"
+    },
+    {
+     "count": 1,
+     "itemId": "item.bolts"
+    }
+   ],
+   "level": 2,
+   "minutes": 45,
+   "output": "item.frag"
+  },
+  {
+   "count": 4,
+   "facility": "water",
+   "id": "r.water",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.filter"
+    }
+   ],
+   "level": 1,
+   "minutes": 60,
+   "output": "item.water"
+  },
+  {
+   "count": 3,
+   "facility": "water",
+   "id": "r.drink",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.filter"
+    }
+   ],
+   "level": 2,
+   "minutes": 60,
+   "output": "item.energy_drink"
+  },
+  {
+   "count": 1,
+   "facility": "intel",
+   "id": "r.intel",
+   "inputs": [
+    {
+     "count": 1,
+     "itemId": "item.circuit"
+    }
+   ],
+   "level": 2,
+   "minutes": 90,
+   "output": "item.doc_radio"
+  },
+  {
+   "count": 1,
+   "facility": "workbench",
+   "id": "r.charge",
+   "inputs": [
+    {
+     "count": 3,
+     "itemId": "item.gunpowder"
+    },
+    {
+     "count": 2,
+     "itemId": "item.wires"
+    }
+   ],
+   "level": 2,
+   "minutes": 120,
+   "output": "item.charge"
+  }
+ ],
+ "version": 1
+}

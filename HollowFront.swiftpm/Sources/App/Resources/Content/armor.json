@@ -1,3 +1,124 @@
-{ "version": 1, "entries": [
-  { "id": "armor.vest_aramid3", "itemId": "item.vest_aramid3", "armorClass": 3, "maxDurability": 50, "material": "aramid", "zones": ["thorax", "stomach"] }
-]}
+{
+ "entries": [
+  {
+   "armorClass": 2,
+   "id": "armor.vest_aramid2",
+   "itemId": "item.vest_aramid2",
+   "material": "aramid",
+   "maxDurability": 40,
+   "zones": [
+    "thorax"
+   ]
+  },
+  {
+   "armorClass": 3,
+   "id": "armor.vest_aramid3",
+   "itemId": "item.vest_aramid3",
+   "material": "aramid",
+   "maxDurability": 50,
+   "zones": [
+    "thorax",
+    "stomach"
+   ]
+  },
+  {
+   "armorClass": 4,
+   "id": "armor.vest_steel4",
+   "itemId": "item.vest_steel4",
+   "material": "steel",
+   "maxDurability": 55,
+   "zones": [
+    "thorax",
+    "stomach"
+   ]
+  },
+  {
+   "armorClass": 4,
+   "id": "armor.vest_ceramic4",
+   "itemId": "item.vest_ceramic4",
+   "material": "ceramic",
+   "maxDurability": 60,
+   "zones": [
+    "thorax",
+    "stomach"
+   ]
+  },
+  {
+   "armorClass": 5,
+   "id": "armor.vest_pe5",
+   "itemId": "item.vest_pe5",
+   "material": "polyethylene",
+   "maxDurability": 65,
+   "zones": [
+    "thorax",
+    "stomach"
+   ]
+  },
+  {
+   "armorClass": 5,
+   "id": "armor.vest_ti5",
+   "itemId": "item.vest_ti5",
+   "material": "titanium",
+   "maxDurability": 80,
+   "zones": [
+    "thorax",
+    "stomach",
+    "arms"
+   ]
+  },
+  {
+   "armorClass": 6,
+   "id": "armor.vest_ceramic6",
+   "itemId": "item.vest_ceramic6",
+   "material": "ceramic",
+   "maxDurability": 85,
+   "zones": [
+    "thorax",
+    "stomach",
+    "arms"
+   ]
+  },
+  {
+   "armorClass": 2,
+   "id": "armor.helmet_basic",
+   "itemId": "item.helmet_basic",
+   "material": "steel",
+   "maxDurability": 25,
+   "zones": [
+    "head"
+   ]
+  },
+  {
+   "armorClass": 3,
+   "id": "armor.helmet_aramid3",
+   "itemId": "item.helmet_aramid3",
+   "material": "aramid",
+   "maxDurability": 35,
+   "zones": [
+    "head"
+   ]
+  },
+  {
+   "armorClass": 4,
+   "id": "armor.helmet_pe4",
+   "itemId": "item.helmet_pe4",
+   "material": "polyethylene",
+   "maxDurability": 40,
+   "zones": [
+    "head"
+   ]
+  },
+  {
+   "armorClass": 5,
+   "id": "armor.helmet_ti5",
+   "itemId": "item.helmet_ti5",
+   "material": "titanium",
+   "maxDurability": 50,
+   "zones": [
+    "head",
+    "face"
+   ]
+  }
+ ],
+ "version": 1
+}

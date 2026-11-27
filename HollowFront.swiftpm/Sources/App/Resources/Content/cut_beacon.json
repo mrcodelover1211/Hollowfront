@@ -1,0 +1,203 @@
+{
+ "actors": [
+  {
+   "color": "#3B4F7A",
+   "id": "rook",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "pose": "radio",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 1.4,
+      "y": 0,
+      "z": 1.2
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": -0.8
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "id": "signal",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 60,
+      "y": 0,
+      "z": -170
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "flare"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 1.2,
+    "z": 0
+   },
+   "pos": {
+    "x": 0,
+    "y": 1.6,
+    "z": 3
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 35,
+   "lookAt": {
+    "x": 0,
+    "y": 1.1,
+    "z": 0
+   },
+   "pos": {
+    "x": 1.2,
+    "y": 1.3,
+    "z": 1.2
+   },
+   "shake": 0,
+   "t": 6
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 0,
+    "z": -80
+   },
+   "pos": {
+    "x": 0,
+    "y": 80,
+    "z": 60
+   },
+   "shake": 0,
+   "t": 11
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 40,
+   "lookAt": {
+    "x": 60,
+    "y": 0,
+    "z": -170
+   },
+   "pos": {
+    "x": 60,
+    "y": 25,
+    "z": -120
+   },
+   "shake": 0,
+   "t": 17
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 30,
+   "lookAt": {
+    "x": 60,
+    "y": 0,
+    "z": -170
+   },
+   "pos": {
+    "x": 60,
+    "y": 15,
+    "z": -140
+   },
+   "shake": 0,
+   "t": 20
+  }
+ ],
+ "duration": 20,
+ "environment": "radio_room",
+ "events": [
+  {
+   "duration": 6,
+   "t": 0,
+   "type": "static",
+   "value": 0.6
+  },
+  {
+   "duration": 4,
+   "speaker": "Rook",
+   "t": 1,
+   "text": "Listen. Under the static. That's a 4th Recon beacon pattern.",
+   "type": "subtitle",
+   "voice": 1.35
+  },
+  {
+   "duration": 4,
+   "speaker": "Brandt",
+   "t": 5.5,
+   "text": "...Ghostline... if you hear this... the convoy... don't trust...",
+   "type": "radio",
+   "voice": 0.75
+  },
+  {
+   "duration": 4,
+   "t": 5.5,
+   "type": "static",
+   "value": 0.9
+  },
+  {
+   "duration": 2.5,
+   "speaker": "Ghostline",
+   "t": 10,
+   "text": "That's Brandt's voice.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 6,
+   "t": 11,
+   "type": "mapZoom"
+  },
+  {
+   "duration": 4,
+   "speaker": "Rook",
+   "t": 12,
+   "text": "Triangulating... the coast. Grey Harbor.",
+   "type": "subtitle",
+   "voice": 1.35
+  },
+  {
+   "duration": 3,
+   "speaker": "Rook",
+   "t": 17,
+   "text": "Your sergeant left you a breadcrumb trail. Let's follow it.",
+   "type": "subtitle",
+   "voice": 1.35
+  }
+ ],
+ "id": "beacon",
+ "letterbox": true,
+ "title": "Rook's Beacon"
+}

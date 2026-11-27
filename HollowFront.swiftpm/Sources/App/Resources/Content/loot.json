@@ -1,0 +1,2341 @@
+{
+ "entries": [
+  {
+   "emptyWeight": 30,
+   "entries": [
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_pst",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_fmj",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_jhp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_fmj",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_fmj",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_ap",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_ss190",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_l191",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855a1",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_hp",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_m80",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_bcp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_lps",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_t46m",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x39_sp5",
+     "weight": 7
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_buck",
+     "weight": 40
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_slug",
+     "weight": 20
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_ap20",
+     "weight": 7
+    },
+    {
+     "itemId": "item.bandage",
+     "weight": 40
+    },
+    {
+     "itemId": "item.hemostat",
+     "weight": 20
+    },
+    {
+     "itemId": "item.splint",
+     "weight": 40
+    },
+    {
+     "itemId": "item.painkiller",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_small",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_medium",
+     "weight": 20
+    },
+    {
+     "itemId": "item.medkit_large",
+     "weight": 7
+    },
+    {
+     "itemId": "item.surgical",
+     "weight": 7
+    },
+    {
+     "itemId": "item.stim_stamina",
+     "weight": 7
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.bolts",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.wires",
+     "weight": 40
+    },
+    {
+     "itemId": "item.battery",
+     "weight": 20
+    },
+    {
+     "itemId": "item.fuel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.filter",
+     "weight": 20
+    },
+    {
+     "itemId": "item.circuit",
+     "weight": 20
+    },
+    {
+     "itemId": "item.gold_chain",
+     "weight": 7
+    },
+    {
+     "itemId": "item.watch",
+     "weight": 7
+    },
+    {
+     "count": [
+      1,
+      5
+     ],
+     "itemId": "item.cash",
+     "weight": 20
+    },
+    {
+     "itemId": "item.tools",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.tape",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.gunpowder",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.antiseptic",
+     "weight": 40
+    },
+    {
+     "itemId": "item.bio_sample",
+     "weight": 20
+    },
+    {
+     "itemId": "item.charge",
+     "weight": 7
+    },
+    {
+     "itemId": "item.flare",
+     "weight": 20
+    },
+    {
+     "itemId": "item.radio_part",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_barn",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_customs",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_freighter",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_dam",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_sawmill",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_fuel",
+     "weight": 7
+    }
+   ],
+   "id": "loot.jacket",
+   "rolls": [
+    0,
+    2
+   ]
+  },
+  {
+   "entries": [
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_pst",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_fmj",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_jhp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_fmj",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_fmj",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_ap",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_ss190",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_l191",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_igolnik",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855a1",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m995",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_hp",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_m80",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_m61",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_bcp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_lps",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_snb",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_t46m",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x39_sp5",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x39_bp",
+     "weight": 2
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_buck",
+     "weight": 40
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_slug",
+     "weight": 20
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_ap20",
+     "weight": 7
+    },
+    {
+     "itemId": "item.glock17",
+     "weight": 40
+    },
+    {
+     "itemId": "item.m1911",
+     "weight": 40
+    },
+    {
+     "itemId": "item.deagle",
+     "weight": 7
+    },
+    {
+     "itemId": "item.p226",
+     "weight": 40
+    },
+    {
+     "itemId": "item.mp5",
+     "weight": 20
+    },
+    {
+     "itemId": "item.vector",
+     "weight": 7
+    },
+    {
+     "itemId": "item.ump45",
+     "weight": 20
+    },
+    {
+     "itemId": "item.p90",
+     "weight": 7
+    },
+    {
+     "itemId": "item.mp7",
+     "weight": 7
+    },
+    {
+     "itemId": "item.ak74n",
+     "weight": 20
+    },
+    {
+     "itemId": "item.akm",
+     "weight": 20
+    },
+    {
+     "itemId": "item.m4a1",
+     "weight": 7
+    },
+    {
+     "itemId": "item.hk416",
+     "weight": 2
+    },
+    {
+     "itemId": "item.asval",
+     "weight": 2
+    },
+    {
+     "itemId": "item.sks",
+     "weight": 40
+    },
+    {
+     "itemId": "item.svd",
+     "weight": 2
+    },
+    {
+     "itemId": "item.mk14",
+     "weight": 2
+    },
+    {
+     "itemId": "item.fal",
+     "weight": 7
+    },
+    {
+     "itemId": "item.scarh",
+     "weight": 2
+    },
+    {
+     "itemId": "item.mosin",
+     "weight": 40
+    },
+    {
+     "itemId": "item.m700",
+     "weight": 7
+    },
+    {
+     "itemId": "item.m870",
+     "weight": 40
+    },
+    {
+     "itemId": "item.saiga12",
+     "weight": 20
+    },
+    {
+     "itemId": "item.rpk16",
+     "weight": 2
+    },
+    {
+     "itemId": "item.frag",
+     "weight": 20
+    },
+    {
+     "itemId": "item.flash",
+     "weight": 20
+    },
+    {
+     "itemId": "item.smoke",
+     "weight": 40
+    },
+    {
+     "itemId": "item.impact",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_ak_brake",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_ak_supp",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_ar_comp",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_ar_supp",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_762_supp",
+     "weight": 2
+    },
+    {
+     "itemId": "item.att_pistol_supp",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_long_barrel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_short_barrel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_ak_rail",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_ar_rail",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_smg_rail",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_dmr_rail",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_vgrip",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_angled",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_ak_stock",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_ar_stock",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_heavy_stock",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_folding",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_grip_ergo",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_mag_ak60",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_mag_ar40",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_mag_ext9",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_mag_762_25",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_red_dot",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_holo",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_acog4",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_pso",
+     "weight": 20
+    },
+    {
+     "itemId": "item.att_scope8",
+     "weight": 2
+    },
+    {
+     "itemId": "item.att_flashlight",
+     "weight": 40
+    },
+    {
+     "itemId": "item.att_laser",
+     "weight": 20
+    }
+   ],
+   "id": "loot.weapon_crate",
+   "rolls": [
+    2,
+    4
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.bandage",
+     "weight": 40
+    },
+    {
+     "itemId": "item.hemostat",
+     "weight": 20
+    },
+    {
+     "itemId": "item.splint",
+     "weight": 40
+    },
+    {
+     "itemId": "item.painkiller",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_small",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_medium",
+     "weight": 20
+    },
+    {
+     "itemId": "item.medkit_large",
+     "weight": 7
+    },
+    {
+     "itemId": "item.surgical",
+     "weight": 7
+    },
+    {
+     "itemId": "item.stim_stamina",
+     "weight": 7
+    },
+    {
+     "itemId": "item.stim_regen",
+     "weight": 2
+    },
+    {
+     "itemId": "item.water",
+     "weight": 40
+    },
+    {
+     "itemId": "item.ration",
+     "weight": 40
+    },
+    {
+     "itemId": "item.energy_drink",
+     "weight": 40
+    }
+   ],
+   "id": "loot.medbox",
+   "rolls": [
+    1,
+    3
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.gpu",
+     "weight": 0.6
+    },
+    {
+     "itemId": "item.gold_chain",
+     "weight": 7
+    },
+    {
+     "itemId": "item.watch",
+     "weight": 7
+    },
+    {
+     "count": [
+      1,
+      5
+     ],
+     "itemId": "item.cash",
+     "weight": 20
+    },
+    {
+     "itemId": "item.lab_sample",
+     "weight": 2
+    },
+    {
+     "itemId": "item.lab_data",
+     "weight": 2
+    },
+    {
+     "itemId": "item.key_barn",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_customs",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_freighter",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_dam",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_sawmill",
+     "weight": 7
+    },
+    {
+     "itemId": "item.keycard_s9",
+     "weight": 2
+    },
+    {
+     "itemId": "item.keycard_vault",
+     "weight": 2
+    },
+    {
+     "itemId": "item.keycard_lab",
+     "weight": 2
+    },
+    {
+     "itemId": "item.key_fuel",
+     "weight": 7
+    }
+   ],
+   "id": "loot.safe",
+   "rolls": [
+    1,
+    3
+   ]
+  },
+  {
+   "emptyWeight": 10,
+   "entries": [
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.bolts",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.wires",
+     "weight": 40
+    },
+    {
+     "itemId": "item.battery",
+     "weight": 20
+    },
+    {
+     "itemId": "item.fuel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.filter",
+     "weight": 20
+    },
+    {
+     "itemId": "item.circuit",
+     "weight": 20
+    },
+    {
+     "itemId": "item.gold_chain",
+     "weight": 7
+    },
+    {
+     "itemId": "item.watch",
+     "weight": 7
+    },
+    {
+     "count": [
+      1,
+      5
+     ],
+     "itemId": "item.cash",
+     "weight": 20
+    },
+    {
+     "itemId": "item.tools",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.tape",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.gunpowder",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.antiseptic",
+     "weight": 40
+    },
+    {
+     "itemId": "item.bio_sample",
+     "weight": 20
+    },
+    {
+     "itemId": "item.charge",
+     "weight": 7
+    },
+    {
+     "itemId": "item.flare",
+     "weight": 20
+    },
+    {
+     "itemId": "item.radio_part",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_barn",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_customs",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_freighter",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_dam",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_sawmill",
+     "weight": 7
+    },
+    {
+     "itemId": "item.key_fuel",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_halden1",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_halden2",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_halden3",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_radio",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_directorate",
+     "weight": 7
+    }
+   ],
+   "id": "loot.filing",
+   "rolls": [
+    1,
+    3
+   ]
+  },
+  {
+   "emptyWeight": 20,
+   "entries": [
+    {
+     "itemId": "item.circuit",
+     "weight": 20
+    },
+    {
+     "itemId": "item.gpu",
+     "weight": 0.6
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.wires",
+     "weight": 40
+    },
+    {
+     "itemId": "item.doc_radio",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_directorate",
+     "weight": 7
+    }
+   ],
+   "id": "loot.pc",
+   "rolls": [
+    0,
+    2
+   ]
+  },
+  {
+   "entries": [
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_pst",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_fmj",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_jhp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_fmj",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_fmj",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_ap",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_ss190",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_l191",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855a1",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_hp",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_m80",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_bcp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_lps",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_t46m",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x39_sp5",
+     "weight": 7
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_buck",
+     "weight": 40
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_slug",
+     "weight": 20
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_ap20",
+     "weight": 7
+    },
+    {
+     "itemId": "item.bandage",
+     "weight": 40
+    },
+    {
+     "itemId": "item.hemostat",
+     "weight": 20
+    },
+    {
+     "itemId": "item.splint",
+     "weight": 40
+    },
+    {
+     "itemId": "item.painkiller",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_small",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_medium",
+     "weight": 20
+    },
+    {
+     "itemId": "item.medkit_large",
+     "weight": 7
+    },
+    {
+     "itemId": "item.surgical",
+     "weight": 7
+    },
+    {
+     "itemId": "item.stim_stamina",
+     "weight": 7
+    },
+    {
+     "itemId": "item.water",
+     "weight": 40
+    },
+    {
+     "itemId": "item.ration",
+     "weight": 40
+    },
+    {
+     "itemId": "item.energy_drink",
+     "weight": 40
+    },
+    {
+     "itemId": "item.frag",
+     "weight": 20
+    },
+    {
+     "itemId": "item.flash",
+     "weight": 20
+    },
+    {
+     "itemId": "item.smoke",
+     "weight": 40
+    },
+    {
+     "itemId": "item.impact",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.bolts",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.wires",
+     "weight": 40
+    },
+    {
+     "itemId": "item.battery",
+     "weight": 20
+    },
+    {
+     "itemId": "item.fuel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.filter",
+     "weight": 20
+    },
+    {
+     "itemId": "item.circuit",
+     "weight": 20
+    },
+    {
+     "itemId": "item.gold_chain",
+     "weight": 7
+    },
+    {
+     "itemId": "item.watch",
+     "weight": 7
+    },
+    {
+     "count": [
+      1,
+      5
+     ],
+     "itemId": "item.cash",
+     "weight": 20
+    },
+    {
+     "itemId": "item.tools",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.tape",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.gunpowder",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.antiseptic",
+     "weight": 40
+    },
+    {
+     "itemId": "item.bio_sample",
+     "weight": 20
+    },
+    {
+     "itemId": "item.charge",
+     "weight": 7
+    },
+    {
+     "itemId": "item.flare",
+     "weight": 20
+    },
+    {
+     "itemId": "item.radio_part",
+     "weight": 7
+    }
+   ],
+   "id": "loot.duffle",
+   "rolls": [
+    2,
+    4
+   ]
+  },
+  {
+   "entries": [
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_pst",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x19_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_fmj",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.45_ap",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_jhp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_fmj",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_l191",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_t",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_ps",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_hp",
+     "weight": 40
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_m80",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_bcp",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_lps",
+     "weight": 20
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_t46m",
+     "weight": 20
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_buck",
+     "weight": 40
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_slug",
+     "weight": 20
+    },
+    {
+     "itemId": "item.bandage",
+     "weight": 40
+    },
+    {
+     "itemId": "item.hemostat",
+     "weight": 20
+    },
+    {
+     "itemId": "item.splint",
+     "weight": 40
+    },
+    {
+     "itemId": "item.painkiller",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_small",
+     "weight": 40
+    },
+    {
+     "itemId": "item.medkit_medium",
+     "weight": 20
+    },
+    {
+     "itemId": "item.water",
+     "weight": 40
+    },
+    {
+     "itemId": "item.ration",
+     "weight": 40
+    },
+    {
+     "itemId": "item.energy_drink",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.bolts",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.wires",
+     "weight": 40
+    },
+    {
+     "itemId": "item.battery",
+     "weight": 20
+    },
+    {
+     "itemId": "item.fuel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.filter",
+     "weight": 20
+    },
+    {
+     "itemId": "item.circuit",
+     "weight": 20
+    },
+    {
+     "itemId": "item.tools",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.tape",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.gunpowder",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.antiseptic",
+     "weight": 40
+    },
+    {
+     "itemId": "item.bio_sample",
+     "weight": 20
+    },
+    {
+     "itemId": "item.flare",
+     "weight": 20
+    }
+   ],
+   "id": "loot.loose",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.lab_sample",
+     "weight": 2
+    },
+    {
+     "itemId": "item.lab_data",
+     "weight": 2
+    },
+    {
+     "itemId": "item.bio_sample",
+     "weight": 20
+    },
+    {
+     "itemId": "item.doc_halden1",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_halden2",
+     "weight": 7
+    },
+    {
+     "itemId": "item.doc_halden3",
+     "weight": 7
+    },
+    {
+     "itemId": "item.keycard_lab",
+     "weight": 2
+    },
+    {
+     "itemId": "item.stim_regen",
+     "weight": 2
+    },
+    {
+     "itemId": "item.stim_stamina",
+     "weight": 7
+    }
+   ],
+   "id": "loot.lab",
+   "rolls": [
+    1,
+    3
+   ]
+  },
+  {
+   "entries": [
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.50ae_fmj",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.46x30_ap",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.57x28_ss190",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.545x39_igolnik",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m855a1",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.556x45_m995",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x39_bp",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x51_m61",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.762x54r_snb",
+     "weight": 2
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x39_sp5",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.9x39_bp",
+     "weight": 2
+    },
+    {
+     "count": [
+      3,
+      10
+     ],
+     "itemId": "item.12g_ap20",
+     "weight": 7
+    },
+    {
+     "count": [
+      10,
+      30
+     ],
+     "itemId": "item.338_fmj",
+     "weight": 0.6
+    },
+    {
+     "itemId": "item.deagle",
+     "weight": 7
+    },
+    {
+     "itemId": "item.vector",
+     "weight": 7
+    },
+    {
+     "itemId": "item.p90",
+     "weight": 7
+    },
+    {
+     "itemId": "item.mp7",
+     "weight": 7
+    },
+    {
+     "itemId": "item.m4a1",
+     "weight": 7
+    },
+    {
+     "itemId": "item.hk416",
+     "weight": 2
+    },
+    {
+     "itemId": "item.asval",
+     "weight": 2
+    },
+    {
+     "itemId": "item.svd",
+     "weight": 2
+    },
+    {
+     "itemId": "item.mk14",
+     "weight": 2
+    },
+    {
+     "itemId": "item.fal",
+     "weight": 7
+    },
+    {
+     "itemId": "item.scarh",
+     "weight": 2
+    },
+    {
+     "itemId": "item.m700",
+     "weight": 7
+    },
+    {
+     "itemId": "item.axmc",
+     "weight": 0.6
+    },
+    {
+     "itemId": "item.pkm",
+     "weight": 0.6
+    },
+    {
+     "itemId": "item.rpk16",
+     "weight": 2
+    },
+    {
+     "itemId": "item.vest_ceramic4",
+     "weight": 7
+    },
+    {
+     "itemId": "item.vest_pe5",
+     "weight": 2
+    },
+    {
+     "itemId": "item.vest_ti5",
+     "weight": 2
+    },
+    {
+     "itemId": "item.vest_ceramic6",
+     "weight": 0.6
+    },
+    {
+     "itemId": "item.helmet_pe4",
+     "weight": 7
+    },
+    {
+     "itemId": "item.helmet_ti5",
+     "weight": 2
+    },
+    {
+     "itemId": "item.att_ak_supp",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_ar_supp",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_762_supp",
+     "weight": 2
+    },
+    {
+     "itemId": "item.att_heavy_stock",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_mag_ak60",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_acog4",
+     "weight": 7
+    },
+    {
+     "itemId": "item.att_scope8",
+     "weight": 2
+    },
+    {
+     "itemId": "item.att_nv_scope",
+     "weight": 0.6
+    },
+    {
+     "itemId": "item.att_thermal",
+     "weight": 0.6
+    }
+   ],
+   "id": "loot.armory",
+   "rolls": [
+    2,
+    5
+   ]
+  },
+  {
+   "entries": [
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.bolts",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.wires",
+     "weight": 40
+    },
+    {
+     "itemId": "item.battery",
+     "weight": 20
+    },
+    {
+     "itemId": "item.fuel",
+     "weight": 20
+    },
+    {
+     "itemId": "item.filter",
+     "weight": 20
+    },
+    {
+     "itemId": "item.circuit",
+     "weight": 20
+    },
+    {
+     "itemId": "item.tools",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.tape",
+     "weight": 40
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.gunpowder",
+     "weight": 20
+    },
+    {
+     "count": [
+      1,
+      2
+     ],
+     "itemId": "item.antiseptic",
+     "weight": 40
+    },
+    {
+     "itemId": "item.bio_sample",
+     "weight": 20
+    },
+    {
+     "itemId": "item.charge",
+     "weight": 7
+    },
+    {
+     "itemId": "item.flare",
+     "weight": 20
+    },
+    {
+     "itemId": "item.radio_part",
+     "weight": 7
+    }
+   ],
+   "id": "loot.toolbox",
+   "rolls": [
+    1,
+    3
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.dogtag_unit",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_dogtag_unit",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.convoy_schedule",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_convoy_schedule",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.beacon_logs",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_beacon_logs",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.ostrova_codes",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_ostrova_codes",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.tower_drive",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_tower_drive",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.kreel_ledger",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_kreel_ledger",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.halden_evidence",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_halden_evidence",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.unit_letter",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_unit_letter",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.ferryman_manifest",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_ferryman_manifest",
+   "rolls": [
+    1,
+    1
+   ]
+  },
+  {
+   "entries": [
+    {
+     "itemId": "item.wolf_collar",
+     "weight": 1
+    }
+   ],
+   "id": "loot.quest_wolf_collar",
+   "rolls": [
+    1,
+    1
+   ]
+  }
+ ],
+ "version": 1
+}

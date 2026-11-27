@@ -1,0 +1,556 @@
+{
+ "entries": [
+  {
+   "fits": [
+    "ak"
+   ],
+   "id": "att.ak_brake",
+   "itemId": "item.att_ak_brake",
+   "mods": {
+    "ergonomics": -1,
+    "recoil": -0.12
+   },
+   "name": "AK muzzle brake",
+   "slot": "muzzle",
+   "weightKg": 0.1
+  },
+  {
+   "fits": [
+    "ak"
+   ],
+   "id": "att.ak_supp",
+   "itemId": "item.att_ak_supp",
+   "mods": {
+    "ergonomics": -4,
+    "recoil": -0.08,
+    "suppressor": true,
+    "velocity": -0.02
+   },
+   "name": "AK suppressor",
+   "slot": "muzzle",
+   "weightKg": 0.5
+  },
+  {
+   "fits": [
+    "ar15",
+    "scar",
+    "picatinny"
+   ],
+   "id": "att.ar_comp",
+   "itemId": "item.att_ar_comp",
+   "mods": {
+    "recoil": -0.1
+   },
+   "name": "AR compensator",
+   "slot": "muzzle",
+   "weightKg": 0.1
+  },
+  {
+   "fits": [
+    "ar15",
+    "picatinny"
+   ],
+   "id": "att.ar_supp",
+   "itemId": "item.att_ar_supp",
+   "mods": {
+    "ergonomics": -3,
+    "recoil": -0.07,
+    "suppressor": true
+   },
+   "name": "5.56 suppressor",
+   "slot": "muzzle",
+   "weightKg": 0.45
+  },
+  {
+   "fits": [
+    "scar",
+    "fal",
+    "svd",
+    "mosin",
+    "picatinny",
+    "sks",
+    "pkm"
+   ],
+   "id": "att.762_supp",
+   "itemId": "item.att_762_supp",
+   "mods": {
+    "ergonomics": -5,
+    "recoil": -0.08,
+    "suppressor": true
+   },
+   "name": "7.62 suppressor",
+   "slot": "muzzle",
+   "weightKg": 0.7
+  },
+  {
+   "fits": [
+    "glock",
+    "p226",
+    "m1911",
+    "mp5",
+    "picatinny"
+   ],
+   "id": "att.pistol_supp",
+   "itemId": "item.att_pistol_supp",
+   "mods": {
+    "recoil": -0.05,
+    "suppressor": true
+   },
+   "name": "9mm/.45 pistol suppressor",
+   "slot": "muzzle",
+   "weightKg": 0.2
+  },
+  {
+   "fits": [
+    "ak",
+    "ar15"
+   ],
+   "id": "att.long_barrel",
+   "itemId": "item.att_long_barrel",
+   "mods": {
+    "accuracy": -0.15,
+    "ergonomics": -4,
+    "velocity": 0.05
+   },
+   "name": "Long barrel",
+   "slot": "barrel",
+   "weightKg": 0.4
+  },
+  {
+   "fits": [
+    "ak",
+    "ar15"
+   ],
+   "id": "att.short_barrel",
+   "itemId": "item.att_short_barrel",
+   "mods": {
+    "accuracy": 0.15,
+    "ergonomics": 4,
+    "velocity": -0.06
+   },
+   "name": "Short barrel",
+   "slot": "barrel",
+   "weightKg": 0.2
+  },
+  {
+   "fits": [
+    "ak"
+   ],
+   "id": "att.ak_rail",
+   "itemId": "item.att_ak_rail",
+   "mods": {
+    "ergonomics": 4
+   },
+   "name": "AK rail handguard",
+   "provides": [
+    "foregrip",
+    "tactical",
+    "optic"
+   ],
+   "slot": "handguard",
+   "weightKg": 0.3
+  },
+  {
+   "fits": [
+    "ar15"
+   ],
+   "id": "att.ar_rail",
+   "itemId": "item.att_ar_rail",
+   "mods": {
+    "ergonomics": 6
+   },
+   "name": "AR M-LOK handguard",
+   "provides": [
+    "foregrip",
+    "tactical"
+   ],
+   "slot": "handguard",
+   "weightKg": 0.25
+  },
+  {
+   "fits": [
+    "mp5",
+    "picatinny"
+   ],
+   "id": "att.smg_rail",
+   "itemId": "item.att_smg_rail",
+   "mods": {
+    "ergonomics": 3
+   },
+   "name": "SMG rail handguard",
+   "provides": [
+    "foregrip",
+    "tactical"
+   ],
+   "slot": "handguard",
+   "weightKg": 0.2
+  },
+  {
+   "fits": [
+    "svd",
+    "picatinny",
+    "fal",
+    "scar",
+    "sks"
+   ],
+   "id": "att.dmr_rail",
+   "itemId": "item.att_dmr_rail",
+   "mods": {
+    "ergonomics": 3
+   },
+   "name": "Marksman rail",
+   "provides": [
+    "foregrip",
+    "tactical"
+   ],
+   "slot": "handguard",
+   "weightKg": 0.4
+  },
+  {
+   "fits": [
+    "picatinny"
+   ],
+   "id": "att.vgrip",
+   "itemId": "item.att_vgrip",
+   "mods": {
+    "ergonomics": 3,
+    "recoil": -0.04
+   },
+   "name": "Vertical foregrip",
+   "slot": "foregrip",
+   "weightKg": 0.1
+  },
+  {
+   "fits": [
+    "picatinny"
+   ],
+   "id": "att.angled",
+   "itemId": "item.att_angled",
+   "mods": {
+    "ergonomics": 6,
+    "recoil": -0.02
+   },
+   "name": "Angled foregrip",
+   "slot": "foregrip",
+   "weightKg": 0.08
+  },
+  {
+   "fits": [
+    "ak"
+   ],
+   "id": "att.ak_stock",
+   "itemId": "item.att_ak_stock",
+   "mods": {
+    "ergonomics": 2,
+    "recoil": -0.18
+   },
+   "name": "AK polymer stock",
+   "slot": "stock",
+   "weightKg": 0.3
+  },
+  {
+   "fits": [
+    "ar15",
+    "picatinny",
+    "mp5",
+    "scar"
+   ],
+   "id": "att.ar_stock",
+   "itemId": "item.att_ar_stock",
+   "mods": {
+    "ergonomics": 3,
+    "recoil": -0.2
+   },
+   "name": "AR adjustable stock",
+   "slot": "stock",
+   "weightKg": 0.25
+  },
+  {
+   "conflicts": [
+    "att.angled"
+   ],
+   "fits": [
+    "ar15",
+    "ak",
+    "svd",
+    "picatinny",
+    "fal",
+    "mosin",
+    "m870",
+    "pkm",
+    "sks"
+   ],
+   "id": "att.heavy_stock",
+   "itemId": "item.att_heavy_stock",
+   "mods": {
+    "ergonomics": -5,
+    "recoil": -0.28
+   },
+   "name": "Heavy precision stock",
+   "slot": "stock",
+   "weightKg": 0.8
+  },
+  {
+   "fits": [
+    "ak",
+    "fal",
+    "m870"
+   ],
+   "id": "att.folding",
+   "itemId": "item.att_folding",
+   "mods": {
+    "ergonomics": 6,
+    "recoil": -0.1
+   },
+   "name": "Folding stock",
+   "slot": "stock",
+   "weightKg": 0.2
+  },
+  {
+   "fits": [
+    "ak",
+    "ar15",
+    "scar",
+    "fal"
+   ],
+   "id": "att.grip_ergo",
+   "itemId": "item.att_grip_ergo",
+   "mods": {
+    "ergonomics": 5
+   },
+   "name": "Ergonomic pistol grip",
+   "slot": "pistolGrip",
+   "weightKg": 0.07
+  },
+  {
+   "fits": [
+    "ak"
+   ],
+   "id": "att.mag_ak60",
+   "itemId": "item.att_mag_ak60",
+   "mods": {
+    "ergonomics": -8,
+    "magazineCapacity": 60
+   },
+   "name": "60-round AK drum",
+   "slot": "magazine",
+   "weightKg": 0.9
+  },
+  {
+   "fits": [
+    "ar15"
+   ],
+   "id": "att.mag_ar40",
+   "itemId": "item.att_mag_ar40",
+   "mods": {
+    "ergonomics": -3,
+    "magazineCapacity": 40
+   },
+   "name": "40-round AR magazine",
+   "slot": "magazine",
+   "weightKg": 0.3
+  },
+  {
+   "fits": [
+    "glock",
+    "p226",
+    "mp5"
+   ],
+   "id": "att.mag_ext9",
+   "itemId": "item.att_mag_ext9",
+   "mods": {
+    "ergonomics": -3,
+    "magazineCapacity": 33
+   },
+   "name": "Extended 9mm magazine",
+   "slot": "magazine",
+   "weightKg": 0.2
+  },
+  {
+   "fits": [
+    "scar",
+    "fal",
+    "picatinny"
+   ],
+   "id": "att.mag_762_25",
+   "itemId": "item.att_mag_762_25",
+   "mods": {
+    "ergonomics": -2,
+    "magazineCapacity": 25
+   },
+   "name": "25-round 7.62x51 magazine",
+   "slot": "magazine",
+   "weightKg": 0.35
+  },
+  {
+   "fits": [
+    "picatinny",
+    "ar15",
+    "scar",
+    "mp5",
+    "m870",
+    "ak",
+    "val",
+    "pkm",
+    "sks",
+    "fal"
+   ],
+   "id": "att.red_dot",
+   "itemId": "item.att_red_dot",
+   "mods": {
+    "ergonomics": -1,
+    "zoom": 1.2
+   },
+   "name": "Red dot sight",
+   "slot": "optic",
+   "weightKg": 0.15
+  },
+  {
+   "fits": [
+    "picatinny",
+    "ar15",
+    "scar",
+    "mp5",
+    "ak",
+    "val",
+    "m870"
+   ],
+   "id": "att.holo",
+   "itemId": "item.att_holo",
+   "mods": {
+    "ergonomics": -1,
+    "zoom": 1.3
+   },
+   "name": "Holographic sight",
+   "slot": "optic",
+   "weightKg": 0.3
+  },
+  {
+   "fits": [
+    "picatinny",
+    "ar15",
+    "scar",
+    "fal",
+    "ak",
+    "pkm",
+    "sks"
+   ],
+   "id": "att.acog4",
+   "itemId": "item.att_acog4",
+   "mods": {
+    "ergonomics": -3,
+    "zoom": 4
+   },
+   "name": "4x combat scope",
+   "slot": "optic",
+   "weightKg": 0.5
+  },
+  {
+   "fits": [
+    "svd",
+    "ak",
+    "mosin",
+    "sks"
+   ],
+   "id": "att.pso",
+   "itemId": "item.att_pso",
+   "mods": {
+    "ergonomics": -3,
+    "zoom": 4
+   },
+   "name": "PSO 4x sniper scope",
+   "slot": "optic",
+   "weightKg": 0.6
+  },
+  {
+   "fits": [
+    "picatinny",
+    "mosin",
+    "svd",
+    "fal",
+    "scar"
+   ],
+   "id": "att.scope8",
+   "itemId": "item.att_scope8",
+   "mods": {
+    "ergonomics": -5,
+    "zoom": 8
+   },
+   "name": "8x precision scope",
+   "slot": "optic",
+   "weightKg": 0.8
+  },
+  {
+   "fits": [
+    "picatinny",
+    "ak",
+    "svd",
+    "mosin"
+   ],
+   "id": "att.nv_scope",
+   "itemId": "item.att_nv_scope",
+   "mods": {
+    "ergonomics": -6,
+    "nightVision": true,
+    "zoom": 3.5
+   },
+   "name": "Night-vision scope",
+   "slot": "optic",
+   "weightKg": 1.0
+  },
+  {
+   "fits": [
+    "picatinny",
+    "ak",
+    "svd",
+    "scar"
+   ],
+   "id": "att.thermal",
+   "itemId": "item.att_thermal",
+   "mods": {
+    "ergonomics": -6,
+    "thermal": true,
+    "zoom": 2.5
+   },
+   "name": "Thermal scope",
+   "slot": "optic",
+   "weightKg": 1.0
+  },
+  {
+   "fits": [
+    "picatinny",
+    "glock",
+    "p226",
+    "m1911",
+    "m870"
+   ],
+   "id": "att.flashlight",
+   "itemId": "item.att_flashlight",
+   "mods": {
+    "light": true
+   },
+   "name": "Tactical flashlight",
+   "slot": "tactical",
+   "weightKg": 0.15
+  },
+  {
+   "fits": [
+    "picatinny",
+    "glock",
+    "p226",
+    "m1911"
+   ],
+   "id": "att.laser",
+   "itemId": "item.att_laser",
+   "mods": {
+    "ergonomics": -1,
+    "laser": true,
+    "light": true
+   },
+   "name": "Laser/light module",
+   "slot": "tactical",
+   "weightKg": 0.2
+  }
+ ],
+ "version": 1
+}

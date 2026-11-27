@@ -1,0 +1,1721 @@
+{
+ "entries": [
+  {
+   "act": 1,
+   "cutscene": "first_extract",
+   "description": "Mara wants proof you still know which end of a rifle goes bang.",
+   "dialogueEnd": [
+    {
+     "speaker": "Mara Vos",
+     "text": "Still breathing. Good. Breathing customers pay."
+    }
+   ],
+   "dialogueStart": [
+    {
+     "speaker": "Mara Vos",
+     "text": "Ghostline. Thought the zone ate you."
+    },
+    {
+     "speaker": "Mara Vos",
+     "text": "Farmlands. In, out, alive. Then we talk business."
+    }
+   ],
+   "id": "quest.mara_01",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.kessel",
+     "text": "Survive and extract from Kessel Farmlands"
+    }
+   ],
+   "rewards": {
+    "credits": 20000,
+    "flags": [],
+    "items": [
+     {
+      "count": 60,
+      "itemId": "item.545x39_ps"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 1500
+   },
+   "story": true,
+   "title": "Back in the Zone",
+   "trader": "mara"
+  },
+  {
+   "act": 1,
+   "description": "Doc's shelves are empty. Bring bandages and medkits found in the zone.",
+   "dialogueStart": [
+    {
+     "speaker": "Doc Ilyin",
+     "text": "Half the zone bleeds to death because nobody carries a bandage. Help me fix that."
+    }
+   ],
+   "id": "quest.doc_01",
+   "objectives": [
+    {
+     "count": 2,
+     "kind": "findInRaid",
+     "target": "item.bandage",
+     "text": "Hand in 2 bandages (found in raid)"
+    },
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.medkit_small",
+     "text": "Hand in a small medkit (found in raid)"
+    }
+   ],
+   "requires": [
+    "quest.mara_01"
+   ],
+   "rewards": {
+    "credits": 15000,
+    "flags": [],
+    "items": [
+     {
+      "count": 2,
+      "itemId": "item.painkiller"
+     }
+    ],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 1200
+   },
+   "title": "First Aid",
+   "trader": "doc"
+  },
+  {
+   "act": 1,
+   "description": "Raiders have been hitting Mara's supply drops on the Farmlands.",
+   "id": "quest.mara_02",
+   "objectives": [
+    {
+     "count": 5,
+     "kind": "kill",
+     "map": "map.kessel",
+     "target": "raider",
+     "text": "Eliminate raiders on Kessel Farmlands"
+    }
+   ],
+   "requires": [
+    "quest.mara_01"
+   ],
+   "rewards": {
+    "credits": 30000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.att_ak_brake"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 2500
+   },
+   "title": "Pest Control",
+   "trader": "mara"
+  },
+  {
+   "act": 1,
+   "description": "A survivor saw a 4th Recon tag near the Kessel barns. Find it.",
+   "dialogueEnd": [
+    {
+     "speaker": "Ghostline",
+     "text": "Brandt's tag. He was carrying the radio."
+    },
+    {
+     "speaker": "Mara Vos",
+     "text": "Then somebody heard him. Talk to Rook."
+    }
+   ],
+   "dialogueStart": [
+    {
+     "speaker": "Mara Vos",
+     "text": "Someone sold one of your unit's tags to a scav. Said he found it by the silo barns."
+    }
+   ],
+   "id": "quest.mara_03",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.dogtag_unit",
+     "text": "Find your unit's dog tag in the barn (found in raid)"
+    },
+    {
+     "count": 1,
+     "kind": "extract",
+     "map": "map.kessel",
+     "text": "Extract from Kessel Farmlands"
+    }
+   ],
+   "requires": [
+    "quest.mara_02"
+   ],
+   "rewards": {
+    "credits": 25000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 3000
+   },
+   "story": true,
+   "title": "Old Unit",
+   "trader": "mara"
+  },
+  {
+   "act": 1,
+   "description": "Sela needs bolts and wire to get the hideout generator running.",
+   "id": "quest.sela_01",
+   "objectives": [
+    {
+     "count": 3,
+     "kind": "handIn",
+     "target": "item.bolts",
+     "text": "Hand in 3 boxes of bolts"
+    },
+    {
+     "count": 2,
+     "kind": "handIn",
+     "target": "item.wires",
+     "text": "Hand in 2 copper wires"
+    }
+   ],
+   "requires": [
+    "quest.mara_01"
+   ],
+   "rewards": {
+    "credits": 18000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.fuel"
+     }
+    ],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 1500
+   },
+   "title": "Spare Parts",
+   "trader": "sela"
+  },
+  {
+   "act": 1,
+   "description": "Build the hideout generator.",
+   "id": "quest.sela_02",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "hideoutLevel",
+     "target": "generator",
+     "text": "Build the Generator (level 1)"
+    }
+   ],
+   "requires": [
+    "quest.sela_01"
+   ],
+   "rewards": {
+    "credits": 20000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 2000
+   },
+   "title": "Lights On",
+   "trader": "sela"
+  },
+  {
+   "act": 1,
+   "description": "The Kessel fuel depot hides Doc's old medical cache.",
+   "id": "quest.doc_02",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.kessel",
+     "pos": {
+      "x": 95,
+      "y": 0,
+      "z": -70
+     },
+     "radius": 8,
+     "target": "fuel_depot",
+     "text": "Locate the cache at the fuel depot"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.kessel",
+     "text": "Survive and extract from Kessel Farmlands"
+    }
+   ],
+   "requires": [
+    "quest.doc_01"
+   ],
+   "rewards": {
+    "credits": 22000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.medkit_medium"
+     }
+    ],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 2200
+   },
+   "title": "Fuel Depot",
+   "trader": "doc"
+  },
+  {
+   "act": 1,
+   "description": "Kreel wants to show you how his business works. Bring him something worth insuring.",
+   "dialogueStart": [
+    {
+     "speaker": "Bastian Kreel",
+     "text": "Everything you carry out there is a bet. I simply help you win more often."
+    }
+   ],
+   "id": "quest.kreel_01",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.gold_chain",
+     "text": "Hand in a gold chain (found in raid)"
+    }
+   ],
+   "requires": [
+    "quest.mara_02"
+   ],
+   "rewards": {
+    "credits": 10000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.backpack_medium"
+     }
+    ],
+    "rep": {
+     "kreel": 0.03
+    },
+    "xp": 2000
+   },
+   "title": "Insurance Policy",
+   "trader": "kreel"
+  },
+  {
+   "act": 1,
+   "cutscene": "beacon",
+   "description": "Rook heard Brandt's call sign in the noise. Plant a receiver on the Kessel silo.",
+   "dialogueEnd": [
+    {
+     "speaker": "Rook",
+     "text": "Got it. The signal's coming from the coast. Grey Harbor."
+    },
+    {
+     "speaker": "Rook",
+     "text": "Welcome to Act Two, I guess. That's a joke. Mostly."
+    }
+   ],
+   "dialogueStart": [
+    {
+     "speaker": "Rook",
+     "text": "Heyyy, Ghostline! Big fan. Also, your sergeant's beacon is still pinging. Kind of a big deal."
+    }
+   ],
+   "id": "quest.rook_01",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.kessel",
+     "pos": {
+      "x": -40,
+      "y": 0,
+      "z": -20
+     },
+     "radius": 6,
+     "target": "silo_top",
+     "text": "Place a receiver at the grain silo"
+    },
+    {
+     "count": 1,
+     "kind": "extract",
+     "map": "map.kessel",
+     "text": "Extract from Kessel Farmlands"
+    }
+   ],
+   "requires": [
+    "quest.mara_03"
+   ],
+   "rewards": {
+    "credits": 30000,
+    "flags": [
+     "act2"
+    ],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 3500
+   },
+   "story": true,
+   "title": "Static",
+   "trader": "rook"
+  },
+  {
+   "act": 2,
+   "description": "Find where the beacon's relay sits in Grey Harbor.",
+   "id": "quest.rook_02",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.harbor",
+     "pos": {
+      "x": 60,
+      "y": 0,
+      "z": -120
+     },
+     "radius": 6,
+     "target": "crane_relay",
+     "text": "Find the relay on the big crane"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.harbor",
+     "text": "Survive and extract from Grey Harbor"
+    }
+   ],
+   "requires": [
+    "quest.rook_01"
+   ],
+   "requiresFlags": [
+    "act2"
+   ],
+   "rewards": {
+    "credits": 45000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 4500
+   },
+   "story": true,
+   "title": "Harbor Lights",
+   "trader": "rook"
+  },
+  {
+   "act": 2,
+   "description": "Clear the raiders running the container stacks.",
+   "id": "quest.mara_04",
+   "objectives": [
+    {
+     "count": 8,
+     "kind": "kill",
+     "map": "map.harbor",
+     "target": "raider",
+     "text": "Eliminate raiders on Grey Harbor"
+    }
+   ],
+   "requires": [
+    "quest.rook_01"
+   ],
+   "rewards": {
+    "credits": 50000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.att_holo"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 5000
+   },
+   "title": "Container Maze",
+   "trader": "mara"
+  },
+  {
+   "act": 2,
+   "description": "Doc pays well for sealed biological samples \u2014 and won't say why.",
+   "dialogueStart": [
+    {
+     "speaker": "Doc Ilyin",
+     "text": "Don't ask what they're for. I'm not sure I want to say it out loud."
+    }
+   ],
+   "id": "quest.doc_03",
+   "objectives": [
+    {
+     "count": 3,
+     "kind": "findInRaid",
+     "target": "item.bio_sample",
+     "text": "Hand in 3 biological samples (found in raid)"
+    }
+   ],
+   "requires": [
+    "quest.doc_02"
+   ],
+   "rewards": {
+    "credits": 60000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "doc": 0.05
+    },
+    "xp": 4000
+   },
+   "title": "Samples",
+   "trader": "doc"
+  },
+  {
+   "act": 2,
+   "description": "The customs office holds shipping logs mentioning Brandt's beacon.",
+   "id": "quest.rook_03",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.beacon_logs",
+     "text": "Find the beacon logs in the customs office"
+    },
+    {
+     "count": 1,
+     "kind": "extract",
+     "map": "map.harbor",
+     "text": "Extract from Grey Harbor"
+    }
+   ],
+   "requires": [
+    "quest.rook_02"
+   ],
+   "rewards": {
+    "credits": 55000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.key_freighter"
+     }
+    ],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 5500
+   },
+   "story": true,
+   "title": "Customs Paperwork",
+   "trader": "rook"
+  },
+  {
+   "act": 2,
+   "description": "The Ferryman controls the docked freighter and taxes everything that floats.",
+   "dialogueStart": [
+    {
+     "speaker": "Mara Vos",
+     "text": "The Ferryman's been selling Directorate rifles. My rifles. Fix that."
+    }
+   ],
+   "id": "quest.mara_05",
+   "objectives": [
+    {
+     "kind": "killBoss",
+     "target": "ferryman",
+     "text": "Eliminate The Ferryman"
+    },
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.ferryman_manifest",
+     "text": "Recover the Ferryman's manifest"
+    }
+   ],
+   "requires": [
+    "quest.rook_03"
+   ],
+   "rewards": {
+    "credits": 120000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.case_ammo"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 9000
+   },
+   "story": true,
+   "title": "The Ferryman",
+   "trader": "mara"
+  },
+  {
+   "act": 2,
+   "description": "Sela wants scrap from the freighter's engine room.",
+   "id": "quest.sela_03",
+   "objectives": [
+    {
+     "count": 2,
+     "kind": "handIn",
+     "target": "item.tools",
+     "text": "Hand in 2 toolsets"
+    },
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.battery",
+     "text": "Hand in a car battery"
+    }
+   ],
+   "requires": [
+    "quest.sela_02"
+   ],
+   "rewards": {
+    "credits": 40000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 4000
+   },
+   "title": "Hull Breach",
+   "trader": "sela"
+  },
+  {
+   "act": 2,
+   "description": "Kreel wants a body-armor delivery for 'a client'.",
+   "id": "quest.kreel_02",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.vest_steel4",
+     "text": "Hand in a steel plate carrier"
+    }
+   ],
+   "requires": [
+    "quest.kreel_01"
+   ],
+   "rewards": {
+    "credits": 50000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.helmet_aramid3"
+     }
+    ],
+    "rep": {
+     "kreel": 0.03
+    },
+    "xp": 5000
+   },
+   "title": "Premium Client",
+   "trader": "kreel"
+  },
+  {
+   "act": 2,
+   "description": "The beacon's second relay is up in Ridgeline Valley. Get to the radio peak.",
+   "id": "quest.rook_04",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.ridgeline",
+     "pos": {
+      "x": -150,
+      "y": 0,
+      "z": -180
+     },
+     "radius": 8,
+     "target": "radio_peak",
+     "text": "Reach the radio relay on the peak"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.ridgeline",
+     "text": "Survive and extract from Ridgeline Valley"
+    }
+   ],
+   "requires": [
+    "quest.mara_05"
+   ],
+   "rewards": {
+    "credits": 65000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 6500
+   },
+   "story": true,
+   "title": "High Ground",
+   "trader": "rook"
+  },
+  {
+   "act": 2,
+   "description": "Wolfhound's hunters are picking off Mara's couriers on the mountain road.",
+   "id": "quest.mara_06",
+   "objectives": [
+    {
+     "kind": "killBoss",
+     "target": "wolfhound",
+     "text": "Eliminate Wolfhound"
+    },
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.wolf_collar",
+     "text": "Bring back Wolfhound's collar tag"
+    }
+   ],
+   "requires": [
+    "quest.rook_04"
+   ],
+   "rewards": {
+    "credits": 140000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.att_acog4"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 10000
+   },
+   "title": "Hunting Party",
+   "trader": "mara"
+  },
+  {
+   "act": 2,
+   "description": "There was a field infirmary in the hydro dam. Turn the power back on and search it.",
+   "id": "quest.doc_04",
+   "objectives": [
+    {
+     "kind": "useSwitch",
+     "map": "map.ridgeline",
+     "target": "dam_power",
+     "text": "Restore power at the dam"
+    },
+    {
+     "kind": "visit",
+     "map": "map.ridgeline",
+     "pos": {
+      "x": 110,
+      "y": 0,
+      "z": -40
+     },
+     "radius": 6,
+     "target": "dam_infirmary",
+     "text": "Search the dam infirmary"
+    }
+   ],
+   "requires": [
+    "quest.doc_03"
+   ],
+   "rewards": {
+    "credits": 70000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.surgical"
+     }
+    ],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 6000
+   },
+   "title": "Dam Infirmary",
+   "trader": "doc"
+  },
+  {
+   "act": 2,
+   "cutscene": "convoy",
+   "description": "Brandt's beacon is riding in a Directorate convoy. Find the schedule at the sawmill.",
+   "dialogueEnd": [
+    {
+     "speaker": "Rook",
+     "text": "Convoy goes to Station Nine. The broadcast tower."
+    },
+    {
+     "speaker": "Rook",
+     "text": "Why would the Directorate need a TV station? Oh. Oh no."
+    }
+   ],
+   "id": "quest.rook_05",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.convoy_schedule",
+     "text": "Find the convoy schedule at the sawmill office"
+    },
+    {
+     "count": 1,
+     "kind": "extract",
+     "map": "map.ridgeline",
+     "text": "Extract from Ridgeline Valley"
+    }
+   ],
+   "requires": [
+    "quest.rook_04"
+   ],
+   "rewards": {
+    "credits": 90000,
+    "flags": [
+     "act3"
+    ],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 8000
+   },
+   "story": true,
+   "title": "Convoy",
+   "trader": "rook"
+  },
+  {
+   "act": 2,
+   "description": "Set up a workbench so you can stop buying everything from Mara.",
+   "id": "quest.sela_04",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "hideoutLevel",
+     "target": "workbench",
+     "text": "Build the Workbench (level 1)"
+    }
+   ],
+   "requires": [
+    "quest.sela_02"
+   ],
+   "rewards": {
+    "credits": 30000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 3500
+   },
+   "title": "Workbench",
+   "trader": "sela"
+  },
+  {
+   "act": 3,
+   "description": "Get inside the broadcast tower and find the studio servers.",
+   "id": "quest.rook_06",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.station9",
+     "pos": {
+      "x": 10,
+      "y": 0,
+      "z": -20
+     },
+     "radius": 5,
+     "target": "server_room",
+     "text": "Reach the server room"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.station9",
+     "text": "Survive and extract from Station Nine"
+    }
+   ],
+   "requires": [
+    "quest.rook_05"
+   ],
+   "requiresFlags": [
+    "act3"
+   ],
+   "rewards": {
+    "credits": 100000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.keycard_s9"
+     }
+    ],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 9000
+   },
+   "story": true,
+   "title": "Station Nine",
+   "trader": "rook"
+  },
+  {
+   "act": 3,
+   "description": "The tower drive holds Directorate transmissions from under Halden.",
+   "dialogueEnd": [
+    {
+     "speaker": "Rook",
+     "text": "They're still running experiments under Halden. Two years after the blast."
+    },
+    {
+     "speaker": "Rook",
+     "text": "And look who signs the invoices: Halden Holdings. Paid through... Kreel."
+    }
+   ],
+   "id": "quest.rook_07",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.tower_drive",
+     "text": "Find the broadcast drive"
+    },
+    {
+     "count": 1,
+     "kind": "extract",
+     "map": "map.station9",
+     "text": "Extract from Station Nine"
+    }
+   ],
+   "requires": [
+    "quest.rook_06"
+   ],
+   "rewards": {
+    "credits": 130000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 11000
+   },
+   "story": true,
+   "title": "Broadcast Drive",
+   "trader": "rook"
+  },
+  {
+   "act": 3,
+   "description": "Doc finally talks \u2014 if you bring him the Halden memos.",
+   "dialogueEnd": [
+    {
+     "speaker": "Doc Ilyin",
+     "text": "I was on the medical team. We were told it was a solvent leak."
+    },
+    {
+     "speaker": "Doc Ilyin",
+     "text": "It wasn't. They wanted it to spread."
+    }
+   ],
+   "id": "quest.doc_05",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.doc_halden1",
+     "text": "Hand in Halden memo #1"
+    },
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.doc_halden2",
+     "text": "Hand in Halden memo #2"
+    }
+   ],
+   "requires": [
+    "quest.rook_06"
+   ],
+   "rewards": {
+    "credits": 90000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 8000
+   },
+   "story": true,
+   "title": "What Doc Knows",
+   "trader": "doc"
+  },
+  {
+   "act": 3,
+   "description": "Directorate guards are thick in Station Nine. Thin them out.",
+   "id": "quest.mara_07",
+   "objectives": [
+    {
+     "count": 8,
+     "kind": "kill",
+     "map": "map.station9",
+     "target": "directorate",
+     "text": "Eliminate Directorate soldiers on Station Nine"
+    }
+   ],
+   "requires": [
+    "quest.rook_06"
+   ],
+   "rewards": {
+    "credits": 110000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.att_ar_supp"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 10000
+   },
+   "title": "Tower Sweep",
+   "trader": "mara"
+  },
+  {
+   "act": 3,
+   "description": "Kreel's ledger is in his ferry cabin... no, wait. It's in his Station Nine office.",
+   "dialogueStart": [
+    {
+     "speaker": "Rook",
+     "text": "Kreel keeps an office in the tower. Don't tell him I told you."
+    },
+    {
+     "speaker": "Rook",
+     "text": "Actually tell him. I want to see his face."
+    }
+   ],
+   "id": "quest.kreel_03",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.kreel_ledger",
+     "text": "Find Kreel's ledger in Station Nine"
+    }
+   ],
+   "requires": [
+    "quest.rook_07"
+   ],
+   "rewards": {
+    "credits": 0,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "kreel": -0.1
+    },
+    "xp": 9000
+   },
+   "story": true,
+   "title": "The Ledger",
+   "trader": "kreel"
+  },
+  {
+   "act": 3,
+   "choices": [
+    {
+     "id": "keep",
+     "rep": {
+      "doc": -0.25,
+      "kreel": 0.2
+     },
+     "setsFlags": [
+      "kreel_kept",
+      "act4"
+     ],
+     "text": "Keep working with Kreel (cheaper insurance, Doc won't trust you)"
+    },
+    {
+     "id": "expose",
+     "rep": {
+      "doc": 0.2,
+      "kreel": -0.3
+     },
+     "setsFlags": [
+      "kreel_exposed",
+      "act4"
+     ],
+     "text": "Expose Kreel to the crew (insurance costs more, Doc trusts you)"
+    }
+   ],
+   "cutscene": "betrayal",
+   "description": "Confront Kreel with the ledger.",
+   "id": "quest.kreel_04",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.kreel_ledger",
+     "text": "Show Kreel the ledger"
+    }
+   ],
+   "requires": [
+    "quest.kreel_03"
+   ],
+   "rewards": {
+    "credits": 150000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "kreel": 0.03
+    },
+    "xp": 12000
+   },
+   "story": true,
+   "title": "Kreel's Offer",
+   "trader": "kreel"
+  },
+  {
+   "act": 3,
+   "description": "Halden's chemical zone needs masks. Sela can modify them.",
+   "id": "quest.sela_05",
+   "objectives": [
+    {
+     "count": 2,
+     "kind": "handIn",
+     "target": "item.gasmask",
+     "text": "Hand in 2 gas masks"
+    },
+    {
+     "count": 2,
+     "kind": "handIn",
+     "target": "item.filter",
+     "text": "Hand in 2 filter cartridges"
+    }
+   ],
+   "requires": [
+    "quest.sela_03"
+   ],
+   "rewards": {
+    "credits": 80000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.gasmask"
+     }
+    ],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 7000
+   },
+   "title": "Gas Masks",
+   "trader": "sela"
+  },
+  {
+   "act": 3,
+   "description": "Doc wants a proper medical station in the hideout.",
+   "id": "quest.doc_06",
+   "objectives": [
+    {
+     "count": 2,
+     "kind": "hideoutLevel",
+     "target": "medstation",
+     "text": "Upgrade the Medical station to level 2"
+    }
+   ],
+   "requires": [
+    "quest.doc_04"
+   ],
+   "rewards": {
+    "credits": 60000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 6000
+   },
+   "title": "Medical Station",
+   "trader": "doc"
+  },
+  {
+   "act": 3,
+   "description": "Clear the Station Nine rooftop for a future helicopter extraction.",
+   "id": "quest.mara_08",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.station9",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "radius": 6,
+     "target": "rooftop",
+     "text": "Reach the tower rooftop"
+    },
+    {
+     "count": 5,
+     "kind": "kill",
+     "map": "map.station9",
+     "target": "any",
+     "text": "Eliminate enemies on Station Nine"
+    }
+   ],
+   "requires": [
+    "quest.mara_07"
+   ],
+   "rewards": {
+    "credits": 100000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 9000
+   },
+   "title": "Rooftop",
+   "trader": "mara"
+  },
+  {
+   "act": 4,
+   "description": "Scout the Directorate armory base.",
+   "id": "quest.rook_08",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.ironvault",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -40
+     },
+     "radius": 8,
+     "target": "command",
+     "text": "Scout the command building"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.ironvault",
+     "text": "Survive and extract from Iron Vault"
+    }
+   ],
+   "requires": [
+    "quest.kreel_04"
+   ],
+   "requiresFlags": [
+    "act4"
+   ],
+   "rewards": {
+    "credits": 140000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 12000
+   },
+   "story": true,
+   "title": "Iron Vault",
+   "trader": "rook"
+  },
+  {
+   "act": 4,
+   "description": "Destroy... well, rob the Directorate motor pool.",
+   "id": "quest.mara_09",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.ironvault",
+     "pos": {
+      "x": -70,
+      "y": 0,
+      "z": 40
+     },
+     "radius": 8,
+     "target": "motor_pool",
+     "text": "Reach the motor pool"
+    },
+    {
+     "count": 10,
+     "kind": "kill",
+     "map": "map.ironvault",
+     "target": "directorate",
+     "text": "Eliminate Directorate soldiers on Iron Vault"
+    }
+   ],
+   "requires": [
+    "quest.rook_08"
+   ],
+   "rewards": {
+    "credits": 160000,
+    "flags": [],
+    "items": [
+     {
+      "count": 2,
+      "itemId": "item.att_mag_ar40"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 13000
+   },
+   "title": "Motor Pool",
+   "trader": "mara"
+  },
+  {
+   "act": 4,
+   "cutscene": "breach",
+   "description": "Commander Ostrova carries the armory access codes.",
+   "dialogueEnd": [
+    {
+     "speaker": "Rook",
+     "text": "Codes are good. Halden's doors open for us now."
+    },
+    {
+     "speaker": "Mara Vos",
+     "text": "Then we go in heavy. All of us."
+    }
+   ],
+   "id": "quest.rook_09",
+   "objectives": [
+    {
+     "kind": "killBoss",
+     "target": "ostrova",
+     "text": "Eliminate Commander Ostrova"
+    },
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.ostrova_codes",
+     "text": "Take the armory access codes"
+    }
+   ],
+   "requires": [
+    "quest.rook_08"
+   ],
+   "rewards": {
+    "credits": 250000,
+    "flags": [
+     "act5"
+    ],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.case_keys"
+     }
+    ],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 18000
+   },
+   "story": true,
+   "title": "Ostrova",
+   "trader": "rook"
+  },
+  {
+   "act": 4,
+   "blockedByFlags": [
+    "kreel_kept"
+   ],
+   "description": "Doc thinks he can synthesize a counter-agent from Directorate lab samples.",
+   "id": "quest.doc_07",
+   "objectives": [
+    {
+     "count": 2,
+     "kind": "findInRaid",
+     "target": "item.lab_sample",
+     "text": "Hand in 2 sealed lab samples (found in raid)"
+    }
+   ],
+   "requires": [
+    "quest.doc_05"
+   ],
+   "rewards": {
+    "credits": 150000,
+    "flags": [],
+    "items": [
+     {
+      "count": 2,
+      "itemId": "item.stim_regen"
+     }
+    ],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 12000
+   },
+   "title": "Antidote",
+   "trader": "doc"
+  },
+  {
+   "act": 4,
+   "description": "Kreel wants a 'gift' for Halden Holdings: Directorate armor.",
+   "id": "quest.kreel_05",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.vest_pe5",
+     "text": "Hand in a polyethylene assault armor"
+    }
+   ],
+   "requires": [
+    "quest.kreel_04"
+   ],
+   "requiresFlags": [
+    "kreel_kept"
+   ],
+   "rewards": {
+    "credits": 200000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.case_items"
+     }
+    ],
+    "rep": {
+     "kreel": 0.03
+    },
+    "xp": 12000
+   },
+   "title": "Business as Usual",
+   "trader": "kreel"
+  },
+  {
+   "act": 4,
+   "description": "Build an intel center to track the Directorate.",
+   "id": "quest.sela_06",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "hideoutLevel",
+     "target": "intel",
+     "text": "Build the Intel center"
+    }
+   ],
+   "requires": [
+    "quest.sela_04"
+   ],
+   "rewards": {
+    "credits": 90000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 9000
+   },
+   "title": "Intel Center",
+   "trader": "sela"
+  },
+  {
+   "act": 4,
+   "description": "The underground vault has Directorate prototypes. Mara wants one.",
+   "id": "quest.mara_10",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.ironvault",
+     "pos": {
+      "x": 40,
+      "y": 0,
+      "z": -60
+     },
+     "radius": 6,
+     "target": "vault",
+     "text": "Enter the underground vault"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.ironvault",
+     "text": "Survive and extract from Iron Vault"
+    }
+   ],
+   "requires": [
+    "quest.mara_09"
+   ],
+   "rewards": {
+    "credits": 200000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.hk416"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 15000
+   },
+   "title": "Vault Run",
+   "trader": "mara"
+  },
+  {
+   "act": 5,
+   "description": "The final raid. Reach the control rooms under Halden.",
+   "id": "quest.rook_10",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.halden",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -80
+     },
+     "radius": 8,
+     "target": "control_room",
+     "text": "Reach the main control room"
+    },
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.halden",
+     "text": "Survive and extract from Halden Complex"
+    }
+   ],
+   "requires": [
+    "quest.rook_09"
+   ],
+   "requiresFlags": [
+    "act5"
+   ],
+   "rewards": {
+    "credits": 250000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 20000
+   },
+   "story": true,
+   "title": "Into Halden",
+   "trader": "rook"
+  },
+  {
+   "act": 5,
+   "description": "Find what they made down there.",
+   "id": "quest.doc_08",
+   "objectives": [
+    {
+     "kind": "visit",
+     "map": "map.halden",
+     "pos": {
+      "x": 80,
+      "y": 0,
+      "z": -120
+     },
+     "radius": 6,
+     "target": "lab",
+     "text": "Search the underground lab"
+    },
+    {
+     "count": 1,
+     "kind": "findInRaid",
+     "target": "item.halden_evidence",
+     "text": "Recover the Halden experiment evidence"
+    }
+   ],
+   "requires": [
+    "quest.rook_10"
+   ],
+   "rewards": {
+    "credits": 300000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "doc": 0.03
+    },
+    "xp": 22000
+   },
+   "story": true,
+   "title": "The Lab",
+   "trader": "doc"
+  },
+  {
+   "act": 5,
+   "description": "Director Halvorsen runs Halden. End it.",
+   "id": "quest.mara_11",
+   "objectives": [
+    {
+     "kind": "killBoss",
+     "target": "director",
+     "text": "Eliminate Director Halvorsen"
+    }
+   ],
+   "requires": [
+    "quest.rook_10"
+   ],
+   "rewards": {
+    "credits": 400000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 25000
+   },
+   "story": true,
+   "title": "The Director",
+   "trader": "mara"
+  },
+  {
+   "act": 5,
+   "choices": [
+    {
+     "id": "broadcast",
+     "rep": {
+      "doc": 0.3,
+      "rook": 0.3
+     },
+     "setsFlags": [
+      "ending_broadcast",
+      "game_complete"
+     ],
+     "text": "Broadcast the evidence to the world"
+    },
+    {
+     "id": "power",
+     "rep": {
+      "kreel": 0.4,
+      "mara": 0.1
+     },
+     "setsFlags": [
+      "ending_power",
+      "game_complete"
+     ],
+     "text": "Sell it and become the zone's new power"
+    }
+   ],
+   "description": "You hold the evidence. Broadcast it to the world from Station Nine \u2014 or sell it and own the zone.",
+   "id": "quest.rook_11",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "handIn",
+     "target": "item.halden_evidence",
+     "text": "Hand over the Halden evidence"
+    }
+   ],
+   "requires": [
+    "quest.doc_08",
+    "quest.mara_11"
+   ],
+   "rewards": {
+    "credits": 500000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "rook": 0.03
+    },
+    "xp": 40000
+   },
+   "story": true,
+   "title": "Signal Fire",
+   "trader": "rook"
+  },
+  {
+   "act": 5,
+   "description": "Make the hideout worth coming back to.",
+   "id": "quest.sela_07",
+   "objectives": [
+    {
+     "count": 2,
+     "kind": "hideoutLevel",
+     "target": "stash",
+     "text": "Upgrade the Stash to level 2"
+    },
+    {
+     "count": 1,
+     "kind": "hideoutLevel",
+     "target": "rest",
+     "text": "Build the Rest area"
+    }
+   ],
+   "requires": [
+    "quest.sela_06"
+   ],
+   "rewards": {
+    "credits": 150000,
+    "flags": [],
+    "items": [],
+    "rep": {
+     "sela": 0.03
+    },
+    "xp": 12000
+   },
+   "title": "Home",
+   "trader": "sela"
+  },
+  {
+   "act": 5,
+   "description": "After everything \u2014 the zone still needs clearing. Survive a Blackout raid in Halden.",
+   "id": "quest.mara_12",
+   "objectives": [
+    {
+     "count": 1,
+     "kind": "survive",
+     "map": "map.halden",
+     "text": "Survive and extract from Halden Complex"
+    },
+    {
+     "count": 15,
+     "kind": "kill",
+     "map": "map.halden",
+     "target": "directorate",
+     "text": "Eliminate Directorate soldiers in Halden"
+    }
+   ],
+   "requires": [
+    "quest.rook_11"
+   ],
+   "rewards": {
+    "credits": 500000,
+    "flags": [],
+    "items": [
+     {
+      "count": 1,
+      "itemId": "item.axmc"
+     }
+    ],
+    "rep": {
+     "mara": 0.03
+    },
+    "xp": 30000
+   },
+   "title": "Blackout",
+   "trader": "mara"
+  }
+ ],
+ "version": 1
+}

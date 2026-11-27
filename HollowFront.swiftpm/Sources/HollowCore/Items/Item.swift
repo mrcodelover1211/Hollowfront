@@ -60,6 +60,10 @@ public struct WeaponDefinition: Codable, Hashable, Sendable, Identifiable {
     public var accuracyMOA: Double
     public var effectiveRange: Double
     public var magazineCapacity: Int
+    /// Gunsmith: base attachment slots and mount family (e.g. "ak", "ar15", "mp5").
+    public var slots: [String]?
+    public var mount: String?
+    public var suppressed: Bool?
 }
 
 public struct AmmoDefinition: Codable, Hashable, Sendable, Identifiable {

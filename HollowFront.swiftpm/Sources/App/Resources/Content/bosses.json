@@ -1,0 +1,77 @@
+{
+ "entries": [
+  {
+   "armorClass": 5,
+   "bark": "Toll's due, friend.",
+   "behaviour": "anchor",
+   "faction": "raider",
+   "guardKind": "raider",
+   "guards": 3,
+   "health": 1.6,
+   "id": "ferryman",
+   "loot": [
+    "item.key_freighter",
+    "item.ferryman_manifest",
+    "item.gold_chain"
+   ],
+   "name": "The Ferryman",
+   "spawnChance": 0.6,
+   "weapon": "wpn.saiga12"
+  },
+  {
+   "armorClass": 4,
+   "bark": "The valley sees you.",
+   "behaviour": "hunter",
+   "faction": "raider",
+   "guardKind": "raider",
+   "guards": 3,
+   "health": 1.5,
+   "id": "wolfhound",
+   "loot": [
+    "item.wolf_collar",
+    "item.key_dam",
+    "item.att_scope8"
+   ],
+   "name": "Wolfhound",
+   "spawnChance": 0.6,
+   "weapon": "wpn.svd"
+  },
+  {
+   "armorClass": 6,
+   "bark": "Directorate! Hold the line!",
+   "behaviour": "commander",
+   "faction": "directorate",
+   "guardKind": "directorate",
+   "guards": 4,
+   "health": 1.8,
+   "id": "ostrova",
+   "loot": [
+    "item.ostrova_codes",
+    "item.keycard_vault",
+    "item.vest_ceramic6"
+   ],
+   "name": "Commander Ostrova",
+   "spawnChance": 0.75,
+   "weapon": "wpn.scarh"
+  },
+  {
+   "armorClass": 6,
+   "bark": "You should never have come back.",
+   "behaviour": "commander",
+   "faction": "directorate",
+   "guardKind": "directorate",
+   "guards": 5,
+   "health": 2.0,
+   "id": "director",
+   "loot": [
+    "item.halden_evidence",
+    "item.lab_data",
+    "item.att_thermal"
+   ],
+   "name": "Director Halvorsen",
+   "spawnChance": 1.0,
+   "weapon": "wpn.pkm"
+  }
+ ],
+ "version": 1
+}

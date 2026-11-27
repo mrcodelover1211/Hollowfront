@@ -1,0 +1,193 @@
+{
+ "actors": [
+  {
+   "id": "tower",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": -40
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "tower",
+   "size": {
+    "x": 8,
+    "y": 90,
+    "z": 8
+   }
+  },
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 2,
+      "y": 0,
+      "z": 4
+     },
+     "pose": "radio",
+     "t": 0,
+     "yaw": 3.14
+    }
+   ],
+   "kind": "human"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 20,
+    "z": -40
+   },
+   "pos": {
+    "x": 0,
+    "y": 3,
+    "z": 20
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 50,
+   "lookAt": {
+    "x": 0,
+    "y": 40,
+    "z": -40
+   },
+   "pos": {
+    "x": 0,
+    "y": 60,
+    "z": 30
+   },
+   "shake": 0,
+   "t": 8
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 50,
+    "z": -40
+   },
+   "pos": {
+    "x": 30,
+    "y": 30,
+    "z": 10
+   },
+   "shake": 0,
+   "t": 16
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 30,
+    "z": -40
+   },
+   "pos": {
+    "x": -80,
+    "y": 40,
+    "z": 120
+   },
+   "shake": 0,
+   "t": 26
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 55,
+   "lookAt": {
+    "x": 0,
+    "y": 30,
+    "z": -40
+   },
+   "pos": {
+    "x": -140,
+    "y": 70,
+    "z": 220
+   },
+   "shake": 0,
+   "t": 34
+  }
+ ],
+ "duration": 34,
+ "environment": "city_dawn",
+ "events": [
+  {
+   "duration": 4,
+   "speaker": "Rook",
+   "t": 1,
+   "text": "Uplink's live. Every frequency, every channel, every country.",
+   "type": "subtitle",
+   "voice": 1.35
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Ghostline",
+   "t": 6,
+   "text": "This is Ghostline, 4th Recon Detachment.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 4,
+   "speaker": "Ghostline",
+   "t": 10,
+   "text": "Two years ago, the Halden explosion was not an accident.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Doc Ilyin",
+   "t": 15,
+   "text": "It's done. They can't bury it now.",
+   "type": "subtitle",
+   "voice": 0.8
+  },
+  {
+   "duration": 3,
+   "speaker": "Mara Vos",
+   "t": 20,
+   "text": "Drinks on the ferry. You're paying.",
+   "type": "subtitle",
+   "voice": 1.05
+  },
+  {
+   "duration": 3,
+   "speaker": "Ghostline",
+   "t": 25,
+   "text": "For Brandt. For all of them.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 3,
+   "t": 29,
+   "type": "fade",
+   "value": 1
+  },
+  {
+   "duration": 3,
+   "t": 31,
+   "text": "THE TRUTH IS OUT",
+   "type": "title"
+  }
+ ],
+ "id": "ending_broadcast",
+ "letterbox": true,
+ "title": "Ending: Signal Fire"
+}

@@ -1,0 +1,237 @@
+{
+ "actors": [
+  {
+   "color": "#5A2F4A",
+   "id": "kreel",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -0.6,
+      "y": 0,
+      "z": -0.8
+     },
+     "pose": "sit",
+     "t": 0,
+     "yaw": 0.3
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -0.6,
+      "y": 0,
+      "z": -0.8
+     },
+     "pose": "stand",
+     "t": 16,
+     "yaw": 0.3
+    },
+    {
+     "ease": "linear",
+     "pos": {
+      "x": -0.4,
+      "y": 0,
+      "z": -0.6
+     },
+     "pose": "point",
+     "t": 22,
+     "yaw": 0.5
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "color": "#3A3E36",
+   "id": "ghost",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0.6,
+      "y": 0,
+      "z": 1.2
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 3.6
+    }
+   ],
+   "kind": "human"
+  },
+  {
+   "id": "lamp",
+   "keys": [
+    {
+     "ease": "linear",
+     "pos": {
+      "x": 0,
+      "y": 2.4,
+      "z": -0.2
+     },
+     "pose": "stand",
+     "t": 0,
+     "yaw": 0
+    }
+   ],
+   "kind": "light"
+  }
+ ],
+ "camera": [
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": 0
+   },
+   "pos": {
+    "x": 0,
+    "y": 2.2,
+    "z": 6
+   },
+   "shake": 0,
+   "t": 0
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 35,
+   "lookAt": {
+    "x": -0.5,
+    "y": 1.6,
+    "z": -0.8
+   },
+   "pos": {
+    "x": 1.4,
+    "y": 1.65,
+    "z": 1.5
+   },
+   "shake": 0,
+   "t": 6
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 35,
+   "lookAt": {
+    "x": 0.6,
+    "y": 1.6,
+    "z": -0.8
+   },
+   "pos": {
+    "x": -1.4,
+    "y": 1.6,
+    "z": 0.5
+   },
+   "shake": 0,
+   "t": 12
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 40,
+   "lookAt": {
+    "x": 0,
+    "y": 1.5,
+    "z": -1
+   },
+   "pos": {
+    "x": 0,
+    "y": 1.7,
+    "z": 2.6
+   },
+   "shake": 0,
+   "t": 18
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 30,
+   "lookAt": {
+    "x": -0.6,
+    "y": 1.6,
+    "z": -0.8
+   },
+   "pos": {
+    "x": 2.2,
+    "y": 1.4,
+    "z": 0
+   },
+   "shake": 0,
+   "t": 24
+  },
+  {
+   "ease": "inOutQuad",
+   "fov": 45,
+   "lookAt": {
+    "x": 0,
+    "y": 1.4,
+    "z": -1
+   },
+   "pos": {
+    "x": 0,
+    "y": 2.5,
+    "z": 4
+   },
+   "shake": 0,
+   "t": 30
+  }
+ ],
+ "duration": 30,
+ "environment": "ferry_night",
+ "events": [
+  {
+   "duration": 4,
+   "speaker": "Bastian Kreel",
+   "t": 1,
+   "text": "Ghostline. You look like someone who's been reading other people's mail.",
+   "type": "subtitle",
+   "voice": 0.95
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Ghostline",
+   "t": 5.5,
+   "text": "Halden Holdings. Every payment runs through you.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 4,
+   "speaker": "Bastian Kreel",
+   "t": 9.5,
+   "text": "Of course it does. Somebody has to keep the lights on in hell.",
+   "type": "subtitle",
+   "voice": 0.95
+  },
+  {
+   "duration": 4.5,
+   "speaker": "Bastian Kreel",
+   "t": 14,
+   "text": "Did you think the zone runs on charity? Your insurance? My money. Their money.",
+   "type": "subtitle",
+   "voice": 0.95
+  },
+  {
+   "duration": 3.5,
+   "speaker": "Ghostline",
+   "t": 19,
+   "text": "They gassed this peninsula. Doc lost everyone.",
+   "type": "subtitle",
+   "voice": 0.9
+  },
+  {
+   "duration": 4,
+   "speaker": "Bastian Kreel",
+   "t": 23,
+   "text": "And yet here we both are. So. Partners \u2014 or enemies?",
+   "type": "subtitle",
+   "voice": 0.95
+  },
+  {
+   "t": 27,
+   "text": "What do you do with Kreel?",
+   "type": "choice"
+  }
+ ],
+ "id": "betrayal",
+ "letterbox": true,
+ "title": "Kreel's Betrayal"
+}
